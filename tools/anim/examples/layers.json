@@ -1,0 +1,19 @@
+{
+  "folder": "parts",
+  "layers": [
+    ["tail.png", "tail"],
+    ["arm_back.png", "arm_r"],
+    ["body.png", "body"],
+    ["upperarm_front.png", "upperarm_l"],
+    ["forearm_front.png", "forearm_l"],
+    ["ear_back.png", "ear_r"],
+    ["ear_front.png", "ear_l"],
+    ["head.png", "head"],
+    ["pupil_l.png", "pupil_l"],
+    ["pupil_r.png", "pupil_r"],
+    ["mouth.png", "mouth"],
+    ["brow_l.png", "brow_l"],
+    ["brow_r.png", "brow_r"],
+    ["hand_front.png", "hand_l"]
+  ]
+}

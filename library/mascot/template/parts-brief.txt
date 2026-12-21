@@ -1,0 +1,14 @@
+Run these as separate edits of the LOCKED master (image 1), one after another, 1 roll each (2 at most). Every one ends with the SAME LINES block.
+
+A. BODY: keep the head shape, neck, chest, belly, legs and feet. Remove both arms, the prop and all loose bits ([LIST]). Paint what was behind them: shoulders, the whole
+   chest, waist and hips, complete with outline. BLANK FACE: no brows, eyes, lashes or mouth, just smooth skin. Keep the nose.
+B. ARMS: keep only both arms, each complete from the round shoulder cap to the fingers. Paint the hidden inner side. Show the dark inside of each sleeve opening.
+C. HAIR BEHIND: keep only the hair or hat mass behind the head, complete, filled in where the face was.
+D. HAIR FRONT AND LOOSE BITS: keep only the fringe, [LOOSE BITS], each complete and not touching each other where image 1 allows it.
+E. PROP: keep only the [PROP], complete, including the part covered by the hand.
+F. HANDS: the same two hands in image 1's place, then a second version: [OTHER HAND SHAPE].
+
+SAME LINES: portrait 1024x1536, exactly the same size, place, pose and scale as image 1, so every kept part lines up pixel for pixel when stacked. Flat pure magenta
+#FF00FF everywhere else, no shadow, no glow, no text. Same outline and flat colours, no shading or shine anywhere. Do not redraw or improve anything that stays.
+
+Face: a separate sheet of eyes, brows and mouths on a flat key colour, plus a copy with blank eyes (no iris) for code-placed pupils. See ../FACE-RIG-RESEARCH.md.

@@ -1,0 +1,8 @@
+HOUSE RULE, APPLIES TO EVERY ASSET (it overrides anything above that disagrees):
+Draw it as flat 2D cartoon art with NO lighting in the picture. It stays flat: no light or shade is added later either.
+- Every area is ONE solid flat colour. Line weight as the brief says; if it says nothing, a thin, clean, dark line.
+- No shading, no second darker or lighter tone of the same colour, no cel shadow, no gradient, no highlight, no shine, no gloss, no reflection, no rim light, no glow, no light beam, no cast shadow, no shadow under the object, no ambient occlusion, no bevel, no 3D look.
+- A colour change is allowed only where the object really has another part, material or printed pattern.
+- A lamp, window, flame, screen or neon sign is drawn as a plain flat shape that gives off no light.
+- Depth comes only from shape, overlap, size and colour, never from shadow.
+- Interesting shapes instead of effects: strong silhouette, natural curves, big and small parts. No texture, grain, hatching or tiny lines.

@@ -1,0 +1,7 @@
+{
+  "rigby2d": "vendor/rigby2d",
+  "editor": "vendor/Rigby2D.exe",
+  "pose_model": "vendor/models/pose_landmarker_full.task",
+  "style_rule": "library/style-rule.txt",
+  "max_rolls": 2
+}

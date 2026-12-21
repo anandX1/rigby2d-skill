@@ -1,0 +1,6 @@
+vendor/
+.venv/
+kit.json
+work/*
+!work/.gitkeep
+__pycache__/

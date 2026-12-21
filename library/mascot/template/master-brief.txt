@@ -1,0 +1,18 @@
+Character master for a 2D puppet rig: [WHO, FIVE WORDS], a slot-game mascot, FULL BODY from the top of the hair or hat to the soles of both feet.
+
+Character: [AGE, BUILD, SKIN/FUR, HAIR, CLOTHES: 4-5 bold items, each one plain colour].
+Attitude: [ONE ATTITUDE], seen at once in the eyebrows, mouth and lean of the body.
+Prop: one big [PROP], [HOW IT IS HELD], clear of the face.
+Loose things that will swing: [2-4 SOFT BITS].
+Adult character, confident, nothing explicit.
+
+Pose: weight on one leg, leaning a little, both feet flat on the ground, three-quarter view. Both arms clear of the body with background visible between arm and
+waist. Simple hands. Big head, about one third of the full height.
+
+Style: image 1 is our own game, match its colours. Images 2 and 3 show only the QUALITY of shape, outline and finish we want: large plain areas,
+one thick clean outer outline, ONE flat colour per area, crisp edges, no shading or shine (it stays flat). Do NOT copy their character, clothes, colours or pose.
+This drawing will be cut into about 30 pieces, so every part must be a simple clean shape with a closed edge.
+
+Not allowed: hatching, loose single hairs, fabric texture, dirt, tiny patterns, text, logos, extra fingers, see-through parts, glow, motion lines, floor, cast shadow.
+
+Canvas: portrait 1024x1536, whole figure inside with 60 px free on every side. Flat pure magenta #FF00FF background, no gradient.

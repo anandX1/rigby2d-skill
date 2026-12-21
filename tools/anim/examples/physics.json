@@ -1,0 +1,1 @@
+{"path": "char.rigby", "type": "physics", "name": "ears", "bones": ["ear_l", "ear_r", "tail"], "settings": {"rotate": 1, "inertia": 0.6, "strength": 110, "damping": 0.9, "mass": 1.6}}
