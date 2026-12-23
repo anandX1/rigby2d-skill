@@ -9,9 +9,10 @@ A studio-style pipeline for 2D game characters, run with Claude Code:
 5. **Push** it into a cartoon: bigger moves, breath, springs, pose-to-pose keys.
 6. **Check** it against the gates, then render it.
 
-Claude Code knows the steps through two skills in `.claude/skills/`:
+Claude Code knows the steps through three skills in `.claude/skills/`:
 - `studio-animation`: the whole pipeline;
-- `image-cli`: making art.
+- `image-cli`: making art;
+- `anti-slop-images`: studying references, writing the brief, and a separate critic agent that rejects generic AI-looking pictures. It also works on its own, without the rest of the kit.
 
 ## What you need
 - Windows 10 or 11, a GPU (any recent one), about 2 GB of free disk space.
@@ -52,6 +53,7 @@ Keep each character in `work/<name>/`.
 |---|---|
 | `.claude/skills/studio-animation/` | The pipeline, step by step, with gates |
 | `.claude/skills/image-cli/` | How to brief and review art |
+| `.claude/skills/anti-slop-images/` | Reference study, style lock, brief template, AI-tells checklist, critic prompt and a measuring script |
 | `tools/codex_img.py` | Image tool: brief + reference pictures → PNG |
 | `tools/rigby.mjs` | Runs the Rigby2D command line (`autorig`, `render`, `call <tool>`) |
 | `tools/anim/track.py` | Video → body track (MediaPipe) |
