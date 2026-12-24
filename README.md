@@ -64,6 +64,7 @@ Keep each character in `work/<name>/`.
 | `tools/anim/examples/` | Working settings files from our first character |
 | `tools/rigby-templates/templates.py` | Move timing templates for Rigby2D scripts |
 | `library/mascot/` | Research notes: how studios animate, cartoon rules, face rigs, the mascot template |
+| `brand/beanie-studio-intro/` | The "Beanie Studio Presents" intro: live web version and videos. For Beanie Studio projects only |
 | `library/style-rule.txt` | House style added to every image brief (flat 2D, no shading). Edit it to change the style |
 | `kit.json` | Where the tools find Rigby2D, the editor and the model. Relative to this folder |
 
@@ -79,4 +80,5 @@ The notes use **Bun** as the worked example: a fat, lazy rabbit mascot holding a
 - Rigby2D: MIT or Apache-2.0.
 - MediaPipe: Apache-2.0.
 - The Codex CLI and Google Flow follow their own terms, under your own accounts.
+- The Beanie Studio name, hat and intro in `brand/` are not licensed for use outside Beanie Studio.
 - Pictures you make belong to you, under the image service's terms.
