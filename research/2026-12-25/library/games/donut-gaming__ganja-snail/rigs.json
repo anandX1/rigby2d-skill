@@ -1,0 +1,1012 @@
+{
+ "game": "donut-gaming__ganja-snail",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "components_area_multiplier_area_multiplier.skel",
+   "bones": 1,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_background_background.skel",
+   "bones": 8,
+   "pieces": 28,
+   "springs": 0,
+   "anims": [
+    [
+     "b1_idle",
+     2,
+     1
+    ],
+    [
+     "b1_transition_bg",
+     0.33,
+     1
+    ],
+    [
+     "b2_idle",
+     3.33,
+     3
+    ],
+    [
+     "b2_transition_bg",
+     0.33,
+     1
+    ],
+    [
+     "b3_idle",
+     3.33,
+     3
+    ],
+    [
+     "b3_transition_bg",
+     0.33,
+     1
+    ],
+    [
+     "bg_idle",
+     26.37,
+     0
+    ],
+    [
+     "bg_transition_b1",
+     0.33,
+     1
+    ],
+    [
+     "bg_transition_b2",
+     0.33,
+     1
+    ],
+    [
+     "bg_transition_b3",
+     0.33,
+     1
+    ],
+    [
+     "cta_idle",
+     0.33,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_bait_c_5x7_bait.skel",
+   "bones": 21,
+   "pieces": 19,
+   "springs": 0,
+   "anims": [
+    [
+     "appear",
+     0.5,
+     7
+    ],
+    [
+     "disappear",
+     0.5,
+     11
+    ],
+    [
+     "idle",
+     3,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_bm_rs_rmu_reel_overlay_c_5x7_bm_rs_rmu_reel_overlay.skel",
+   "bones": 51,
+   "pieces": 47,
+   "springs": 0,
+   "anims": [
+    [
+     "1_appear",
+     1.77,
+     46
+    ],
+    [
+     "1_disappear",
+     0.5,
+     40
+    ],
+    [
+     "2_appear",
+     1.77,
+     46
+    ],
+    [
+     "2_disappear",
+     0.5,
+     40
+    ],
+    [
+     "3_appear",
+     1.77,
+     46
+    ],
+    [
+     "3_disappear",
+     0.5,
+     40
+    ],
+    [
+     "max_appear",
+     1.77,
+     46
+    ],
+    [
+     "max_disappear",
+     0.5,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_bm_rs_rmu_symbol_f4_c_5x7_bm_rs_rmu_symbol_f4.skel",
+   "bones": 25,
+   "pieces": 29,
+   "springs": 0,
+   "anims": [
+    [
+     "1_activate",
+     0.6,
+     22
+    ],
+    [
+     "1_fall",
+     0.8,
+     10
+    ],
+    [
+     "1_idle",
+     0.33,
+     0
+    ],
+    [
+     "2_activate",
+     0.6,
+     22
+    ],
+    [
+     "2_fall",
+     0.8,
+     10
+    ],
+    [
+     "2_idle",
+     0.33,
+     0
+    ],
+    [
+     "3_activate",
+     0.6,
+     22
+    ],
+    [
+     "3_fall",
+     0.77,
+     10
+    ],
+    [
+     "3_idle",
+     0.33,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_bm_rs_symbol_f1_c_5x7_bm_rs_symbol_f1.skel",
+   "bones": 15,
+   "pieces": 13,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     1.32,
+     14
+    ],
+    [
+     "activate2",
+     1.33,
+     14
+    ],
+    [
+     "idle",
+     0.33,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_bm_rs_symbol_f2_c_5x7_bm_rs_symbol_f2_1.skel",
+   "bones": 6,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     2,
+     5
+    ],
+    [
+     "appear",
+     0,
+     0
+    ],
+    [
+     "fall",
+     0.67,
+     1
+    ],
+    [
+     "idle",
+     0.67,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_bm_rs_symbol_f2_c_5x7_bm_rs_symbol_f2_2.skel",
+   "bones": 6,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     2,
+     4
+    ],
+    [
+     "appear",
+     0.4,
+     3
+    ],
+    [
+     "fall",
+     0.67,
+     3
+    ],
+    [
+     "idle",
+     0.67,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_bm_rs_symbol_f3_c_5x7_bm_rs_symbol_f3_1.skel",
+   "bones": 6,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     2,
+     5
+    ],
+    [
+     "appear",
+     0,
+     0
+    ],
+    [
+     "fall",
+     0.67,
+     1
+    ],
+    [
+     "idle",
+     0.67,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_bm_rs_symbol_f3_c_5x7_bm_rs_symbol_f3_2.skel",
+   "bones": 6,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     2,
+     4
+    ],
+    [
+     "appear",
+     0.4,
+     3
+    ],
+    [
+     "fall",
+     0.67,
+     3
+    ],
+    [
+     "idle",
+     0.67,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_bm_slot_area_c_5x7_bm_slot_area.skel",
+   "bones": 11,
+   "pieces": 12,
+   "springs": 0,
+   "anims": [
+    [
+     "1_idle",
+     0.33,
+     0
+    ],
+    [
+     "2_idle",
+     0.33,
+     0
+    ],
+    [
+     "4_idle",
+     0.33,
+     0
+    ],
+    [
+     "8_idle",
+     0.33,
+     0
+    ],
+    [
+     "16_idle",
+     0.33,
+     0
+    ],
+    [
+     "32_idle",
+     0.33,
+     0
+    ],
+    [
+     "64_idle",
+     0.33,
+     0
+    ],
+    [
+     "128_idle",
+     1,
+     2
+    ],
+    [
+     "256_idle",
+     1,
+     2
+    ],
+    [
+     "512_idle",
+     1,
+     2
+    ],
+    [
+     "1024_idle",
+     1,
+     4
+    ],
+    [
+     "2048_idle",
+     1,
+     4
+    ],
+    [
+     "4096_idle",
+     1,
+     4
+    ],
+    [
+     "max_idle",
+     1,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_board_border_c_5x7_board_border.skel",
+   "bones": 2,
+   "pieces": 3,
+   "springs": 0,
+   "anims": [
+    [
+     "b2_idle",
+     0.33,
+     0
+    ],
+    [
+     "b3_idle",
+     0.33,
+     0
+    ],
+    [
+     "bg_idle",
+     0.33,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_c_5x7_board_container_c_5x7_board_container.skel",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "b1_idle",
+     0.33,
+     0
+    ],
+    [
+     "b2_idle",
+     0.33,
+     0
+    ],
+    [
+     "b3_idle",
+     0.33,
+     0
+    ],
+    [
+     "bg_idle",
+     0.33,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_c_symbol_c_symbol.skel",
+   "bones": 19,
+   "pieces": 20,
+   "springs": 0,
+   "anims": [
+    [
+     "h1_idle",
+     0.33,
+     0
+    ],
+    [
+     "h1_on1",
+     0.67,
+     2
+    ],
+    [
+     "h1_on2",
+     0.67,
+     18
+    ],
+    [
+     "h2_idle",
+     0.33,
+     0
+    ],
+    [
+     "h2_on1",
+     0.67,
+     2
+    ],
+    [
+     "h2_on2",
+     0.67,
+     18
+    ],
+    [
+     "h3_idle",
+     0.33,
+     0
+    ],
+    [
+     "h3_on1",
+     0.67,
+     2
+    ],
+    [
+     "h3_on2",
+     0.67,
+     18
+    ],
+    [
+     "h4_idle",
+     0.33,
+     0
+    ],
+    [
+     "h4_on1",
+     0.67,
+     2
+    ],
+    [
+     "h4_on2",
+     0.67,
+     18
+    ],
+    [
+     "l1_idle",
+     0.33,
+     0
+    ],
+    [
+     "l1_on1",
+     0.67,
+     2
+    ],
+    [
+     "l1_on2",
+     0.67,
+     18
+    ],
+    [
+     "l2_idle",
+     0.33,
+     1
+    ],
+    [
+     "l2_on1",
+     0.67,
+     2
+    ],
+    [
+     "l2_on2",
+     0.67,
+     18
+    ],
+    [
+     "l3_idle",
+     0.33,
+     0
+    ],
+    [
+     "l3_on1",
+     0.67,
+     2
+    ],
+    [
+     "l3_on2",
+     0.67,
+     18
+    ],
+    [
+     "l4_idle",
+     0.33,
+     0
+    ],
+    [
+     "l4_on1",
+     0.67,
+     2
+    ],
+    [
+     "l4_on2",
+     0.67,
+     18
+    ],
+    [
+     "l5_idle",
+     0.33,
+     0
+    ],
+    [
+     "l5_on1",
+     0.67,
+     2
+    ],
+    [
+     "l5_on2",
+     0.67,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "components_character1_character1.skel",
+   "bones": 58,
+   "pieces": 55,
+   "springs": 7,
+   "anims": [
+    [
+     "activate",
+     7.97,
+     36
+    ],
+    [
+     "activate2",
+     7.63,
+     34
+    ],
+    [
+     "appear",
+     0.83,
+     18
+    ],
+    [
+     "bait",
+     2.67,
+     26
+    ],
+    [
+     "bong",
+     4,
+     31
+    ],
+    [
+     "disappear",
+     1.17,
+     18
+    ],
+    [
+     "idle",
+     8,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "components_logo_logo.skel",
+   "bones": 16,
+   "pieces": 13,
+   "springs": 0,
+   "anims": [
+    [
+     "hit",
+     0.8,
+     15
+    ],
+    [
+     "idle",
+     0.67,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "components_reel_overlay_reel_overlay.skel",
+   "bones": 23,
+   "pieces": 12,
+   "springs": 0,
+   "anims": [
+    [
+     "start",
+     0.6,
+     5
+    ],
+    [
+     "start2",
+     0.8,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "components_slot_fx_slot_fx.skel",
+   "bones": 3,
+   "pieces": 24,
+   "springs": 0,
+   "anims": [
+    [
+     "appear",
+     0.9,
+     0
+    ],
+    [
+     "disappear",
+     0.93,
+     0
+    ],
+    [
+     "idle",
+     0.8,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_symbol_fs_symbol_fs.skel",
+   "bones": 32,
+   "pieces": 28,
+   "springs": 0,
+   "anims": [
+    [
+     "b1_activate",
+     1.67,
+     11
+    ],
+    [
+     "b1_idle",
+     0.33,
+     9
+    ],
+    [
+     "b2_activate",
+     1.67,
+     13
+    ],
+    [
+     "b2_idle",
+     0.33,
+     6
+    ],
+    [
+     "b3_activate",
+     1.67,
+     13
+    ],
+    [
+     "b3_fall",
+     0.67,
+     14
+    ],
+    [
+     "b3_idle",
+     0.33,
+     0
+    ],
+    [
+     "fall",
+     0.67,
+     14
+    ],
+    [
+     "idle",
+     0.33,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_transition_fx_transition_fx.skel",
+   "bones": 1,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "b1_end",
+     1,
+     0
+    ],
+    [
+     "b1_start",
+     1,
+     0
+    ],
+    [
+     "b2_end",
+     1,
+     0
+    ],
+    [
+     "b2_start",
+     1,
+     0
+    ],
+    [
+     "b3_end",
+     1,
+     0
+    ],
+    [
+     "b3_start",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "components_transition_transition.skel",
+   "bones": 41,
+   "pieces": 42,
+   "springs": 0,
+   "anims": [
+    [
+     "b1_appear",
+     0.8,
+     18
+    ],
+    [
+     "b1_disappear",
+     0.47,
+     11
+    ],
+    [
+     "b1_idle",
+     2,
+     17
+    ],
+    [
+     "b2_appear",
+     0.84,
+     17
+    ],
+    [
+     "b2_disappear",
+     0.43,
+     8
+    ],
+    [
+     "b2_idle",
+     1.34,
+     16
+    ],
+    [
+     "b3_appear",
+     0.83,
+     17
+    ],
+    [
+     "b3_disappear",
+     0.43,
+     9
+    ],
+    [
+     "b3_idle",
+     1.33,
+     17
+    ],
+    [
+     "t1_appear",
+     0.83,
+     11
+    ],
+    [
+     "t1_disappear",
+     0.37,
+     11
+    ],
+    [
+     "t1_idle",
+     1.33,
+     4
+    ],
+    [
+     "t2_appear",
+     0.83,
+     11
+    ],
+    [
+     "t2_disappear",
+     0.5,
+     11
+    ],
+    [
+     "t2_idle",
+     1.34,
+     4
+    ],
+    [
+     "t3_appear",
+     0.83,
+     11
+    ],
+    [
+     "t3_disappear",
+     0.5,
+     11
+    ],
+    [
+     "t3_idle",
+     1.34,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "components_win_background_win_background.skel",
+   "bones": 48,
+   "pieces": 75,
+   "springs": 0,
+   "anims": [
+    [
+     "win1_appear",
+     3.91,
+     19
+    ],
+    [
+     "win1_disappear",
+     0.44,
+     15
+    ],
+    [
+     "win2_appear",
+     3.76,
+     19
+    ],
+    [
+     "win2_disappear",
+     0.47,
+     19
+    ],
+    [
+     "win3_appear",
+     3.96,
+     21
+    ],
+    [
+     "win3_disappear",
+     0.39,
+     20
+    ],
+    [
+     "win4_appear",
+     0.53,
+     20
+    ],
+    [
+     "win4_disappear",
+     0.39,
+     20
+    ],
+    [
+     "win4_idle",
+     3.43,
+     19
+    ]
+   ]
+  },
+  {
+   "name": "components_win_win.skel",
+   "bones": 146,
+   "pieces": 212,
+   "springs": 10,
+   "anims": [
+    [
+     "win1_appear",
+     4,
+     44
+    ],
+    [
+     "win1_disappear",
+     0.5,
+     21
+    ],
+    [
+     "win2_appear",
+     4,
+     57
+    ],
+    [
+     "win2_disappear",
+     0.33,
+     23
+    ],
+    [
+     "win3_appear",
+     2.83,
+     72
+    ],
+    [
+     "win3_disappear",
+     0.67,
+     47
+    ],
+    [
+     "win4_appear",
+     2.83,
+     70
+    ],
+    [
+     "win4_disappear",
+     0.67,
+     38
+    ],
+    [
+     "win4_idle",
+     2.83,
+     70
+    ]
+   ]
+  }
+ ]
+}

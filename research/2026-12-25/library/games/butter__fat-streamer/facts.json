@@ -1,0 +1,355 @@
+{
+ "id": "butter__fat-streamer",
+ "name": "Fat Streamer",
+ "studio": "butter",
+ "released": "2026-11-27",
+ "theme": "live streamer who eats too much",
+ "tone": "crude comedy",
+ "premise": "A streamer gets fatter the more he eats.",
+ "style": "flat cartoon",
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "LIKELY",
+   "detail": "Kick HQ reports streamer Rydurz invested $250K (9 Sep 2026); Rydurz promotes its games with giveaways; role not stated by the studio",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/KickStreamingHQ/status/2097502208392929405"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #13 by turnover the month before release (best ever before: #13)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 22962,
+  "players_all": 22962,
+  "bets": 2017451,
+  "turnover": 7790142,
+  "days_per_player_adj": 1.27,
+  "hold": 0.13,
+  "date": "2026-12-23",
+  "best_month": 12813,
+  "players_by_month": [
+   12771,
+   12813
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 4980314,
+   "no_win": 0.7453,
+   "above_price": 0.0346
+  },
+  {
+   "name": "extrachance",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 1656542,
+   "no_win": 0.8224,
+   "above_price": 0.0399
+  },
+  {
+   "name": "bonus",
+   "price": 100,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 99930,
+   "no_win": 0.0023,
+   "above_price": 0.2
+  },
+  {
+   "name": "super_bonus",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 18112,
+   "no_win": 0.0004,
+   "above_price": 0.1799
+  },
+  {
+   "name": "random_bonus",
+   "price": 550,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 17873,
+   "no_win": 0.0224,
+   "above_price": 0.0999
+  },
+  {
+   "name": "super_spins",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 19998,
+   "no_win": 0.0,
+   "above_price": 0.2398
+  },
+  {
+   "name": "savage_spin",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 3999,
+   "no_win": 0.9107,
+   "above_price": 0.0893
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "bonus",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.6,
+   "win": 1.67
+  }
+ ],
+ "specials": [],
+ "act": {
+  "one_sentence": "The streamer eats and grows through five sizes.",
+  "trigger": "food symbols",
+  "changes": "his body gets bigger",
+  "number": "five body stages",
+  "cap": "50,000x a round"
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.7453,
+  "below_price": 0.2201,
+  "above_price": 0.0346,
+  "median_win": null,
+  "odds": {
+   "2": 0.03283,
+   "5": 0.02465,
+   "10": 0.01589,
+   "50": 0.00271,
+   "100": 0.001541,
+   "1000": 5.11e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 36.0,
+  "median_win_band": [
+   0.5,
+   1
+  ]
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "two figures: the big streamer and a side man",
+  "pieces": 19,
+  "bones": 36,
+  "meshes": null,
+  "springs": 3,
+  "animations": [
+   {
+    "name": "anticipation",
+    "seconds": 3,
+    "trigger": null
+   },
+   {
+    "name": "big_win",
+    "seconds": 5,
+    "trigger": null
+   },
+   {
+    "name": "idle",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "idle_belly_rub",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "idle_upright",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "lose",
+    "seconds": 3,
+    "trigger": null
+   },
+   {
+    "name": "win",
+    "seconds": 3,
+    "trigger": null
+   }
+  ],
+  "expressions": [
+   "blank face plate with swapped eyes, brows and mouth"
+  ]
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "spine-study",
+   "what": "Our Spine, lazy-mascot and pose studies",
+   "path": "studio/library/mascot/SPINE-STUDY.md",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "mascot"
+   ]
+  },
+  {
+   "id": "acts",
+   "what": "Our study of 21 acts",
+   "path": "docs/research/dark-comedy/4-ACTS.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "act"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Rules text was empty in our saved copy, so board and bonuses are unknown.",
+  "The mascot numbers are for the side man. The streamer has 304 bones.",
+  "Sound not measured."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "flat cartoon",
+  "big_face": "yes",
+  "cast": "one character",
+  "dominant_colour": "brown",
+  "main_mechanic": "unknown"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie LIKELY; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

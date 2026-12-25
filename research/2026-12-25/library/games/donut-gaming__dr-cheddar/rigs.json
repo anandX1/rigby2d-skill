@@ -1,0 +1,1197 @@
+{
+ "game": "donut-gaming__dr-cheddar",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "families_Big_win_Big_win.skel",
+   "bones": 31,
+   "pieces": 44,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     1.17,
+     30
+    ],
+    [
+     "idle",
+     6,
+     30
+    ],
+    [
+     "out",
+     0.5,
+     27
+    ]
+   ]
+  },
+  {
+   "name": "families_Bomb_Bomb.skel",
+   "bones": 14,
+   "pieces": 13,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     0.8,
+     8
+    ],
+    [
+     "idle",
+     3,
+     8
+    ],
+    [
+     "win",
+     2,
+     3
+    ],
+    [
+     "explode",
+     0.6,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "families_CTA_CTA.skel",
+   "bones": 37,
+   "pieces": 36,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     2.17,
+     34
+    ]
+   ]
+  },
+  {
+   "name": "families_Character_Character.skel",
+   "bones": 559,
+   "pieces": 74,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     1.47,
+     219
+    ],
+    [
+     "idle",
+     4,
+     238
+    ],
+    [
+     "idle2",
+     4,
+     220
+    ],
+    [
+     "action",
+     5,
+     516
+    ],
+    [
+     "win",
+     2.8,
+     220
+    ],
+    [
+     "fx_claw_idle",
+     2,
+     1
+    ],
+    [
+     "fx_claw_scan",
+     1.2,
+     3
+    ],
+    [
+     "fx_claw_flash",
+     0.6,
+     3
+    ],
+    [
+     "fx_syringe_squirt",
+     0.6,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-AMB-SPARK_FX-AMB-SPARK.skel",
+   "bones": 12,
+   "pieces": 11,
+   "springs": 0,
+   "anims": [
+    [
+     "loop",
+     5,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-AMB-STEAM_FX-AMB-STEAM.skel",
+   "bones": 17,
+   "pieces": 17,
+   "springs": 0,
+   "anims": [
+    [
+     "loop",
+     6,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-AMOUNT-POP_FX-AMOUNT-POP.skel",
+   "bones": 22,
+   "pieces": 22,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     0.5,
+     21
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-BOMB-LINE_FX-BOMB-LINE.skel",
+   "bones": 15,
+   "pieces": 15,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     0.4,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-GOD-SPIN_FX-GOD-SPIN.skel",
+   "bones": 14,
+   "pieces": 12,
+   "springs": 0,
+   "anims": [
+    [
+     "play",
+     1.8,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-MAX-CROWN_FX-MAX-CROWN.skel",
+   "bones": 22,
+   "pieces": 21,
+   "springs": 0,
+   "anims": [
+    [
+     "in",
+     0.5,
+     6
+    ],
+    [
+     "idle",
+     2,
+     6
+    ],
+    [
+     "hit",
+     0.8,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-MODE-ON_FX-MODE-ON.skel",
+   "bones": 12,
+   "pieces": 12,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     1,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-MON-FAIL_FX-MON-FAIL.skel",
+   "bones": 18,
+   "pieces": 18,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     1.2,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-MON-WIN_FX-MON-WIN.skel",
+   "bones": 35,
+   "pieces": 35,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     2,
+     34
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-QUARANTINE_FX-QUARANTINE.skel",
+   "bones": 24,
+   "pieces": 28,
+   "springs": 0,
+   "anims": [
+    [
+     "in",
+     0.4,
+     20
+    ],
+    [
+     "idle",
+     2,
+     18
+    ],
+    [
+     "move",
+     0.25,
+     1
+    ],
+    [
+     "hit",
+     0.7,
+     15
+    ],
+    [
+     "out",
+     0.35,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-SCAT-TRIGGER_FX-SCAT-TRIGGER.skel",
+   "bones": 16,
+   "pieces": 12,
+   "springs": 0,
+   "anims": [
+    [
+     "gather",
+     1.4,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-SEED-WAVE_FX-SEED-WAVE.skel",
+   "bones": 30,
+   "pieces": 28,
+   "springs": 0,
+   "anims": [
+    [
+     "play",
+     1.63,
+     29
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-SS-IDLE_FX-SS-IDLE.skel",
+   "bones": 11,
+   "pieces": 10,
+   "springs": 0,
+   "anims": [
+    [
+     "in",
+     0.3,
+     7
+    ],
+    [
+     "loop",
+     2,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-SS-LAND_FX-SS-LAND.skel",
+   "bones": 13,
+   "pieces": 13,
+   "springs": 0,
+   "anims": [
+    [
+     "land_1",
+     0.6,
+     8
+    ],
+    [
+     "land_2",
+     0.6,
+     10
+    ],
+    [
+     "land_3",
+     0.6,
+     12
+    ],
+    [
+     "land_4",
+     0.6,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-SS-TRIGGER_FX-SS-TRIGGER.skel",
+   "bones": 21,
+   "pieces": 21,
+   "springs": 0,
+   "anims": [
+    [
+     "rise",
+     0.9,
+     8
+    ],
+    [
+     "gather",
+     1.4,
+     11
+    ],
+    [
+     "fail",
+     0.8,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-TILE-4096_FX-TILE-4096.skel",
+   "bones": 23,
+   "pieces": 23,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     0.8,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-TILE_FX-TILE.skel",
+   "bones": 17,
+   "pieces": 16,
+   "springs": 0,
+   "anims": [
+    [
+     "in",
+     0.3,
+     7
+    ],
+    [
+     "active",
+     2,
+     7
+    ],
+    [
+     "hot",
+     2,
+     12
+    ],
+    [
+     "top",
+     2,
+     11
+    ],
+    [
+     "out",
+     0.25,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-TRANSITION_FX-TRANSITION.skel",
+   "bones": 31,
+   "pieces": 31,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     1.6,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-VORTEX-TRAIL_FX-VORTEX-TRAIL.skel",
+   "bones": 14,
+   "pieces": 14,
+   "springs": 0,
+   "anims": [
+    [
+     "right",
+     0.42,
+     13
+    ],
+    [
+     "down",
+     0.42,
+     13
+    ],
+    [
+     "left",
+     0.42,
+     13
+    ],
+    [
+     "up",
+     0.42,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "families_FX-WIN-SUNBURST_FX-WIN-SUNBURST.skel",
+   "bones": 6,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "loop_blue",
+     24,
+     4
+    ],
+    [
+     "loop_green",
+     18,
+     4
+    ],
+    [
+     "loop_purple",
+     12,
+     4
+    ],
+    [
+     "loop_red",
+     8,
+     4
+    ],
+    [
+     "loop_cyan",
+     20,
+     4
+    ],
+    [
+     "in",
+     0.45,
+     2
+    ],
+    [
+     "levelup_green",
+     0.45,
+     2
+    ],
+    [
+     "levelup_purple",
+     0.45,
+     2
+    ],
+    [
+     "levelup_red",
+     0.45,
+     2
+    ],
+    [
+     "out",
+     0.45,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "families_Greenplasma_Greenplasma.skel",
+   "bones": 17,
+   "pieces": 13,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     0.8,
+     2
+    ],
+    [
+     "idle",
+     5,
+     12
+    ],
+    [
+     "win",
+     2.8,
+     1
+    ],
+    [
+     "explode",
+     0.6,
+     1
+    ],
+    [
+     "swept",
+     0.7,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "families_High_01_High_01.skel",
+   "bones": 32,
+   "pieces": 11,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     0.8,
+     13
+    ],
+    [
+     "idle",
+     3,
+     13
+    ],
+    [
+     "win",
+     2,
+     24
+    ],
+    [
+     "explode",
+     0.6,
+     4
+    ],
+    [
+     "swept",
+     0.33,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "families_High_02_High_02.skel",
+   "bones": 47,
+   "pieces": 20,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     0.8,
+     32
+    ],
+    [
+     "idle",
+     3,
+     32
+    ],
+    [
+     "win",
+     2,
+     37
+    ],
+    [
+     "explode",
+     0.6,
+     6
+    ],
+    [
+     "swept",
+     0.33,
+     33
+    ]
+   ]
+  },
+  {
+   "name": "families_High_03_High_03.skel",
+   "bones": 34,
+   "pieces": 31,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     0.8,
+     17
+    ],
+    [
+     "idle",
+     3,
+     17
+    ],
+    [
+     "win",
+     2,
+     24
+    ],
+    [
+     "explode",
+     0.6,
+     6
+    ],
+    [
+     "swept",
+     0.4,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "families_High_04_High_04.skel",
+   "bones": 81,
+   "pieces": 15,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     0.8,
+     33
+    ],
+    [
+     "idle",
+     3,
+     33
+    ],
+    [
+     "win",
+     2,
+     73
+    ],
+    [
+     "explode",
+     0.6,
+     4
+    ],
+    [
+     "swept",
+     0.3,
+     34
+    ]
+   ]
+  },
+  {
+   "name": "families_Logo_Logo.skel",
+   "bones": 54,
+   "pieces": 51,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     2.07,
+     44
+    ],
+    [
+     "idle",
+     4,
+     39
+    ],
+    [
+     "win",
+     2,
+     47
+    ],
+    [
+     "fx_zap",
+     0.6,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "families_Low_01_Low_01.skel",
+   "bones": 12,
+   "pieces": 9,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     3,
+     1
+    ],
+    [
+     "win",
+     2,
+     4
+    ],
+    [
+     "explode",
+     0.6,
+     3
+    ],
+    [
+     "swept",
+     0.3,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "families_Low_02_Low_02.skel",
+   "bones": 12,
+   "pieces": 9,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     3,
+     1
+    ],
+    [
+     "win",
+     2,
+     4
+    ],
+    [
+     "explode",
+     0.6,
+     3
+    ],
+    [
+     "swept",
+     0.4,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "families_Low_03_Low_03.skel",
+   "bones": 12,
+   "pieces": 9,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     3,
+     1
+    ],
+    [
+     "win",
+     2,
+     4
+    ],
+    [
+     "explode",
+     0.6,
+     3
+    ],
+    [
+     "swept",
+     0.37,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "families_Low_04_Low_04.skel",
+   "bones": 12,
+   "pieces": 9,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     3,
+     1
+    ],
+    [
+     "win",
+     2,
+     4
+    ],
+    [
+     "explode",
+     0.6,
+     3
+    ],
+    [
+     "swept",
+     0.4,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "families_Low_05_Low_05.skel",
+   "bones": 15,
+   "pieces": 6,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     3,
+     1
+    ],
+    [
+     "win",
+     2,
+     7
+    ],
+    [
+     "explode",
+     0.6,
+     3
+    ],
+    [
+     "swept",
+     0.37,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "families_Max_win_Max_win.skel",
+   "bones": 47,
+   "pieces": 62,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     1.17,
+     46
+    ],
+    [
+     "idle",
+     6,
+     41
+    ],
+    [
+     "out",
+     0.5,
+     38
+    ]
+   ]
+  },
+  {
+   "name": "families_Mega_win_Mega_win.skel",
+   "bones": 42,
+   "pieces": 57,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     1.17,
+     41
+    ],
+    [
+     "idle",
+     6,
+     35
+    ],
+    [
+     "out",
+     0.5,
+     31
+    ]
+   ]
+  },
+  {
+   "name": "families_ReelBoard_Board.skel",
+   "bones": 43,
+   "pieces": 40,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     4,
+     4
+    ],
+    [
+     "coils_on",
+     0.3,
+     0
+    ],
+    [
+     "coils_loop",
+     1.2,
+     0
+    ],
+    [
+     "coils_off",
+     0.35,
+     0
+    ],
+    [
+     "fx_coil_zap_top",
+     0.45,
+     9
+    ],
+    [
+     "fx_coil_zap_bottom",
+     0.45,
+     9
+    ],
+    [
+     "fx_coil_zap_left",
+     0.45,
+     9
+    ],
+    [
+     "fx_coil_zap_right",
+     0.45,
+     9
+    ],
+    [
+     "fx_coil_surge",
+     1.15,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "families_Scatter_Scatter.skel",
+   "bones": 90,
+   "pieces": 71,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     0.8,
+     27
+    ],
+    [
+     "idle",
+     6,
+     25
+    ],
+    [
+     "win",
+     2.4,
+     51
+    ],
+    [
+     "enter_ss",
+     0.8,
+     15
+    ],
+    [
+     "idle_ss",
+     3,
+     16
+    ],
+    [
+     "win_ss",
+     2.4,
+     42
+    ],
+    [
+     "enter_2",
+     0.8,
+     31
+    ],
+    [
+     "enter_3",
+     0.8,
+     35
+    ],
+    [
+     "enter_4",
+     0.8,
+     38
+    ],
+    [
+     "trigger",
+     2.4,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "families_Super_win_Super_win.skel",
+   "bones": 39,
+   "pieces": 57,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     1.17,
+     38
+    ],
+    [
+     "idle",
+     6,
+     37
+    ],
+    [
+     "out",
+     0.5,
+     34
+    ]
+   ]
+  },
+  {
+   "name": "families_Vortex_Vortex.skel",
+   "bones": 10,
+   "pieces": 7,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     0.8,
+     2
+    ],
+    [
+     "idle",
+     5,
+     1
+    ],
+    [
+     "win",
+     3.33,
+     1
+    ],
+    [
+     "explode",
+     0.6,
+     1
+    ],
+    [
+     "fx_land",
+     0.6,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "families_Wild_Wild.skel",
+   "bones": 46,
+   "pieces": 40,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     0.8,
+     7
+    ],
+    [
+     "idle",
+     6,
+     16
+    ],
+    [
+     "win",
+     2.4,
+     23
+    ],
+    [
+     "born",
+     0.92,
+     23
+    ]
+   ]
+  },
+  {
+   "name": "families_symbols_symbols.skel",
+   "bones": 4,
+   "pieces": 12,
+   "springs": 0,
+   "anims": [
+    [
+     "C1_setup",
+     0,
+     0
+    ],
+    [
+     "C1_idle",
+     4.2,
+     1
+    ],
+    [
+     "C1_land",
+     0.42,
+     1
+    ],
+    [
+     "C1_win",
+     0.9,
+     1
+    ],
+    [
+     "C1_explode",
+     0.31,
+     1
+    ],
+    [
+     "C1_pop",
+     0.4,
+     1
+    ],
+    [
+     "C2_setup",
+     0,
+     0
+    ],
+    [
+     "C2_idle",
+     4.2,
+     1
+    ],
+    [
+     "C2_land",
+     0.42,
+     1
+    ],
+    [
+     "C2_win",
+     0.9,
+     1
+    ],
+    [
+     "C2_explode",
+     0.31,
+     1
+    ],
+    [
+     "C2_pop",
+     0.4,
+     1
+    ],
+    [
+     "C3_setup",
+     0,
+     0
+    ],
+    [
+     "C3_idle",
+     4.2,
+     1
+    ],
+    [
+     "C3_land",
+     0.42,
+     1
+    ],
+    [
+     "C3_win",
+     0.9,
+     1
+    ],
+    [
+     "C3_explode",
+     0.31,
+     1
+    ],
+    [
+     "C3_pop",
+     0.4,
+     1
+    ]
+   ]
+  }
+ ]
+}

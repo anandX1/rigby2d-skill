@@ -1,0 +1,591 @@
+{
+ "id": "valkyrie__odins-vault",
+ "name": "Odins Vault",
+ "studio": "valkyrie",
+ "released": "2026-08-15",
+ "theme": "Norse gods, Odin and his vault",
+ "tone": "serious, heroic",
+ "premise": "Odin looks at the board and turns ordinary symbols into gold.",
+ "style": "semi-real painted",
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv is co-owner, announced by the studio 24 Mar 2026; site also links streamer ProdigyDDK",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/ValkyrieXStudio/status/2036566454170997152"
+  },
+  {
+   "type": "special terms",
+   "status": "CONFIRMED",
+   "detail": "max win 500,000x",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/games/valkyrie/odins-vault"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Battle pass, weekly raffles and challenges (own site)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://valkyriestudio.gg/"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #1 by turnover the month before release (best ever before: #1)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 74525,
+  "players_all": 271512,
+  "bets": 45281413,
+  "turnover": 127738526,
+  "days_per_player_adj": 1.61,
+  "hold": 0.71,
+  "date": "2026-12-23",
+  "best_month": 130264,
+  "times_studio_middle": 3.1,
+  "left_two_months_after_best": 0.56,
+  "players_by_month": [
+   125947,
+   130264,
+   82975,
+   73383,
+   57697
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 6,
+  "win_type": "collect money symbols; symbol wins too",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 500000,
+   "guarantees": null,
+   "max_one_in": 26366441,
+   "no_win": 0.952,
+   "above_price": 0.0107
+  },
+  {
+   "name": "ante",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 500000,
+   "guarantees": "more chance of features",
+   "max_one_in": 8704811,
+   "no_win": 0.9398,
+   "above_price": 0.029
+  },
+  {
+   "name": "degenante",
+   "price": 25,
+   "rtp": 0.967,
+   "max": 500000,
+   "guarantees": "much more chance of features",
+   "max_one_in": 1110441,
+   "no_win": 0.9174,
+   "above_price": 0.0248
+  },
+  {
+   "name": "bonus",
+   "price": 200,
+   "rtp": 0.967,
+   "max": 500000,
+   "guarantees": "bonus round",
+   "max_one_in": 800438,
+   "no_win": 0.0,
+   "above_price": 0.188
+  },
+  {
+   "name": "superbonus",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 500000,
+   "guarantees": "stronger bonus round",
+   "max_one_in": 30925,
+   "no_win": 0.0,
+   "above_price": 0.2147
+  },
+  {
+   "name": "tricksterspin",
+   "price": 75,
+   "rtp": 0.967,
+   "max": 500000,
+   "guarantees": "one special spin",
+   "max_one_in": 389501,
+   "no_win": 0.8294,
+   "above_price": 0.0561
+  },
+  {
+   "name": "fuspin",
+   "price": 5000,
+   "rtp": 0.967,
+   "max": 500000,
+   "guarantees": "one special spin, highest price",
+   "max_one_in": 4869,
+   "no_win": 0.0,
+   "above_price": 0.2167
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "axe",
+   "tier": "high",
+   "picture": "axe",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "fang",
+   "tier": "high",
+   "picture": "fang",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "helmet",
+   "tier": "high",
+   "picture": "helmet",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "horse",
+   "tier": "high",
+   "picture": "horse",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "raven",
+   "tier": "high",
+   "picture": "raven",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "four card suits",
+   "tier": "low",
+   "picture": "carved suits",
+   "frame": null,
+   "idle": 2,
+   "land": 0.47,
+   "win": 1
+  },
+  {
+   "name": "Odin's Eye",
+   "tier": "special",
+   "picture": "the eye that picks a symbol",
+   "frame": null,
+   "idle": null,
+   "land": 0.67,
+   "win": 1.17
+  },
+  {
+   "name": "coins",
+   "tier": "special",
+   "picture": "bronze, silver, gold, ruby, sapphire, diamond and MAX coins",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1
+  },
+  {
+   "name": "collector pouches",
+   "tier": "special",
+   "picture": "green pouch and golden pouch",
+   "frame": null,
+   "idle": null,
+   "land": 0.47,
+   "win": 1
+  },
+  {
+   "name": "multiplier",
+   "tier": "special",
+   "picture": "multiplier piece",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1.13
+  },
+  {
+   "name": "redrop",
+   "tier": "special",
+   "picture": "redrop piece",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1
+  },
+  {
+   "name": "scatter",
+   "tier": "special",
+   "picture": "bonus sign",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1.33
+  }
+ ],
+ "specials": [
+  {
+   "name": "Odin's Eye",
+   "rule": "Picks one symbol type; all of them turn into mystery symbols."
+  },
+  {
+   "name": "Mystery symbols",
+   "rule": "Open as coins or as special pieces."
+  },
+  {
+   "name": "Collector",
+   "rule": "Adds up the coins. The super version does it twice."
+  },
+  {
+   "name": "Multipliers",
+   "rule": "One for the whole total, one for the board."
+  },
+  {
+   "name": "Upgrader",
+   "rule": "Makes coins more valuable."
+  },
+  {
+   "name": "Redrop",
+   "rule": "Drops new symbols for another try."
+  },
+  {
+   "name": "Eye Meter",
+   "rule": "Fills as the Eye works."
+  }
+ ],
+ "act": {
+  "one_sentence": "Odin's Eye turns every copy of one symbol into gold.",
+  "trigger": "Odin's Eye lands",
+  "changes": "all copies of one symbol flip together",
+  "number": "coin values times the multipliers",
+  "cap": "500,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Four bonus tiers",
+   "trigger": "3 or more scatters; 200x or 1,000x",
+   "spins": null,
+   "rule": "Each tier has its own room and stronger tools.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.952,
+  "below_price": 0.0373,
+  "above_price": 0.0107,
+  "median_win": null,
+  "odds": {
+   "2": 0.00918,
+   "5": 0.00815,
+   "10": 0.00695,
+   "50": 0.00377,
+   "100": 0.00161,
+   "1000": 6.18e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 193.4,
+  "bonus_median": null,
+  "sd": 169.4,
+  "median_win_band": [
+   0,
+   0.25
+  ],
+  "bonus_median_band": [
+   100,
+   250
+  ],
+  "bonus_measured_on": "bonus at 200x"
+ },
+ "wins": [
+  {
+   "tier": "nice",
+   "from_x": null,
+   "seconds": 3.6,
+   "beats": "in 1.13 s, hold 2 s, out 0.47 s"
+  },
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 3.6,
+   "beats": "same length"
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 3.63,
+   "beats": "same length"
+  },
+  {
+   "tier": "insane",
+   "from_x": null,
+   "seconds": 3.6,
+   "beats": "same length"
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 3.57,
+   "beats": "same length"
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "whole Odin, seen straight on, standing",
+  "pieces": 194,
+  "bones": 329,
+  "meshes": null,
+  "springs": 54,
+  "animations": [
+   {
+    "name": "coin_feature",
+    "seconds": 2.17,
+    "trigger": "coins are collected"
+   },
+   {
+    "name": "eye_feature",
+    "seconds": 2.4,
+    "trigger": "Odin's Eye lands"
+   },
+   {
+    "name": "idle",
+    "seconds": 4,
+    "trigger": "waiting"
+   },
+   {
+    "name": "multi_win",
+    "seconds": 2.17,
+    "trigger": "a multiplier lands"
+   }
+  ],
+  "expressions": [
+   "stern",
+   "eye glowing"
+  ]
+ },
+ "effects": [
+  {
+   "event": "change of room",
+   "type": "full-screen transition",
+   "seconds": 1,
+   "camera": null
+  },
+  {
+   "event": "symbols flip to mystery",
+   "type": "each symbol turns over",
+   "seconds": 0.7,
+   "camera": null
+  }
+ ],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": "right, about 78% of the screen height",
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "gullet-study",
+   "what": "Our study of dark painted games",
+   "path": "docs/research/gullet/STUDY.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "screen",
+    "symbols"
+   ]
+  },
+  {
+   "id": "hunts",
+   "what": "Player-side bonus hunt data",
+   "path": "docs/research/sink-or-roll-maths/08-player-money-data.md",
+   "date": "2026-12-06",
+   "label": "SOURCE",
+   "fields": [
+    "maths"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Whether symbols pay by lines, ways or count is not saved.",
+  "Pay table not saved.",
+  "Spins per bonus tier not saved.",
+  "How often a bonus comes by itself is not measured.",
+  "No sound was measured.",
+  "Loading time and spin time not measured.",
+  "Board share and main colours not measured.",
+  "Four bonus tiers exist but only two can be bought; the names are not saved."
+ ],
+ "set": "older ten",
+ "look_tags": {
+  "look": "semi-real painted",
+  "big_face": "yes",
+  "cast": "one character",
+  "dominant_colour": "brown",
+  "main_mechanic": "collect"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

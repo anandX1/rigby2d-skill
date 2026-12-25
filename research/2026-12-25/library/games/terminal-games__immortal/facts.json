@@ -1,0 +1,336 @@
+{
+ "id": "terminal-games__immortal",
+ "name": "Immortal",
+ "studio": "terminal-games",
+ "released": "2026-10-15",
+ "theme": "Greek ruins",
+ "tone": "epic",
+ "premise": "A pillar in front of the board doubles after every winning board.",
+ "style": null,
+ "advantages": [
+  {
+   "type": "special terms",
+   "status": "CONFIRMED",
+   "detail": "max win 500,000x",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/games/terminal-games/immortal"
+  },
+  {
+   "type": "unusual pattern",
+   "status": "MEASURED",
+   "detail": "Older games of this studio rose together with two former Stake house studios on 10-16 Dec 2026 (shared push, cause unknown); this game x0.99 against the typical game",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #8 by turnover the month before release (best ever before: #6)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 9595,
+  "players_all": 82479,
+  "bets": 4052200,
+  "turnover": 5205724,
+  "days_per_player_adj": 1.22,
+  "hold": 0.82,
+  "date": "2026-12-23",
+  "best_month": 67222,
+  "players_by_month": [
+   67222,
+   24337,
+   7686
+  ]
+ },
+ "board": {
+  "cols": 6,
+  "rows": 5,
+  "win_type": "8 or more of the same symbol anywhere, winners fall away",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "Ante bet",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 500000.0,
+   "guarantees": "higher bonus chance",
+   "max_one_in": 8700000,
+   "above_price": 0.033
+  },
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 500000.0,
+   "guarantees": null,
+   "max_one_in": 26400000,
+   "above_price": 0.012
+  },
+  {
+   "name": "Bonus buy",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 500000.0,
+   "guarantees": "Bonus",
+   "max_one_in": 500000,
+   "above_price": 0.31
+  },
+  {
+   "name": "Mult 32",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 500000.0,
+   "guarantees": "pillar starts at x32",
+   "max_one_in": 385000,
+   "above_price": 0.085
+  },
+  {
+   "name": "Mult 4096",
+   "price": 5000.0,
+   "rtp": 0.967,
+   "max": 500000.0,
+   "guarantees": "pillar starts at x4,096",
+   "max_one_in": 3000,
+   "above_price": 0.219
+  },
+  {
+   "name": "Mystery",
+   "price": 500.0,
+   "rtp": 0.967,
+   "max": 500000.0,
+   "guarantees": "one bonus at random",
+   "max_one_in": 13000,
+   "above_price": 0.161
+  },
+  {
+   "name": "Omega",
+   "price": 1000.0,
+   "rtp": 0.967,
+   "max": 500000.0,
+   "guarantees": "Omega",
+   "max_one_in": 10000,
+   "above_price": 0.2
+  },
+  {
+   "name": "Super bonus",
+   "price": 300.0,
+   "rtp": 0.967,
+   "max": 500000.0,
+   "guarantees": "Super",
+   "max_one_in": 185000,
+   "above_price": 0.19
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Front pillar",
+   "rule": "Starts at x2, multiplies every win and doubles after each winning board. In the base game it goes back each spin."
+  },
+  {
+   "name": "Bonus symbols",
+   "rule": "Stay in place while wins fall away."
+  }
+ ],
+ "act": {
+  "one_sentence": "A pillar doubles every time the board wins again.",
+  "trigger": "a winning board",
+  "changes": "the number on the pillar",
+  "number": "x2, x4, x8 ...",
+  "cap": "500,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Bonus",
+   "trigger": "3 Bonus symbols, or 100x",
+   "spins": "8",
+   "rule": "The pillar keeps its number between spins.",
+   "retrigger": "+1 for each Bonus symbol"
+  },
+  {
+   "name": "Super",
+   "trigger": "4, or 300x",
+   "spins": "8",
+   "rule": "Higher start.",
+   "retrigger": "+1"
+  },
+  {
+   "name": "Epic",
+   "trigger": "5",
+   "spins": "8",
+   "rule": "Higher start.",
+   "retrigger": "+1"
+  },
+  {
+   "name": "Omega",
+   "trigger": "6, or 1,000x",
+   "spins": "8",
+   "rule": "Highest start.",
+   "retrigger": "+1"
+  }
+ ],
+ "maths": {
+  "no_win": 0.83,
+  "below_price": 0.137,
+  "above_price": 0.033,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 141.7
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "audit",
+   "what": "Our audit of unfair help",
+   "path": "docs/research/dark-comedy/13-ADVANTAGE-AUDIT.md",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "stats"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Symbols, picture sheets, timing and sound not studied yet."
+ ],
+ "set": "first",
+ "audit": {
+  "fairness": 1,
+  "reasons": "shared rise with house studios; fame carried in",
+  "usable_for": "Craft, maths, return play. Reach not explained: do not use as proof of demand",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

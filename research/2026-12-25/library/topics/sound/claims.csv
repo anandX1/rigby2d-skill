@@ -1,0 +1,12 @@
+id,claim,number,source_ids,label,confidence,limits
+SSC1,The biggest win sound is 13 to 25 dB louder than an everyday sound in top slots; about 20 dB is a good target.,13-25 dB,SS1,MEASURED,high,"Ten games, chosen by us. Strongest 0.4 s, some measured as a whole file."
+SSC2,A reel stop is a soft deep thump that is heard within 20 to 40 ms.,20-40 ms,SS1,MEASURED,medium,Few games measured this closely.
+SSC3,A big win has its own song of 4 to 9 seconds and each size is louder than the last.,4-9 s,SS1,MEASURED,medium,Ten games.
+SSC4,Bonus music is about 5 dB hotter than base music.,5 dB,SS1,MEASURED,medium,Seen in the games with separate bonus music.
+SSC5,Most top games pack every sound into one file of 3 to 8 MB.,1.2-8.3 MB,SS1,MEASURED,high,Ten games.
+SSC6,Pleasure in music comes twice: while waiting for the peak and at the peak.,,SS2,SOURCE,high,"Small laboratory study of music, not of slots."
+SSC7,Rhythm of medium complexity gives the most pleasure and urge to move.,,SS3,SOURCE,high,"Online ratings of drum patterns, not slot music."
+SSC8,"A surprise feels good when we were sure, and a confirmation feels good when we were unsure.",,SS4,SOURCE,medium,"Chord sequences, not games."
+SSC9,"With sound on, players remembered 24% too many wins against 15% in silence, because losses were played like wins. This is a limit on our design: no win sound at or below the price.",24% against 15%,SS5,SOURCE,medium,News summary of a study; the paper was not opened.
+SSC10,A phone game should sit near -18 LUFS over a whole session.,-18 LUFS,SS6,SOURCE,medium,"General game advice, not slots."
+SSC11,"One minute of stereo music takes about 21 MB of memory once unpacked, so keep one song unpacked at a time.",21 MB a minute,SS1,MEASURED,high,Arithmetic for 44.1 kHz stereo.

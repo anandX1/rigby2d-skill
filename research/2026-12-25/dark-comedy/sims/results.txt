@@ -1,0 +1,70 @@
+== topple | 1,000,000 base spins, 100,000 bonuses, seed 11, 69s | bonus 1 in 220 (design)
+   return 0.9883 = spins 0.617 + bonus 0.372 (standard error 0.0069)
+   base: nothing 85.2% | above price 9.2% | under price but not zero 5.7% | act shows 1 in 1 | act and paid 14.4%
+   10x+ 1 in 51 | 100x+ 1 in 1,114 | 1,000x+ 1 in 143,791 | max 20,000x: base never, with bonus 1 in 511,628
+   bonus: average 81.8x, price at 96% 85x | median 35.7x = 42% of price | nothing 0.0% | under 1/4 price 33.1% | above price 23.7% | 5x price+ 1 in 49 | 10x price+ 1 in 377 | max 1 in 2,326 | acts 5.7 | end number 16.6
+   spread: base spin 29.5 per bet, bonus 5.0 per price
+   base bands  0-0.05:85.613% 0.05-0.25:2.452% 0.25-0.5:1.759% 0.5-1:1.461% 1-2:2.105% 2-5:3.126% 5-10:1.902% 10-25:1.202% 25-50:0.340% 50-100:0.039% 100-250:0.001% 250-1000:0.000% 1000-1e+09:0.000%
+== between | 1,000,000 base spins, 100,000 bonuses, seed 11, 7s | bonus 1 in 220 (design)
+   return 0.9666 = spins 0.597 + bonus 0.369 (standard error 0.0070)
+   base: nothing 85.4% | above price 10.3% | under price but not zero 4.3% | act shows 1 in 9 | act and paid 10.9%
+   10x+ 1 in 59 | 100x+ 1 in 950 | 1,000x+ 1 in 458,333 | max 20,000x: base never, with bonus 1 in 468,085
+   bonus: average 81.3x, price at 96% 85x | median 47.1x = 56% of price | nothing 0.2% | under 1/4 price 24.5% | above price 28.7% | 5x price+ 1 in 164 | 10x price+ 1 in 1,923 | max 1 in 2,128 | acts 6.2 | end number 26.6
+   spread: base spin 30.2 per bet, bonus 5.2 per price
+   base bands  0-0.05:85.855% 0.05-0.25:3.063% 0.25-0.5:0.204% 0.5-1:1.034% 1-2:2.479% 2-5:4.333% 5-10:1.749% 10-25:0.823% 25-50:0.432% 50-100:0.026% 100-250:0.000% 250-1000:0.000% 1000-1e+09:0.000%
+== shove | 1,000,000 base spins, 100,000 bonuses, seed 11, 21s | bonus 1 in 220 (design)
+   return 0.9860 = spins 0.626 + bonus 0.360 (standard error 0.0069)
+   base: nothing 81.0% | above price 12.1% | under price but not zero 7.0% | act shows 1 in 9 | act and paid 11.1%
+   10x+ 1 in 62 | 100x+ 1 in 856 | 1,000x+ 1 in 176,000 | max 20,000x: base never, with bonus 1 in 578,947
+   bonus: average 79.1x, price at 96% 82x | median 41.2x = 50% of price | nothing 1.3% | under 1/4 price 31.0% | above price 28.2% | 5x price+ 1 in 80 | 10x price+ 1 in 654 | max 1 in 2,632 | acts 4.5 | end number 29.9
+   spread: base spin 27.7 per bet, bonus 4.9 per price
+   base bands  0-0.05:81.411% 0.05-0.25:1.369% 0.25-0.5:2.421% 0.5-1:3.196% 1-2:3.696% 2-5:4.552% 5-10:2.120% 10-25:0.967% 25-50:0.202% 50-100:0.052% 100-250:0.013% 250-1000:0.002% 1000-1e+09:0.000%
+== ban | 1,000,000 base spins, 100,000 bonuses, seed 11, 28s | bonus 1 in 220 (design)
+   return 0.9616 = spins 0.630 + bonus 0.332 (standard error 0.0059)
+   base: nothing 77.7% | above price 11.0% | under price but not zero 11.3% | act shows 1 in 7 | act and paid 4.4%
+   10x+ 1 in 64 | 100x+ 1 in 1,148 | 1,000x+ 1 in 38,529 | max 20,000x: base never, with bonus never
+   bonus: average 73.0x, price at 96% 76x | median 22.8x = 30% of price | nothing 1.3% | under 1/4 price 44.9% | above price 19.3% | 5x price+ 1 in 30 | 10x price+ 1 in 96 | max never | acts 1.8 | end number 2.5
+   spread: base spin 20.7 per bet, bonus 3.8 per price
+   base bands  0-0.05:78.198% 0.05-0.25:0.000% 0.25-0.5:3.561% 0.5-1:7.731% 1-2:5.131% 2-5:3.117% 5-10:1.024% 10-25:0.783% 25-50:0.310% 50-100:0.122% 100-250:0.023% 250-1000:0.000% 1000-1e+09:0.000%
+== walls | 1,000,000 base spins, 100,000 bonuses, seed 11, 7s | bonus 1 in 220 (design)
+   return 0.9899 = spins 0.633 + bonus 0.357 (standard error 0.0086)
+   base: nothing 79.0% | above price 15.1% | under price but not zero 5.9% | act shows 1 in 5 | act and paid 20.5%
+   10x+ 1 in 96 | 100x+ 1 in 1,073 | 1,000x+ 1 in 19,298 | max 20,000x: base never, with bonus 1 in 22,000,000
+   bonus: average 78.4x, price at 96% 82x | median 13.9x = 17% of price | nothing 6.7% | under 1/4 price 57.3% | above price 19.8% | 5x price+ 1 in 24 | 10x price+ 1 in 71 | max 1 in 100,000 | acts 6.2 | end number 6.3
+   spread: base spin 19.2 per bet, bonus 3.0 per price
+   base bands  0-0.05:79.493% 0.05-0.25:0.000% 0.25-0.5:0.000% 0.5-1:5.879% 1-2:6.683% 2-5:5.185% 5-10:1.977% 10-25:0.648% 25-50:0.094% 50-100:0.027% 100-250:0.010% 250-1000:0.004% 1000-1e+09:0.001%
+== topple | 1,000,000 base spins, 100,000 bonuses, seed 77, 29s | bonus 1 in 220 (design)
+   return 0.9979 = spins 0.624 + bonus 0.374 (standard error 0.0068)
+   base: nothing 85.1% | above price 9.2% | under price but not zero 5.7% | act shows 1 in 1 | act and paid 14.4%
+   10x+ 1 in 50 | 100x+ 1 in 1,098 | 1,000x+ 1 in 127,168 | max 20,000x: base never, with bonus 1 in 536,585
+   bonus: average 82.3x, price at 96% 86x | median 35.7x = 42% of price | nothing 0.0% | under 1/4 price 32.8% | above price 24.0% | 5x price+ 1 in 47 | 10x price+ 1 in 376 | max 1 in 2,439 | acts 5.7 | end number 16.7
+   spread: base spin 28.9 per bet, bonus 4.9 per price
+   base bands  0-0.05:85.569% 0.05-0.25:2.462% 0.25-0.5:1.783% 0.5-1:1.450% 1-2:2.060% 2-5:3.180% 5-10:1.889% 10-25:1.220% 25-50:0.342% 50-100:0.045% 100-250:0.001% 250-1000:0.000% 1000-1e+09:0.000%
+== between | 1,000,000 base spins, 100,000 bonuses, seed 77, 3s | bonus 1 in 220 (design)
+   return 0.9742 = spins 0.598 + bonus 0.376 (standard error 0.0074)
+   base: nothing 85.4% | above price 10.3% | under price but not zero 4.3% | act shows 1 in 9 | act and paid 10.9%
+   10x+ 1 in 59 | 100x+ 1 in 941 | 1,000x+ 1 in 372,881 | max 20,000x: base never, with bonus 1 in 415,094
+   bonus: average 82.8x, price at 96% 86x | median 47.5x = 55% of price | nothing 0.2% | under 1/4 price 24.8% | above price 28.1% | 5x price+ 1 in 168 | 10x price+ 1 in 1,429 | max 1 in 1,887 | acts 6.2 | end number 26.7
+   spread: base spin 32.0 per bet, bonus 5.4 per price
+   base bands  0-0.05:85.863% 0.05-0.25:3.085% 0.25-0.5:0.208% 0.5-1:1.043% 1-2:2.506% 2-5:4.272% 5-10:1.724% 10-25:0.832% 25-50:0.439% 50-100:0.028% 100-250:0.000% 250-1000:0.000% 1000-1e+09:0.000%
+== shove | 1,000,000 base spins, 100,000 bonuses, seed 77, 17s | bonus 1 in 220 (design)
+   return 0.9846 = spins 0.628 + bonus 0.357 (standard error 0.0068)
+   base: nothing 80.9% | above price 12.1% | under price but not zero 7.0% | act shows 1 in 9 | act and paid 11.2%
+   10x+ 1 in 62 | 100x+ 1 in 865 | 1,000x+ 1 in 146,667 | max 20,000x: base never, with bonus 1 in 628,571
+   bonus: average 78.6x, price at 96% 82x | median 40.8x = 50% of price | nothing 1.2% | under 1/4 price 31.2% | above price 28.3% | 5x price+ 1 in 75 | 10x price+ 1 in 595 | max 1 in 2,857 | acts 4.5 | end number 29.8
+   spread: base spin 26.8 per bet, bonus 4.7 per price
+   base bands  0-0.05:81.399% 0.05-0.25:1.353% 0.25-0.5:2.426% 0.5-1:3.193% 1-2:3.698% 2-5:4.571% 5-10:2.126% 10-25:0.963% 25-50:0.202% 50-100:0.055% 100-250:0.012% 250-1000:0.002% 1000-1e+09:0.000%
+== ban | 1,000,000 base spins, 100,000 bonuses, seed 77, 17s | bonus 1 in 220 (design)
+   return 0.9752 = spins 0.636 + bonus 0.339 (standard error 0.0061)
+   base: nothing 77.7% | above price 11.0% | under price but not zero 11.3% | act shows 1 in 7 | act and paid 4.5%
+   10x+ 1 in 63 | 100x+ 1 in 1,127 | 1,000x+ 1 in 35,831 | max 20,000x: base never, with bonus 1 in 22,000,000
+   bonus: average 74.6x, price at 96% 78x | median 22.3x = 29% of price | nothing 1.3% | under 1/4 price 46.2% | above price 18.6% | 5x price+ 1 in 30 | 10x price+ 1 in 96 | max 1 in 100,000 | acts 1.8 | end number 2.5
+   spread: base spin 22.1 per bet, bonus 4.0 per price
+   base bands  0-0.05:78.172% 0.05-0.25:0.000% 0.25-0.5:3.543% 0.5-1:7.745% 1-2:5.146% 2-5:3.107% 5-10:1.036% 10-25:0.792% 25-50:0.309% 50-100:0.127% 100-250:0.025% 250-1000:0.000% 1000-1e+09:0.000%
+== walls | 1,000,000 base spins, 100,000 bonuses, seed 77, 8s | bonus 1 in 220 (design)
+   return 0.9740 = spins 0.619 + bonus 0.356 (standard error 0.0074)
+   base: nothing 79.1% | above price 15.1% | under price but not zero 5.8% | act shows 1 in 5 | act and paid 20.5%
+   10x+ 1 in 100 | 100x+ 1 in 1,080 | 1,000x+ 1 in 18,152 | max 20,000x: base never, with bonus never
+   bonus: average 78.2x, price at 96% 81x | median 14.2x = 17% of price | nothing 6.4% | under 1/4 price 56.9% | above price 20.0% | 5x price+ 1 in 24 | 10x price+ 1 in 71 | max never | acts 6.2 | end number 6.3
+   spread: base spin 17.9 per bet, bonus 2.9 per price
+   base bands  0-0.05:79.520% 0.05-0.25:0.000% 0.25-0.5:0.000% 0.5-1:5.840% 1-2:6.742% 2-5:5.176% 5-10:1.978% 10-25:0.618% 25-50:0.086% 50-100:0.025% 100-250:0.010% 250-1000:0.004% 1000-1e+09:0.001%

@@ -1,0 +1,502 @@
+{
+ "id": "pocket-play__stinking-rich",
+ "name": "Stinking Rich",
+ "studio": "pocket-play",
+ "released": "2026-12-07",
+ "theme": "rich skunk",
+ "tone": "smelly joke",
+ "premise": "A rich skunk sprays the board and the stink makes money.",
+ "style": "flat cartoon",
+ "advantages": [
+  {
+   "type": "unusual pattern",
+   "status": "MEASURED",
+   "detail": "Older games of this studio rose together with two former Stake house studios on 10-16 Dec 2026 (shared push, cause unknown); this game too new to test",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #14 by turnover the month before release (best ever before: #7)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 13927,
+  "players_all": 13927,
+  "bets": 872605,
+  "turnover": 1643244,
+  "days_per_player_adj": null,
+  "hold": null,
+  "date": "2026-12-23",
+  "best_month": 13927,
+  "players_by_month": [
+   13927
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 5,
+  "win_type": "falling symbols; exact win rule not saved",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 1600000,
+   "above_price": 0.043
+  },
+  {
+   "name": "Ante1",
+   "price": 2.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 1200000,
+   "above_price": 0.037
+  },
+  {
+   "name": "Ante2",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 991000,
+   "above_price": 0.037
+  },
+  {
+   "name": "Ante3",
+   "price": 4.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 792000,
+   "above_price": 0.039
+  },
+  {
+   "name": "Ante4",
+   "price": 5.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 633000,
+   "above_price": 0.04
+  },
+  {
+   "name": "Ante5",
+   "price": 6.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 506000,
+   "above_price": 0.042
+  },
+  {
+   "name": "Ante6",
+   "price": 7.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 405000,
+   "above_price": 0.045
+  },
+  {
+   "name": "Ante7",
+   "price": 8.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 323000,
+   "above_price": 0.048
+  },
+  {
+   "name": "Ante8",
+   "price": 10.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 258000,
+   "above_price": 0.052
+  },
+  {
+   "name": "Ante9",
+   "price": 12.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 207000,
+   "above_price": 0.056
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "bonus",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": 2,
+   "land": 0.6,
+   "win": 1.2
+  },
+  {
+   "name": "h1",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 0.97
+  },
+  {
+   "name": "h2",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 0.97
+  },
+  {
+   "name": "h3",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 0.97
+  },
+  {
+   "name": "h4",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 0.97
+  },
+  {
+   "name": "l1",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 0.83
+  },
+  {
+   "name": "l2",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 0.83
+  },
+  {
+   "name": "l3",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 0.83
+  },
+  {
+   "name": "l4",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 0.83
+  },
+  {
+   "name": "l5",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 0.83
+  },
+  {
+   "name": "wild",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.6,
+   "win": 1
+  }
+ ],
+ "specials": [
+  {
+   "name": "Tail",
+   "rule": "The skunk sprays card symbols off the board."
+  },
+  {
+   "name": "Global multiplier",
+   "rule": "A plaque above the board counts up with each spray."
+  }
+ ],
+ "act": {
+  "one_sentence": "A skunk sprays symbols off the board and the number above it climbs.",
+  "trigger": "Tail symbol",
+  "changes": "symbols dissolve and new ones fall",
+  "number": "multiplier plaque",
+  "cap": "25,000x a round"
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.719,
+  "below_price": 0.238,
+  "above_price": 0.043,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 45.2
+ },
+ "wins": [
+  {
+   "tier": "small",
+   "from_x": null,
+   "seconds": 2.27,
+   "beats": null
+  },
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 2.27,
+   "beats": null
+  },
+  {
+   "tier": "super",
+   "from_x": null,
+   "seconds": 3.7,
+   "beats": null
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 5.17,
+   "beats": null
+  },
+  {
+   "tier": "epic",
+   "from_x": null,
+   "seconds": 7.13,
+   "beats": null
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 8.63,
+   "beats": null
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": 2.27,
+  "big_win": 2.27,
+  "bonus_intro": 1.17
+ },
+ "mascot": {
+  "body": "only in the logo and as the Tail symbol",
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [
+  {
+   "event": "scene zoom",
+   "type": "camera",
+   "seconds": 1.5,
+   "camera": "zoom"
+  },
+  {
+   "event": "scene zoom",
+   "type": "camera",
+   "seconds": 0.97,
+   "camera": "zoom"
+  },
+  {
+   "event": "scene shake",
+   "type": "camera",
+   "seconds": 0.35,
+   "camera": "shake"
+  },
+  {
+   "event": "board shake",
+   "type": "camera",
+   "seconds": 0.35,
+   "camera": "shake"
+  }
+ ],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": "40% of the width, 82% of the height",
+  "mascot_side": "none",
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "theme-card",
+   "what": "Our theme study card",
+   "path": "studio/library/slots/theme-study/cards/stinking-rich.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "board",
+    "symbols",
+    "screen",
+    "mascot",
+    "wins",
+    "effects",
+    "sound",
+    "timing",
+    "specials",
+    "bonuses",
+    "paytable"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Sound not measured."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "flat cartoon",
+  "big_face": "no",
+  "cast": "one character",
+  "dominant_colour": "green",
+  "main_mechanic": "unknown"
+ },
+ "audit": {
+  "fairness": 1,
+  "reasons": "shared rise with house studios; fame carried in",
+  "usable_for": "Craft, maths, return play. Reach not explained: do not use as proof of demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

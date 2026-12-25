@@ -1,0 +1,93 @@
+act,game,platform,released,metric,value,accessed,source_id,label,note
+pop/clear groups,Candy Crush Saga,iOS,2012-11,US App Store ratings,4074273,2026-12-25,CG001,MEASURED,
+pop/clear groups,Royal Match,iOS,2021-02,US App Store ratings,3925930,2026-12-25,CG002,MEASURED,
+pop/clear groups,Toon Blast,iOS,2017-08,US App Store ratings,2842060,2026-12-25,CG003,MEASURED,
+pop/clear groups,Homescapes,iOS,2017-09,US App Store ratings,2181625,2026-12-25,CG004,MEASURED,
+pop/clear groups,Toy Blast,iOS,2015-01,US App Store ratings,1209908,2026-12-25,CG003,MEASURED,
+pop/clear groups,Bubble Shooter Panda Pop,iOS,2013-12,US App Store ratings,490663,2026-12-25,CG005,MEASURED,
+pop/clear groups,Bubble Shooter: Pop & Blast,iOS,2013-02,US App Store ratings,352261,2026-12-25,CG005,MEASURED,
+pop/clear groups,Antistress - Relaxing games,iOS,2017-02,US App Store ratings,100215,2026-12-25,CG006,MEASURED,
+pop/clear groups,Bloons TD 6,Steam,,Steam reviews (positive+negative),357630,2026-12-25,CG007,MEASURED,"SteamSpy owner estimate 5-10M. Tower defence: popping is the reward, not the input"
+pop/clear groups,Puzzle Bobble,,1994-06,arcade chart,"No.2 arcade game in Japan, Feb 1995 (Game Machine chart)",2026-12-25,CG008,SOURCE,
+cutting/slicing,Fruit Ninja,iOS,2010-12,US App Store ratings,383016,2026-12-25,CG009,MEASURED,
+cutting/slicing,Fruit Ninja 2,iOS,2020-11,US App Store ratings,117987,2026-12-25,CG009,MEASURED,
+cutting/slicing,Fruit Ninja (all versions),,2010-04,downloads,1 billion downloads by 2015,2026-12-25,CG010,SOURCE,company-reported
+cutting/slicing,Cut the Rope,iOS,2015-09 listing (game 2010),US App Store ratings,289680,2026-12-25,CG011,MEASURED,
+cutting/slicing,Cut the Rope 2,iOS,2016-01,US App Store ratings,57841,2026-12-25,CG011,MEASURED,
+cutting/slicing,Cut the Rope (series),,2010-10,downloads,over 1 billion downloads by 2018,2026-12-25,CG012,SOURCE,"company claim, weakly cited"
+cutting/slicing,Slice It All!,iOS,2021-03,US App Store ratings,339565,2026-12-25,CG013,MEASURED,
+toppling/knocking down,Angry Birds 2,iOS,2015-07,US App Store ratings,1592429,2026-12-25,CG014,MEASURED,
+toppling/knocking down,Angry Birds (original),,2009-12,chart/downloads,275 days at No.1 paid app; 50M downloads Dec 2010,2026-12-25,CG015,SOURCE,
+toppling/knocking down,Angry Birds Friends,iOS,2013-05,US App Store ratings,144966,2026-12-25,CG014,MEASURED,
+toppling/knocking down,Smash Fest!,iOS,2025-12,US App Store ratings,624053,2026-12-25,CG016,MEASURED,
+toppling/knocking down,Knock Balls!,iOS,2018-08,US App Store ratings,210760,2026-12-25,CG016,MEASURED,
+toppling/knocking down,Knock'em All,iOS,2020-02,US App Store ratings,206704,2026-12-25,CG017,MEASURED,
+growing by eating,Hole.io,iOS,2018-06,US App Store ratings,1974592,2026-12-25,CG018,MEASURED,
+growing by eating,All in Hole,iOS,2024-06,US App Store ratings,136277,2026-12-25,CG018,MEASURED,
+growing by eating,Snake.io,iOS,2016-04,US App Store ratings,485904,2026-12-25,CG019,MEASURED,
+growing by eating,Hungry Shark World,iOS,2016-05,US App Store ratings,635709,2026-12-25,CG020,MEASURED,
+growing by eating,Hungry Shark Evolution,iOS,2012-10,US App Store ratings,202095,2026-12-25,CG020,MEASURED,
+growing by eating,Agar.io,,2015-04,downloads,113M mobile downloads by Dec 2016,2026-12-25,CG021,SOURCE,
+growing by eating,Slither.io,,2016-03,downloads,68M+ mobile downloads by Sep 2017,2026-12-25,CG022,SOURCE,
+growing by eating,Donut County,Steam,2018,Steam reviews (positive+negative),11292,2026-12-25,CG023,MEASURED,SteamSpy owner estimate 200-500k. 
+growing by eating,Katamari Damacy REROLL,Steam,2018,Steam reviews (positive+negative),4976,2026-12-25,CG024,MEASURED,SteamSpy owner estimate 500k-1M. 
+growing by eating,Feeding Frenzy 2 Deluxe,Steam,,Steam reviews (positive+negative),2532,2026-12-25,CG025,MEASURED,SteamSpy owner estimate 100-200k. 
+smashing/breaking through,Kick the Buddy,iOS,2017-11,US App Store ratings,1045890,2026-12-25,CG026,MEASURED,
+smashing/breaking through,Kick the Buddy: Forever,iOS,2018-12,US App Store ratings,410798,2026-12-25,CG026,MEASURED,
+smashing/breaking through,Stack Ball 3D,iOS,2019-03,US App Store ratings,848188,2026-12-25,CG027,MEASURED,
+smashing/breaking through,Smash Hit,iOS,2014-03,US App Store ratings,109403,2026-12-25,CG028,MEASURED,
+smashing/breaking through,Teardown,Steam,,Steam reviews (positive+negative),130491,2026-12-25,CG029,MEASURED,SteamSpy owner estimate 2-5M. Player-made plans matter
+smashing/breaking through,Besiege,Steam,,Steam reviews (positive+negative),48375,2026-12-25,CG030,MEASURED,SteamSpy owner estimate 2-5M. Player builds the machine
+smashing/breaking through,Bricks Breaker Quest,iOS,2017-10,US App Store ratings,18022,2026-12-25,CG031,MEASURED,
+smashing/breaking through,Ballz,iOS,2017-02,US App Store ratings,71242,2026-12-25,CG032,MEASURED,
+dropping,Helix Jump,iOS,2018-02,US App Store ratings,1512788,2026-12-25,CG033,MEASURED,
+dropping,Helix Jump (claim),,2018-02,downloads,over 800M downloads,2026-12-25,CG034,SOURCE,company claim = marketing
+dropping,Peggle Deluxe,Steam,2007,Steam reviews (positive+negative),13164,2026-12-25,CG035,MEASURED,SteamSpy owner estimate 500k-1M. 
+dropping,Peglin,Steam,,Steam reviews (positive+negative),16882,2026-12-25,CG036,MEASURED,SteamSpy owner estimate 500k-1M. 
+dropping,Nubby's Number Factory,Steam,,Steam reviews (positive+negative),9433,2026-12-25,CG037,MEASURED,SteamSpy owner estimate 200-500k. 
+dropping,BALL x PIT,Steam,2025-10,all-time peak concurrent,35278,2026-12-25,CG038,MEASURED,"30-day average 1,332. Mixed act: aim and bounce"
+merging,Suika Game,,2021-12 (Switch),downloads,over 10M downloads by Jun 2024; 11M Oct 2024,2026-12-25,CG039,SOURCE,
+merging,Fruit Merge,iOS,2023-11,US App Store ratings,328781,2026-12-25,CG040,MEASURED,
+merging,QSWatermelon Fruit Merge,iOS,2023-10,US App Store ratings,24751,2026-12-25,CG040,MEASURED,
+merging,Merge Dragons!,iOS,2017-06,US App Store ratings,423568,2026-12-25,CG041,MEASURED,
+merging,Merge Magic!,iOS,2019-09,US App Store ratings,90837,2026-12-25,CG041,MEASURED,
+merging,Gossip Harbor,iOS,2022-07,US App Store ratings,222521,2026-12-25,CG042,MEASURED,
+merging,Merge Mansion,iOS,2020-09,US App Store ratings,205039,2026-12-25,CG004,MEASURED,
+merging,Merge Hotel Empire,iOS,2022-03,US App Store ratings,104750,2026-12-25,CG042,MEASURED,
+merging,2048 (Ketchapp listing),iOS,2014-03,US App Store ratings,38788,2026-12-25,CG043,MEASURED,
+merging,2048 by Gabriele Cirulli,iOS,2014-05,US App Store ratings,30347,2026-12-25,CG043,MEASURED,
+sorting/tidying,Magic Sort!,iOS,2024-05,US App Store ratings,799811,2026-12-25,CG044,MEASURED,
+sorting/tidying,Water Sort Puzzle,iOS,2020-06,US App Store ratings,324101,2026-12-25,CG044,MEASURED,
+sorting/tidying,Fill The Fridge!,iOS,2022-02,US App Store ratings,470683,2026-12-25,CG045,MEASURED,
+sorting/tidying,Triple Match 3D,iOS,2022-04,US App Store ratings,362876,2026-12-25,CG046,MEASURED,
+sorting/tidying,Goods Puzzle: Sort Challenge,iOS,2024-04,US App Store ratings,189095,2026-12-25,CG047,MEASURED,
+sorting/tidying,Goods Sort Triple Master,iOS,2022-12,US App Store ratings,137522,2026-12-25,CG047,MEASURED,
+sorting/tidying,Cake Sort,iOS,2023-05,US App Store ratings,69186,2026-12-25,CG048,MEASURED,
+sorting/tidying,Unpacking,Steam,2021,Steam reviews (positive+negative),35723,2026-12-25,CG049,MEASURED,SteamSpy owner estimate 500k-1M. 
+stacking/fitting,Block Blast,iOS,2022-04,US App Store ratings,2949530,2026-12-25,CG050,MEASURED,"Fit into grid, not a tower. Company claims 70M daily players Jan 2026"
+stacking/fitting,Tetris (all),,1984,sales,520M copies claimed by 2022,2026-12-25,CG051,SOURCE,rights holder claim
+stacking/fitting,Tetris (current app),iOS,2020-01,US App Store ratings,459915,2026-12-25,CG052,MEASURED,
+stacking/fitting,Stack,iOS,2016-02,US App Store ratings,62123,2026-12-25,CG053,MEASURED,
+stacking/fitting,Tricky Towers,Steam,2016,Steam reviews (positive+negative),12460,2026-12-25,CG054,MEASURED,SteamSpy owner estimate 1-2M. 
+pulling one more out,Jenga (physical),,1983,units sold,over 80M sets by 2019,2026-12-25,CG055,SOURCE,licensor figure
+pulling one more out,Pull the Pin,iOS,2020-01,US App Store ratings,250068,2026-12-25,CG056,MEASURED,
+pulling one more out,Tap Away 3D,iOS,2021-05,US App Store ratings,228150,2026-12-25,CG057,MEASURED,
+pulling one more out,Screwdom,iOS,2025-01,US App Store ratings,124311,2026-12-25,CG058,MEASURED,
+pulling one more out,Screw Sort 3D: Pin Puzzle,iOS,2024-09,US App Store ratings,55284,2026-12-25,CG058,MEASURED,
+pulling one more out,Screw Sort Pin Jam 3D,iOS,2024-04,US App Store ratings,49159,2026-12-25,CG058,MEASURED,
+pulling one more out,Screw Jam,iOS,2023-12,US App Store ratings,48712,2026-12-25,CG059,MEASURED,
+pushing/shoving,Push'em All,iOS,2019-09,US App Store ratings,242327,2026-12-25,CG017,MEASURED,
+pushing/shoving,Coin Dozer,iOS,2010-05,US App Store ratings,87130,2026-12-25,CG060,MEASURED,
+pushing/shoving,Coin Pusher - Vegas Mania,iOS,2022-05,US App Store ratings,1319,2026-12-25,CG060,MEASURED,
+pushing/shoving,RACCOIN: Coin Pusher Roguelike,Steam,2026-03,all-time peak concurrent,11573,2026-12-25,CG061,MEASURED,"Monthly average 4,011 Apr to 225 Nov 2026"
+filling/overfilling till burst,"Happy Glass (fill to a line, no burst)",iOS,2018-08,US App Store ratings,98663,2026-12-25,CG062,MEASURED,
+filling/overfilling till burst,Balloon Crusher,iOS,2021-07,US App Store ratings,4307,2026-12-25,CG063,MEASURED,pops balloons; does not inflate them
+filling/overfilling till burst,Balloon Crush,iOS,2013-04,US App Store ratings,1915,2026-12-25,CG063,MEASURED,pops balloons; does not inflate them
+filling/overfilling till burst,Balloon Pop Game - For Family,iOS,2017-05,US App Store ratings,956,2026-12-25,CG063,MEASURED,pops balloons; does not inflate them
+digging (added),Dig This!,iOS,2019-05,US App Store ratings,632121,2026-12-25,CG064,MEASURED,
+digging (added),Sand Balls,iOS,2019-08,US App Store ratings,286576,2026-12-25,CG064,MEASURED,
+digging (added),Dome Keeper,Steam,2022,Steam reviews (positive+negative),19914,2026-12-25,CG065,MEASURED,SteamSpy owner estimate 2-5M. 
+digging (added),A Game About Digging A Hole,Steam,2025,Steam reviews (positive+negative),19285,2026-12-25,CG066,MEASURED,SteamSpy owner estimate 1-2M. 
+cleaning/revealing (added),PowerWash Simulator,Steam,2022,Steam reviews (positive+negative),51274,2026-12-25,CG067,MEASURED,SteamSpy owner estimate 1-2M. 
+cleaning/revealing (added),PowerWash Simulator (claim),,2022,players,17M players by Mar 2025 (includes Game Pass),2026-12-25,CG068,SOURCE,company claim = marketing
+cleaning/revealing (added),Little Inferno (burning),Steam,2012,Steam reviews (positive+negative),9207,2026-12-25,CG069,MEASURED,SteamSpy owner estimate 500k-1M. 

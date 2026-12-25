@@ -1,0 +1,8 @@
+id,title,author,year,url,type,access_date,quality,sample_size,supports
+SS1,"Why slot sound feels good, and how we build it",our own study,2026,studio/library/sound/SLOT-SOUND-RESEARCH.md,repo report,2026-12-24,B,10 live games,"loudness and length of music, everyday sounds and wins"
+SS2,Anatomically distinct dopamine release during anticipation and experience of music,Salimpoor and others,2011,https://www.doi.org/10.1038/NN.2726,paper,2026-12-24,A,,two moments of pleasure: waiting and arriving
+SS3,"Syncopation, body-movement and pleasure in groove music",Witek and others,2014,https://doaj.org/article/743d9013fbde436999b78a244c718d37,paper,2026-12-24,A,,medium rhythm complexity feels best
+SS4,Uncertainty and surprise jointly predict musical pleasure,Cheung and others,2019,https://cms.mus.cam.ac.uk/publications/cheung-uncertainty-surprise/,paper,2026-12-24,A,,"surprise when sure, confirmation when unsure"
+SS5,Music in gamblers ears,University of Waterloo,,https://uwaterloo.ca/news/news/music-gamblers-ears,university news,2026-12-24,B,,players remember too many wins when sound is on
+SS6,Mastering a game with Wwise,Audiokinetic,,https://audiokinetic.com/en/mastering-a-game-with-wwise-part1,maker guide,2026-12-24,B,,loudness target for phones
+SS7,Web Audio performance notes,Paul Adenot,,https://padenot.github.io/web-audio-perf/,engineer notes,2026-12-24,B,,echo and 3D sound are expensive

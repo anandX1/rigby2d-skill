@@ -1,0 +1,446 @@
+{
+ "id": "memory-lane__santa-vs-kramp",
+ "name": "Santa Vs Kramp",
+ "studio": "memory-lane",
+ "released": "2026-11-29",
+ "theme": "Santa fights Krampus",
+ "tone": "comic fight",
+ "premise": "Santa and Krampus fight over the reels.",
+ "style": "semi-real painted",
+ "advantages": [
+  {
+   "type": "timing",
+   "status": "OPINION",
+   "detail": "Christmas",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 22522,
+  "players_all": 22522,
+  "bets": 2462144,
+  "turnover": 11299993,
+  "days_per_player_adj": 1.47,
+  "hold": 0.27,
+  "date": "2026-12-23",
+  "best_month": 18305,
+  "players_by_month": [
+   6604,
+   18305
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 5000000,
+   "no_win": 0.6612,
+   "above_price": 0.0278
+  },
+  {
+   "name": "extrachance",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 1666667,
+   "no_win": 0.8183,
+   "above_price": 0.0365
+  },
+  {
+   "name": "megachance",
+   "price": 30,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 166667,
+   "no_win": 0.6918,
+   "above_price": 0.0745
+  },
+  {
+   "name": "duespin",
+   "price": 25,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 40000,
+   "no_win": 0.6667,
+   "above_price": 0.16
+  },
+  {
+   "name": "riskyspin",
+   "price": 75,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 13333,
+   "no_win": 0.3333,
+   "above_price": 0.07
+  },
+  {
+   "name": "bonus",
+   "price": 100,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 15000,
+   "no_win": 0.003,
+   "above_price": 0.1998
+  },
+  {
+   "name": "super_bonus",
+   "price": 250,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 5000,
+   "no_win": 0.0006,
+   "above_price": 0.18
+  },
+  {
+   "name": "mysterybonus",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 3500,
+   "no_win": 0.0008,
+   "above_price": 0.161
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "h1_h1",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": 6,
+   "land": 0.95,
+   "win": 2.6
+  },
+  {
+   "name": "h2_h2",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": 5.6,
+   "land": 0.95,
+   "win": 2.4
+  },
+  {
+   "name": "h3_h3",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": 6,
+   "land": 0.9,
+   "win": 2.2
+  },
+  {
+   "name": "h4_h4",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": 5,
+   "land": 0.9,
+   "win": 2.1
+  },
+  {
+   "name": "h5_h5",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": 5,
+   "land": 0.85,
+   "win": 1.9
+  },
+  {
+   "name": "l1_a",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.55,
+   "win": 1.5
+  },
+  {
+   "name": "l2_k",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.55,
+   "win": 1.4
+  },
+  {
+   "name": "l3_q",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.55,
+   "win": 1.3
+  },
+  {
+   "name": "l4_j",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.55,
+   "win": 1.2
+  },
+  {
+   "name": "l5_10",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.55,
+   "win": 1.1
+  }
+ ],
+ "specials": [],
+ "act": {
+  "one_sentence": "Two figures duel and the winner turns the reel wild.",
+  "trigger": "a versus symbol",
+  "changes": "the loser is knocked away",
+  "number": "the winner's multiplier",
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.6612,
+  "below_price": 0.311,
+  "above_price": 0.0278,
+  "median_win": null,
+  "odds": {
+   "2": 0.02731,
+   "5": 0.0252,
+   "10": 0.02207,
+   "50": 0.00482,
+   "100": 0.001518,
+   "1000": 5.8e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 40.0,
+  "median_win_band": [
+   0.25,
+   0.5
+  ]
+ },
+ "wins": [
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 9.03,
+   "beats": "in 1.23 s, hold 7 s, out 0.8 s"
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 9.03,
+   "beats": "in 1.23 s, hold 7 s, out 0.8 s"
+  },
+  {
+   "tier": "epic",
+   "from_x": null,
+   "seconds": 9.03,
+   "beats": "in 1.23 s, hold 7 s, out 0.8 s"
+  },
+  {
+   "tier": "ultra",
+   "from_x": null,
+   "seconds": 9.03,
+   "beats": "in 1.23 s, hold 7 s, out 0.8 s"
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 9.03,
+   "beats": "in 1.23 s, hold 7 s, out 0.8 s"
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "two whole figures, one on each side; numbers are for Santa",
+  "pieces": 28,
+  "bones": 82,
+  "meshes": null,
+  "springs": 0,
+  "animations": [
+   {
+    "name": "idle",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "attack",
+    "seconds": 1.67,
+    "trigger": null
+   },
+   {
+    "name": "hit",
+    "seconds": 1,
+    "trigger": null
+   }
+  ],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "spine-study",
+   "what": "Our Spine, lazy-mascot and pose studies",
+   "path": "studio/library/mascot/SPINE-STUDY.md",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "mascot"
+   ]
+  },
+  {
+   "id": "acts",
+   "what": "Our study of 21 acts",
+   "path": "docs/research/dark-comedy/4-ACTS.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "act"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Rules and board not saved.",
+  "Sound not measured."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "semi-real painted",
+  "big_face": "yes",
+  "cast": "versus",
+  "dominant_colour": "grey",
+  "main_mechanic": "duel"
+ },
+ "audit": {
+  "fairness": 2,
+  "reasons": "event timing",
+  "usable_for": "All lessons, with the noted caution. Under 45 days old: says nothing yet about holding",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

@@ -1,0 +1,533 @@
+{
+ "game": "butter__gingy-house",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "SYMBOLS_bonus_BONUS2.json",
+   "bones": 18,
+   "pieces": 23,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.6,
+     5
+    ],
+    [
+     "static",
+     0,
+     0
+    ],
+    [
+     "idle",
+     3,
+     9
+    ],
+    [
+     "win",
+     1.6,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "SYMBOLS_icing_icing.json",
+   "bones": 8,
+   "pieces": 6,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.6,
+     1
+    ],
+    [
+     "static",
+     0,
+     0
+    ],
+    [
+     "win",
+     1.47,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "SYMBOLS_wild_houseWild2.json",
+   "bones": 35,
+   "pieces": 19,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.6,
+     1
+    ],
+    [
+     "idle",
+     3,
+     9
+    ],
+    [
+     "win",
+     1.47,
+     11
+    ],
+    [
+     "glaze",
+     1.5,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "assets_butter_butter_logo_default.json",
+   "bones": 27,
+   "pieces": 10,
+   "springs": 13,
+   "anims": [
+    [
+     "animation",
+     1.5,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "popup_WINS_Gingy_House_Wins.json",
+   "bones": 391,
+   "pieces": 236,
+   "springs": 78,
+   "anims": [
+    [
+     "big_win/intro",
+     2,
+     57
+    ],
+    [
+     "big_win/idle",
+     7,
+     57
+    ],
+    [
+     "big_win/outro",
+     0.8,
+     47
+    ],
+    [
+     "epic_win/intro",
+     2,
+     62
+    ],
+    [
+     "epic_win/idle",
+     7,
+     62
+    ],
+    [
+     "epic_win/outro",
+     0.8,
+     50
+    ],
+    [
+     "mega_win/intro",
+     2,
+     64
+    ],
+    [
+     "mega_win/idle",
+     7,
+     64
+    ],
+    [
+     "mega_win/outro",
+     0.8,
+     51
+    ],
+    [
+     "ultra_win/intro",
+     2,
+     63
+    ],
+    [
+     "ultra_win/idle",
+     7,
+     63
+    ],
+    [
+     "ultra_win/outro",
+     0.8,
+     51
+    ],
+    [
+     "max_win/intro",
+     2,
+     71
+    ],
+    [
+     "max_win/idle",
+     7,
+     71
+    ],
+    [
+     "max_win/outro",
+     0.8,
+     54
+    ]
+   ]
+  },
+  {
+   "name": "popup_totalWin_Gingy_House_TotalWin_YouWon.json",
+   "bones": 165,
+   "pieces": 105,
+   "springs": 36,
+   "anims": [
+    [
+     "total_win/intro",
+     2.1,
+     61
+    ],
+    [
+     "total_win/idle",
+     7,
+     61
+    ],
+    [
+     "total_win/outro",
+     0.8,
+     61
+    ],
+    [
+     "you_won/intro",
+     2.33,
+     69
+    ],
+    [
+     "you_won/idle",
+     7,
+     69
+    ],
+    [
+     "you_won/outro",
+     0.8,
+     69
+    ]
+   ]
+  },
+  {
+   "name": "spines_CHARACTER_gingy.json",
+   "bones": 32,
+   "pieces": 22,
+   "springs": 4,
+   "anims": [
+    [
+     "anticipation",
+     2,
+     16
+    ],
+    [
+     "bonus_1_excited_jump",
+     3,
+     18
+    ],
+    [
+     "bonus_3_power_up",
+     3,
+     17
+    ],
+    [
+     "hit_2_pin_bonk",
+     0.8,
+     11
+    ],
+    [
+     "hit_3_cheer",
+     1,
+     15
+    ],
+    [
+     "idle_1_breathe",
+     4,
+     17
+    ],
+    [
+     "idle_2_smug_tap",
+     4,
+     17
+    ],
+    [
+     "idle_3_look_around",
+     4,
+     16
+    ],
+    [
+     "idle_5_hum_sway",
+     3,
+     17
+    ],
+    [
+     "land_pop",
+     1.5,
+     11
+    ],
+    [
+     "lose_sigh",
+     3,
+     15
+    ],
+    [
+     "react_spin",
+     1.2,
+     12
+    ],
+    [
+     "win_1_bounce",
+     2,
+     16
+    ],
+    [
+     "win_2_big_jump",
+     3,
+     18
+    ],
+    [
+     "win_3_celebrate",
+     2,
+     16
+    ],
+    [
+     "win_4_pin_drum",
+     2,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "spines_SYMBOLS_Gingy_House_Symbols.json",
+   "bones": 44,
+   "pieces": 26,
+   "springs": 17,
+   "anims": [
+    [
+     "BONUS_land",
+     0.6,
+     2
+    ],
+    [
+     "BONUS_static",
+     0,
+     0
+    ],
+    [
+     "BONUS_win",
+     1.6,
+     2
+    ],
+    [
+     "H1_land",
+     0.6,
+     1
+    ],
+    [
+     "H1_static",
+     0,
+     0
+    ],
+    [
+     "H1_win",
+     1.6,
+     1
+    ],
+    [
+     "H2_land",
+     0.6,
+     1
+    ],
+    [
+     "H2_static",
+     0,
+     0
+    ],
+    [
+     "H2_win",
+     1.6,
+     1
+    ],
+    [
+     "H3_land",
+     0.6,
+     1
+    ],
+    [
+     "H3_static",
+     0,
+     0
+    ],
+    [
+     "H3_win",
+     1.6,
+     1
+    ],
+    [
+     "H4_land",
+     0.6,
+     1
+    ],
+    [
+     "H4_static",
+     0,
+     0
+    ],
+    [
+     "H4_win",
+     1.6,
+     1
+    ],
+    [
+     "H5_land",
+     0.6,
+     1
+    ],
+    [
+     "H5_static",
+     0,
+     0
+    ],
+    [
+     "H5_win",
+     1.6,
+     1
+    ],
+    [
+     "HOUSE_land",
+     0.6,
+     1
+    ],
+    [
+     "HOUSE_static",
+     0,
+     0
+    ],
+    [
+     "HOUSE_win",
+     1.6,
+     1
+    ],
+    [
+     "L1_land",
+     0.6,
+     1
+    ],
+    [
+     "L1_static",
+     0,
+     0
+    ],
+    [
+     "L1_win",
+     1.6,
+     1
+    ],
+    [
+     "L2_land",
+     0.6,
+     1
+    ],
+    [
+     "L2_static",
+     0,
+     0
+    ],
+    [
+     "L2_win",
+     1.6,
+     1
+    ],
+    [
+     "L3_land",
+     0.6,
+     1
+    ],
+    [
+     "L3_static",
+     0,
+     0
+    ],
+    [
+     "L3_win",
+     1.6,
+     1
+    ],
+    [
+     "L4_land",
+     0.6,
+     1
+    ],
+    [
+     "L4_static",
+     0,
+     0
+    ],
+    [
+     "L4_win",
+     1.6,
+     1
+    ],
+    [
+     "L5_land",
+     0.6,
+     1
+    ],
+    [
+     "L5_static",
+     0,
+     0
+    ],
+    [
+     "L5_win",
+     1.6,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "spines_bg_BgGame2.json",
+   "bones": 19,
+   "pieces": 16,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     4.8,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "spines_logo_Logo2.json",
+   "bones": 15,
+   "pieces": 23,
+   "springs": 0,
+   "anims": [
+    [
+     "intro",
+     1.6,
+     12
+    ],
+    [
+     "idle",
+     6,
+     11
+    ],
+    [
+     "win",
+     1,
+     12
+    ]
+   ]
+  }
+ ]
+}

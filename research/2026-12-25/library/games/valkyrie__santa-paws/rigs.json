@@ -1,0 +1,487 @@
+{
+ "game": "valkyrie__santa-paws",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "spines_background_background_basegame.skel",
+   "bones": 883,
+   "pieces": 846,
+   "springs": 28,
+   "anims": [
+    [
+     "idle",
+     2,
+     837
+    ]
+   ]
+  },
+  {
+   "name": "spines_background_background_freegame.skel",
+   "bones": 284,
+   "pieces": 233,
+   "springs": 59,
+   "anims": [
+    [
+     "idle",
+     4,
+     202
+    ]
+   ]
+  },
+  {
+   "name": "spines_character_character.skel",
+   "bones": 63,
+   "pieces": 77,
+   "springs": 0,
+   "anims": [
+    [
+     "action",
+     1,
+     42
+    ],
+    [
+     "idle",
+     3,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "spines_intro_outro_intro.skel",
+   "bones": 71,
+   "pieces": 98,
+   "springs": 74,
+   "anims": [
+    [
+     "idle",
+     1,
+     10
+    ],
+    [
+     "in",
+     1,
+     10
+    ],
+    [
+     "out",
+     1,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "spines_intro_outro_outro.skel",
+   "bones": 74,
+   "pieces": 95,
+   "springs": 75,
+   "anims": [
+    [
+     "idle",
+     1,
+     10
+    ],
+    [
+     "in",
+     1,
+     10
+    ],
+    [
+     "out",
+     1,
+     10
+    ],
+    [
+     "preview",
+     3.03,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "spines_logo_logo.skel",
+   "bones": 56,
+   "pieces": 65,
+   "springs": 34,
+   "anims": [
+    [
+     "idle",
+     3,
+     28
+    ]
+   ]
+  },
+  {
+   "name": "spines_popups_big_win.skel",
+   "bones": 77,
+   "pieces": 105,
+   "springs": 53,
+   "anims": [
+    [
+     "idle",
+     1.33,
+     43
+    ],
+    [
+     "in",
+     1.33,
+     43
+    ],
+    [
+     "out",
+     1.33,
+     43
+    ]
+   ]
+  },
+  {
+   "name": "spines_popups_insane_win.skel",
+   "bones": 54,
+   "pieces": 70,
+   "springs": 17,
+   "anims": [
+    [
+     "idle",
+     1.33,
+     34
+    ],
+    [
+     "in",
+     1.33,
+     36
+    ],
+    [
+     "out",
+     1.33,
+     34
+    ]
+   ]
+  },
+  {
+   "name": "spines_popups_max_win.skel",
+   "bones": 91,
+   "pieces": 94,
+   "springs": 32,
+   "anims": [
+    [
+     "idle",
+     1.33,
+     68
+    ],
+    [
+     "in",
+     1.33,
+     69
+    ],
+    [
+     "out",
+     1.33,
+     68
+    ]
+   ]
+  },
+  {
+   "name": "spines_popups_mega_win.skel",
+   "bones": 88,
+   "pieces": 68,
+   "springs": 68,
+   "anims": [
+    [
+     "idle",
+     1.33,
+     32
+    ],
+    [
+     "in",
+     1.33,
+     34
+    ],
+    [
+     "out",
+     0.67,
+     35
+    ]
+   ]
+  },
+  {
+   "name": "spines_popups_nice_win.skel",
+   "bones": 46,
+   "pieces": 71,
+   "springs": 24,
+   "anims": [
+    [
+     "idle",
+     1.33,
+     37
+    ],
+    [
+     "in",
+     1.33,
+     41
+    ],
+    [
+     "out",
+     1.33,
+     41
+    ]
+   ]
+  },
+  {
+   "name": "spines_snow_snow_hit.skel",
+   "bones": 28,
+   "pieces": 27,
+   "springs": 0,
+   "anims": [
+    [
+     "hit",
+     1.03,
+     26
+    ]
+   ]
+  },
+  {
+   "name": "spines_snow_snow_rain.skel",
+   "bones": 316,
+   "pieces": 315,
+   "springs": 0,
+   "anims": [
+    [
+     "snow_rain",
+     2.3,
+     310
+    ]
+   ]
+  },
+  {
+   "name": "symbols_highs_angel.skel",
+   "bones": 74,
+   "pieces": 67,
+   "springs": 0,
+   "anims": [
+    [
+     "disappear",
+     0.83,
+     12
+    ],
+    [
+     "landing",
+     0.5,
+     37
+    ],
+    [
+     "win",
+     1,
+     46
+    ]
+   ]
+  },
+  {
+   "name": "symbols_highs_coffee.skel",
+   "bones": 45,
+   "pieces": 41,
+   "springs": 0,
+   "anims": [
+    [
+     "disappear",
+     0.83,
+     12
+    ],
+    [
+     "landing",
+     0.5,
+     13
+    ],
+    [
+     "win",
+     1,
+     21
+    ]
+   ]
+  },
+  {
+   "name": "symbols_highs_dog.skel",
+   "bones": 47,
+   "pieces": 75,
+   "springs": 0,
+   "anims": [
+    [
+     "disappear",
+     0.83,
+     13
+    ],
+    [
+     "landing",
+     0.5,
+     15
+    ],
+    [
+     "win",
+     1,
+     26
+    ]
+   ]
+  },
+  {
+   "name": "symbols_highs_premium_1.skel",
+   "bones": 53,
+   "pieces": 62,
+   "springs": 0,
+   "anims": [
+    [
+     "disappear",
+     0.83,
+     12
+    ],
+    [
+     "landing",
+     0.5,
+     9
+    ],
+    [
+     "win",
+     1,
+     21
+    ]
+   ]
+  },
+  {
+   "name": "symbols_highs_premium_2.skel",
+   "bones": 35,
+   "pieces": 32,
+   "springs": 0,
+   "anims": [
+    [
+     "disappear",
+     0.83,
+     12
+    ],
+    [
+     "landing",
+     0.5,
+     11
+    ],
+    [
+     "win",
+     1,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "symbols_lows_low_blue_toy.skel",
+   "bones": 23,
+   "pieces": 28,
+   "springs": 0,
+   "anims": [
+    [
+     "disappear",
+     0.83,
+     15
+    ],
+    [
+     "landing",
+     0.5,
+     4
+    ],
+    [
+     "win",
+     1,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "symbols_lows_low_green_toy.skel",
+   "bones": 24,
+   "pieces": 22,
+   "springs": 0,
+   "anims": [
+    [
+     "disappear",
+     0.83,
+     15
+    ],
+    [
+     "landing",
+     0.5,
+     4
+    ],
+    [
+     "win",
+     1,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "symbols_lows_low_mushroom.skel",
+   "bones": 24,
+   "pieces": 31,
+   "springs": 0,
+   "anims": [
+    [
+     "disappear",
+     0.83,
+     15
+    ],
+    [
+     "landing",
+     0.5,
+     4
+    ],
+    [
+     "win",
+     1,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "symbols_specials_scatter.skel",
+   "bones": 75,
+   "pieces": 108,
+   "springs": 0,
+   "anims": [
+    [
+     "disappear",
+     0.83,
+     12
+    ],
+    [
+     "landing",
+     0.5,
+     21
+    ],
+    [
+     "win",
+     1,
+     50
+    ]
+   ]
+  },
+  {
+   "name": "symbols_specials_wild.skel",
+   "bones": 74,
+   "pieces": 89,
+   "springs": 0,
+   "anims": [
+    [
+     "disappear",
+     0.83,
+     12
+    ],
+    [
+     "landing",
+     0.5,
+     23
+    ],
+    [
+     "win",
+     1,
+     42
+    ]
+   ]
+  }
+ ]
+}

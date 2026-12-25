@@ -1,0 +1,520 @@
+{
+ "game": "memory-lane__santa-vs-kramp",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "characters_KRAMP_KrampCharacter.json",
+   "bones": 80,
+   "pieces": 22,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     4,
+     44
+    ],
+    [
+     "attack",
+     1.4,
+     45
+    ],
+    [
+     "hit",
+     1,
+     44
+    ]
+   ]
+  },
+  {
+   "name": "characters_SANTA_SantaCharacter.json",
+   "bones": 82,
+   "pieces": 28,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     4,
+     38
+    ],
+    [
+     "attack",
+     1.67,
+     43
+    ],
+    [
+     "hit",
+     1,
+     40
+    ]
+   ]
+  },
+  {
+   "name": "screens_totalWin_TotalWin_YouWon.json",
+   "bones": 107,
+   "pieces": 70,
+   "springs": 52,
+   "anims": [
+    [
+     "total_win/intro",
+     1.23,
+     16
+    ],
+    [
+     "total_win/idle",
+     7,
+     16
+    ],
+    [
+     "total_win/outro",
+     0.8,
+     3
+    ],
+    [
+     "you_won/intro",
+     1.5,
+     26
+    ],
+    [
+     "you_won/idle",
+     7,
+     26
+    ],
+    [
+     "you_won/outro",
+     0.8,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "screens_wins_KrampWins.json",
+   "bones": 176,
+   "pieces": 127,
+   "springs": 75,
+   "anims": [
+    [
+     "big_win/intro",
+     1.23,
+     11
+    ],
+    [
+     "big_win/idle",
+     7,
+     9
+    ],
+    [
+     "big_win/outro",
+     0.8,
+     3
+    ],
+    [
+     "mega_win/intro",
+     1.23,
+     14
+    ],
+    [
+     "mega_win/idle",
+     7,
+     12
+    ],
+    [
+     "mega_win/outro",
+     0.8,
+     3
+    ],
+    [
+     "epic_win/intro",
+     1.23,
+     17
+    ],
+    [
+     "epic_win/idle",
+     7,
+     16
+    ],
+    [
+     "epic_win/outro",
+     0.8,
+     3
+    ],
+    [
+     "ultra_win/intro",
+     1.23,
+     18
+    ],
+    [
+     "ultra_win/idle",
+     7,
+     17
+    ],
+    [
+     "ultra_win/outro",
+     0.8,
+     3
+    ],
+    [
+     "max_win/intro",
+     1.23,
+     14
+    ],
+    [
+     "max_win/idle",
+     7,
+     13
+    ],
+    [
+     "max_win/outro",
+     0.8,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "spines_Versus_versus-b.json",
+   "bones": 89,
+   "pieces": 116,
+   "springs": 15,
+   "anims": [
+    [
+     "versus-gana-K-idle",
+     3,
+     45
+    ],
+    [
+     "versus-gana-K-win",
+     1.5,
+     44
+    ],
+    [
+     "versus-gana-S-idle",
+     3,
+     28
+    ],
+    [
+     "versus-gana-S-win",
+     1.5,
+     30
+    ],
+    [
+     "versus-land",
+     0.7,
+     4
+    ],
+    [
+     "versus-idle",
+     5,
+     4
+    ],
+    [
+     "versus-gana-K-vs",
+     2.97,
+     45
+    ],
+    [
+     "versus-gana-S-vs",
+     3.9,
+     33
+    ],
+    [
+     "versus-gana-K-multi",
+     0.6,
+     45
+    ],
+    [
+     "versus-gana-S-multi",
+     0.6,
+     28
+    ]
+   ]
+  },
+  {
+   "name": "spines_bg_bg.skel",
+   "bones": 113,
+   "pieces": 79,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     16,
+     109
+    ]
+   ]
+  },
+  {
+   "name": "spines_logo_logoASnta.json",
+   "bones": 21,
+   "pieces": 32,
+   "springs": 0,
+   "anims": [
+    [
+     "intro",
+     1.6,
+     17
+    ],
+    [
+     "idle",
+     4,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "symbols_H1_h1.skel",
+   "bones": 5,
+   "pieces": 3,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     6,
+     2
+    ],
+    [
+     "land",
+     0.95,
+     4
+    ],
+    [
+     "win",
+     2.6,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "symbols_H2_h2.skel",
+   "bones": 8,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     5.6,
+     6
+    ],
+    [
+     "land",
+     0.95,
+     7
+    ],
+    [
+     "win",
+     2.4,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "symbols_H3_h3.skel",
+   "bones": 4,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     6,
+     2
+    ],
+    [
+     "land",
+     0.9,
+     3
+    ],
+    [
+     "win",
+     2.2,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "symbols_H4_h4.skel",
+   "bones": 6,
+   "pieces": 4,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     5,
+     2
+    ],
+    [
+     "land",
+     0.9,
+     5
+    ],
+    [
+     "win",
+     2.1,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "symbols_H5_h5.skel",
+   "bones": 13,
+   "pieces": 10,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     5,
+     2
+    ],
+    [
+     "land",
+     0.85,
+     11
+    ],
+    [
+     "win",
+     1.9,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "symbols_L1_a.skel",
+   "bones": 3,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.55,
+     2
+    ],
+    [
+     "win",
+     1.5,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "symbols_L2_k.skel",
+   "bones": 3,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.55,
+     2
+    ],
+    [
+     "win",
+     1.4,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "symbols_L3_q.skel",
+   "bones": 3,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.55,
+     2
+    ],
+    [
+     "win",
+     1.3,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "symbols_L4_j.skel",
+   "bones": 3,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.55,
+     2
+    ],
+    [
+     "win",
+     1.2,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "symbols_L5_10.skel",
+   "bones": 3,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.55,
+     2
+    ],
+    [
+     "win",
+     1.1,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "symbols_bonus_BONUS.json",
+   "bones": 36,
+   "pieces": 36,
+   "springs": 7,
+   "anims": [
+    [
+     "static",
+     0,
+     1
+    ],
+    [
+     "land",
+     0.93,
+     8
+    ],
+    [
+     "idle",
+     2,
+     8
+    ],
+    [
+     "win",
+     3.33,
+     23
+    ]
+   ]
+  },
+  {
+   "name": "symbols_wild_WILD.json",
+   "bones": 11,
+   "pieces": 8,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.85,
+     9
+    ],
+    [
+     "idle",
+     5,
+     9
+    ],
+    [
+     "win",
+     2,
+     9
+    ]
+   ]
+  }
+ ]
+}

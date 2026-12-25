@@ -1,0 +1,201 @@
+{
+ "id": "mirror-image-gaming__drop-the-neta",
+ "name": "Drop The Neta",
+ "studio": "mirror-image-gaming",
+ "released": "2026-05-28",
+ "theme": "an Indian politician falls from the sky",
+ "tone": "rude political joke",
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #24 by turnover the month before release (best ever before: #5); Drop the Boss maths",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "uses a real person",
+   "status": "SOURCE",
+   "detail": "Caricature of a real politician. We never do this.",
+   "source": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 1940,
+  "players_all": 53355,
+  "bets": 137188,
+  "turnover": 111853,
+  "days_per_player_adj": 1.03,
+  "hold": 0.74,
+  "date": "2026-12-23",
+  "best_month": 30297,
+  "players_by_month": [
+   16215,
+   30297,
+   7768,
+   5558,
+   3268,
+   2502,
+   2395,
+   1546
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": "one falling body, no reels",
+  "lines": null
+ },
+ "modes": [],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": null,
+  "below_price": null,
+  "above_price": null,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": null
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Same play and maths as Drop The Boss according to our notes; the mode list is not saved."
+ ],
+ "set": "sibling",
+ "notes": "Weaker game from the same studio as mirror-image-gaming__drop-the-boss-2-maralago; kept for comparison.",
+ "not_applicable": [
+  "board.cols",
+  "board.rows",
+  "board.lines",
+  "symbols",
+  "paytable"
+ ],
+ "audit": {
+  "fairness": 2,
+  "reasons": "fame carried in",
+  "usable_for": "All lessons, with the noted caution",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

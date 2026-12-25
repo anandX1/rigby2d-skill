@@ -1,0 +1,233 @@
+{
+ "id": "valkyrie__tiki-wiki-wild",
+ "name": "Tiki Wiki Wild",
+ "studio": "valkyrie",
+ "released": "2026-07-28",
+ "theme": "horror",
+ "tone": null,
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv is co-owner, announced by the studio 24 Mar 2026; site also links streamer ProdigyDDK",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/ValkyrieXStudio/status/2036566454170997152"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Battle pass, weekly raffles and challenges (own site)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://valkyriestudio.gg/"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #1 by turnover the month before release (best ever before: #1)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 3572,
+  "players_all": 38478,
+  "bets": 1285954,
+  "turnover": 532832,
+  "days_per_player_adj": 0.9,
+  "hold": 0.8,
+  "date": "2026-12-23",
+  "best_month": 22422,
+  "players_by_month": [
+   11452,
+   22422,
+   2648,
+   1928,
+   4718,
+   2728
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 2000.0,
+   "guarantees": null,
+   "max_one_in": 77000,
+   "above_price": 0.042
+  },
+  {
+   "name": "Ante bet",
+   "price": 1.5,
+   "rtp": 0.967,
+   "max": 2000.0,
+   "guarantees": null,
+   "max_one_in": 51000,
+   "above_price": 0.035
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.916,
+  "below_price": 0.042,
+  "above_price": 0.042,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 13.8
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "No official text or study saved: board, symbols and act are unknown."
+ ],
+ "set": "sibling",
+ "notes": "Weaker game from the same studio as valkyrie__odins-vault; kept for comparison.",
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

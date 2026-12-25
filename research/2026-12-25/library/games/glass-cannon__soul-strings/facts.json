@@ -1,0 +1,303 @@
+{
+ "id": "glass-cannon__soul-strings",
+ "name": "Soul Strings",
+ "studio": "glass-cannon",
+ "released": "2026-09-17",
+ "theme": "gothic puppet theatre",
+ "tone": "creepy",
+ "premise": "A mistress of puppets ties wilds together with strings.",
+ "style": null,
+ "advantages": null,
+ "stats": {
+  "players_30d": 4114,
+  "players_all": 49089,
+  "bets": 643361,
+  "turnover": 599784,
+  "days_per_player_adj": 1.0,
+  "hold": 1.08,
+  "date": "2026-12-23",
+  "best_month": 40228,
+  "players_by_month": [
+   40228,
+   8372,
+   4273,
+   3377
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 4,
+  "win_type": "not saved",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 10000000,
+   "above_price": 0.07
+  },
+  {
+   "name": "Ante bet",
+   "price": 2.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 3300000,
+   "above_price": 0.042
+  },
+  {
+   "name": "Superante",
+   "price": 25.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 100000,
+   "above_price": 0.017
+  },
+  {
+   "name": "Special",
+   "price": 500.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 5000,
+   "above_price": 0.319
+  },
+  {
+   "name": "Super bonus",
+   "price": 400.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 12000,
+   "above_price": 0.221
+  },
+  {
+   "name": "Mystery",
+   "price": 400.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 5000,
+   "above_price": 0.246
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Soul Wild",
+   "rule": "Carries x2 to x10."
+  },
+  {
+   "name": "Bound Wild",
+   "rule": "Four Soul Wilds in a square or a full reel are tied into one with all their numbers."
+  }
+ ],
+ "act": {
+  "one_sentence": "Fingers pull strings and four wilds become one.",
+  "trigger": "four Soul Wilds in a block or a reel",
+  "changes": "they join into one big wild",
+  "number": "the four numbers together",
+  "cap": "50,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "The Seance",
+   "trigger": "3 sigils",
+   "spins": "10",
+   "rule": "Soul Wilds stay and move between spins.",
+   "retrigger": null
+  },
+  {
+   "name": "The Forbidden Ritual",
+   "trigger": "4 sigils",
+   "spins": "10",
+   "rule": "Stronger start.",
+   "retrigger": null
+  },
+  {
+   "name": "The Final Act",
+   "trigger": "5 sigils",
+   "spins": "10",
+   "rule": "Strongest start.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.806,
+  "below_price": 0.124,
+  "above_price": 0.07,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 27.8
+ },
+ "wins": [
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 3.33,
+   "beats": "in 1.33 s, hold 2 s"
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 2.67,
+   "beats": "in 0.67 s, hold 2 s"
+  },
+  {
+   "tier": "insane",
+   "from_x": null,
+   "seconds": 2.67,
+   "beats": "in 0.67 s, hold 2 s"
+  },
+  {
+   "tier": "epic",
+   "from_x": null,
+   "seconds": 2.67,
+   "beats": "in 0.67 s, hold 2 s"
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 3.33,
+   "beats": "in 1.33 s, hold 2 s"
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "mistress leaning over the frame; only her fingers act",
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [
+  {
+   "event": "board shake",
+   "type": "camera",
+   "seconds": 0.27,
+   "camera": "shake"
+  }
+ ],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "puppet-study",
+   "what": "Our study of ten puppet games",
+   "path": "studio/library/mascot/PUPPET-STUDY.md",
+   "date": "2026-12-21",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "act",
+    "specials",
+    "board"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Sound not measured.",
+  "Name details of the player count differ by date: 48,827 in all (21 December)."
+ ],
+ "set": "teardown"
+}

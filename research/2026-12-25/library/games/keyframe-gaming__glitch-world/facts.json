@@ -1,0 +1,458 @@
+{
+ "id": "keyframe-gaming__glitch-world",
+ "name": "Glitch World",
+ "studio": "keyframe-gaming",
+ "released": "2026-11-12",
+ "theme": "broken video game",
+ "tone": "digital fun",
+ "premise": null,
+ "style": null,
+ "advantages": null,
+ "stats": {
+  "players_30d": 7915,
+  "players_all": 52401,
+  "bets": 1201835,
+  "turnover": 1553655,
+  "days_per_player_adj": 1.2,
+  "hold": 0.14,
+  "date": "2026-12-23",
+  "best_month": 50875,
+  "players_by_month": [
+   50875,
+   2902
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 5,
+  "win_type": "lines, left to right",
+  "lines": 15
+ },
+ "modes": [
+  {
+   "name": "BASE",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 2000000,
+   "no_win": 0.716,
+   "above_price": 0.0902
+  },
+  {
+   "name": "ANTE",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 900000,
+   "no_win": 0.708,
+   "above_price": 0.0761
+  },
+  {
+   "name": "SUPERANTE",
+   "price": 6,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 300000,
+   "no_win": 0.7,
+   "above_price": 0.0245
+  },
+  {
+   "name": "EPICANTE",
+   "price": 20,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 80000,
+   "no_win": 0.695,
+   "above_price": 0.0268
+  },
+  {
+   "name": "SPECIALX",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 1500,
+   "no_win": 0.0,
+   "above_price": 0.248
+  },
+  {
+   "name": "SPECIALMAX",
+   "price": 2000,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 250,
+   "no_win": 0.5,
+   "above_price": 0.5
+  },
+  {
+   "name": "BONUS",
+   "price": 100,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 10000,
+   "no_win": 0.0,
+   "above_price": 0.2316
+  },
+  {
+   "name": "SUPER",
+   "price": 300,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 6000,
+   "no_win": 0.0,
+   "above_price": 0.2569
+  },
+  {
+   "name": "MYSTERY",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 2000,
+   "no_win": 0.4,
+   "above_price": 0.2849
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "fs",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": 2,
+   "land": 0.67,
+   "win": 1.33
+  },
+  {
+   "name": "h1",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": 2,
+   "land": 0.67,
+   "win": 0.83
+  },
+  {
+   "name": "h2",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.63,
+   "win": 0.83
+  },
+  {
+   "name": "h3",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.7,
+   "win": 0.83
+  },
+  {
+   "name": "h4",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.6,
+   "win": 0.83
+  },
+  {
+   "name": "l1",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "l2",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "l3",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "l4",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "l5",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "wild",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": 2,
+   "land": 0.67,
+   "win": 1.33
+  }
+ ],
+ "specials": [
+  {
+   "name": "Spawner",
+   "rule": "Puts wilds on the board and raises the shared multiplier, up to x1,000."
+  },
+  {
+   "name": "Code lock",
+   "rule": "A buy mode: crack 3, 4 or 5 digits for 3,000x, 4,500x or 25,000x."
+  }
+ ],
+ "act": {
+  "one_sentence": "A spawner drops wilds and raises the number.",
+  "trigger": "a spawner lands",
+  "changes": "new wilds appear",
+  "number": "global multiplier",
+  "cap": "x1,000"
+ },
+ "bonuses": [
+  {
+   "name": "Glitch World Bonus",
+   "trigger": "FS symbols, or 100x",
+   "spins": "10",
+   "rule": "Wilds stay and the multiplier only climbs.",
+   "retrigger": null
+  },
+  {
+   "name": "Super",
+   "trigger": null,
+   "spins": "10",
+   "rule": "Starts with two wilds and x5.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.716,
+  "below_price": 0.1938,
+  "above_price": 0.0902,
+  "median_win": null,
+  "odds": {
+   "2": 0.0472,
+   "5": 0.01526,
+   "10": 0.00683,
+   "50": 0.00244,
+   "100": 0.001388,
+   "1000": 5.99e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 96.7,
+  "bonus_median": null,
+  "sd": 32.3,
+  "median_win_band": [
+   0.5,
+   1
+  ],
+  "bonus_median_band": [
+   25,
+   50
+  ],
+  "bonus_measured_on": "BONUS at 100x"
+ },
+ "wins": [
+  {
+   "tier": "small",
+   "from_x": null,
+   "seconds": 2,
+   "beats": null
+  },
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 2,
+   "beats": null
+  },
+  {
+   "tier": "super",
+   "from_x": null,
+   "seconds": 4.2,
+   "beats": null
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 6.6,
+   "beats": null
+  },
+  {
+   "tier": "epic",
+   "from_x": null,
+   "seconds": 9.13,
+   "beats": null
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 11.87,
+   "beats": null
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": 2,
+  "big_win": 2,
+  "bonus_intro": 0.73
+ },
+ "mascot": {
+  "body": "whole figure",
+  "pieces": 140,
+  "bones": 124,
+  "meshes": null,
+  "springs": 20,
+  "animations": [
+   {
+    "name": "idle",
+    "seconds": 11.63,
+    "trigger": null
+   },
+   {
+    "name": "win",
+    "seconds": 3.83,
+    "trigger": null
+   }
+  ],
+  "expressions": []
+ },
+ "effects": [
+  {
+   "event": "scene zoom",
+   "type": "camera",
+   "seconds": 1.67,
+   "camera": "zoom"
+  },
+  {
+   "event": "scene shake",
+   "type": "camera",
+   "seconds": 0.33,
+   "camera": "shake"
+  },
+  {
+   "event": "board shake",
+   "type": "camera",
+   "seconds": 0.33,
+   "camera": "shake"
+  },
+  {
+   "event": "change of room",
+   "type": "full-screen transition",
+   "seconds": 1.57,
+   "camera": null
+  }
+ ],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "rules",
+   "what": "The game's own rules text (saved)",
+   "path": "studio/library/ideas/data/rules/glitch-world.txt",
+   "date": "2026-12-17",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "act",
+    "modes"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Sound not measured."
+ ],
+ "set": "teardown"
+}

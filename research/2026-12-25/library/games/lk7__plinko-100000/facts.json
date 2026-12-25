@@ -1,0 +1,211 @@
+{
+ "id": "lk7__plinko-100000",
+ "name": "Plinko 100000",
+ "studio": "lk7",
+ "released": "2026-05-16",
+ "theme": "plinko",
+ "tone": "plain",
+ "premise": "A ball falls through pegs into a prize pocket.",
+ "style": null,
+ "advantages": [],
+ "stats": {
+  "players_30d": 11763,
+  "players_all": 89012,
+  "bets": 5957310,
+  "turnover": 3521310,
+  "days_per_player_adj": 1.14,
+  "hold": 0.93,
+  "date": "2026-12-23",
+  "best_month": 42011,
+  "players_by_month": [
+   18819,
+   42011,
+   12520,
+   9249,
+   8267,
+   7249,
+   8074,
+   9517
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": "ball through pegs, 8 to 16 rows",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "One ball",
+   "price": 1,
+   "rtp": 0.9605,
+   "max": 100000,
+   "guarantees": "rows 8 to 16; low, medium, high or expert"
+  },
+  {
+   "name": "100 balls",
+   "price": 99,
+   "rtp": 0.9605,
+   "max": 100000,
+   "guarantees": "100 balls at once"
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": "A ball bounces down and the pocket pays.",
+  "trigger": "the drop",
+  "changes": "where the ball lands",
+  "number": "the pocket value",
+  "cap": "100,000x on expert"
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": null,
+  "below_price": null,
+  "above_price": null,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 100.0
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "burst-study",
+   "what": "Our study of burst and instant games",
+   "path": "docs/research/sink-or-roll-maths/07-burst-instant.md",
+   "date": "2026-12-06",
+   "label": "SOURCE",
+   "fields": [
+    "specials",
+    "act",
+    "board",
+    "modes"
+   ]
+  },
+  {
+   "id": "audit",
+   "what": "Our audit of unfair help",
+   "path": "docs/research/dark-comedy/13-ADVANTAGE-AUDIT.md",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "stats"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Chance of each pocket not saved, so no-win share is unknown.",
+  "Look, timing and sound not studied yet."
+ ],
+ "set": "first",
+ "not_applicable": [
+  "board.cols",
+  "board.rows",
+  "board.lines",
+  "symbols",
+  "paytable",
+  "bonuses",
+  "mascot",
+  "specials"
+ ],
+ "audit": {
+  "fairness": 3,
+  "reasons": "nothing found",
+  "usable_for": "All lessons, with the noted caution",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

@@ -1,0 +1,286 @@
+{
+ "game": "beasthand__golden-scales",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "mascot_tyr_tyr.json",
+   "bones": 29,
+   "pieces": 7,
+   "springs": 13,
+   "anims": [
+    [
+     "idle",
+     12.77,
+     5
+    ],
+    [
+     "shook",
+     4.77,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "symbols_rigs_JS.json",
+   "bones": 12,
+   "pieces": 13,
+   "springs": 0,
+   "anims": [
+    [
+     "landing",
+     1.72,
+     10
+    ],
+    [
+     "idle",
+     6.4,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "symbols_rigs_P1.json",
+   "bones": 53,
+   "pieces": 11,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     6,
+     51
+    ],
+    [
+     "landing",
+     0.95,
+     50
+    ],
+    [
+     "hit",
+     1.53,
+     49
+    ]
+   ]
+  },
+  {
+   "name": "symbols_rigs_P2.json",
+   "bones": 11,
+   "pieces": 11,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     6,
+     10
+    ],
+    [
+     "landing",
+     1.03,
+     9
+    ],
+    [
+     "hit",
+     1.63,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "symbols_rigs_P3.json",
+   "bones": 23,
+   "pieces": 31,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     6,
+     6
+    ],
+    [
+     "landing",
+     0.85,
+     6
+    ],
+    [
+     "hit",
+     1.39,
+     23
+    ]
+   ]
+  },
+  {
+   "name": "symbols_rigs_P4.json",
+   "bones": 10,
+   "pieces": 9,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     6,
+     9
+    ],
+    [
+     "landing",
+     0.92,
+     7
+    ],
+    [
+     "hit",
+     1.34,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "symbols_rigs_W.json",
+   "bones": 9,
+   "pieces": 16,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     6,
+     7
+    ],
+    [
+     "landing",
+     1.49,
+     6
+    ],
+    [
+     "hit",
+     1.95,
+     7
+    ],
+    [
+     "entrance",
+     1.85,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "ui_logo_golden-scales.json",
+   "bones": 29,
+   "pieces": 22,
+   "springs": 0,
+   "anims": [
+    [
+     "entry",
+     2.75,
+     12
+    ],
+    [
+     "idle",
+     9,
+     11
+    ],
+    [
+     "exit",
+     0.56,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "ui_win-displays_freespins.json",
+   "bones": 4,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "freespins-entry",
+     1.9,
+     4
+    ],
+    [
+     "freespins-idle",
+     24,
+     3
+    ],
+    [
+     "freespins-exit",
+     0.47,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "ui_win-displays_regular.json",
+   "bones": 14,
+   "pieces": 17,
+   "springs": 0,
+   "anims": [
+    [
+     "big-entry",
+     1.28,
+     7
+    ],
+    [
+     "big-idle",
+     6,
+     6
+    ],
+    [
+     "big-exit",
+     0.47,
+     4
+    ],
+    [
+     "mega-entry",
+     1.9,
+     6
+    ],
+    [
+     "mega-idle",
+     24,
+     6
+    ],
+    [
+     "mega-exit",
+     0.47,
+     5
+    ],
+    [
+     "epic-entry",
+     1.55,
+     10
+    ],
+    [
+     "epic-idle",
+     24,
+     11
+    ],
+    [
+     "epic-exit",
+     0.47,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "ui_win-displays_titan.json",
+   "bones": 17,
+   "pieces": 13,
+   "springs": 0,
+   "anims": [
+    [
+     "max-entry",
+     2.25,
+     17
+    ],
+    [
+     "max-idle",
+     6,
+     16
+    ],
+    [
+     "max-exit",
+     0.55,
+     13
+    ]
+   ]
+  }
+ ]
+}

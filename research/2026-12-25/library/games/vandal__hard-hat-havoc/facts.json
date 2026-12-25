@@ -1,0 +1,296 @@
+{
+ "id": "vandal__hard-hat-havoc",
+ "name": "HARD HAT HAVOC",
+ "studio": "vandal",
+ "released": "2026-11-24",
+ "theme": "building site and a bulldozer robot",
+ "tone": "cheerful slapstick",
+ "premise": "A bulldozer robot throws wrecking balls at the board and tears a building down.",
+ "style": "flat cartoon",
+ "advantages": [],
+ "stats": {
+  "players_30d": 12730,
+  "players_all": 12730,
+  "bets": 747074,
+  "turnover": 1054507,
+  "days_per_player_adj": 0.95,
+  "hold": 0.05,
+  "date": "2026-12-23",
+  "best_month": 11555,
+  "players_by_month": [
+   1442,
+   11555
+  ]
+ },
+ "board": {
+  "cols": 6,
+  "rows": 5,
+  "win_type": "8 or more of the same symbol anywhere, winners fall away",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 9100000,
+   "above_price": 0.172
+  },
+  {
+   "name": "Ante bet",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": "beacons land more often",
+   "max_one_in": 3300000,
+   "above_price": 0.056
+  },
+  {
+   "name": "Swing",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": "Swing Shift",
+   "max_one_in": 3300000,
+   "above_price": 0.266
+  },
+  {
+   "name": "Tower",
+   "price": 250.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": "Tear Down",
+   "max_one_in": 3300000,
+   "above_price": 0.32
+  },
+  {
+   "name": "Dirt",
+   "price": 500.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": "Pay Dirt",
+   "max_one_in": 3300000,
+   "above_price": 0.301
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Wrecking balls",
+   "rule": "Before a spin is checked he can throw up to three. Each cell hit becomes a wild."
+  },
+  {
+   "name": "Warning beacons",
+   "rule": "Scatters. 3, 4 or 5 open three different bonus games."
+  }
+ ],
+ "act": {
+  "one_sentence": "A robot throws wrecking balls and every cell they hit turns wild.",
+  "trigger": "at random, before the spin is checked",
+  "changes": "one to three cells turn wild",
+  "number": "in the first bonus each ball starts at x1 and grows by 1 per win",
+  "cap": "50,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Swing Shift",
+   "trigger": "3 beacons, or 100x",
+   "spins": "8",
+   "rule": "Every ball stays as a wild, starts at x1 and grows by 1 each time it wins; the balls in a win add up.",
+   "retrigger": null
+  },
+  {
+   "name": "Tear Down",
+   "trigger": "4 beacons, or 250x",
+   "spins": "until 3 hard hats are lost",
+   "rule": "No reels. Each swing knocks out one of 12 floors for a prize or costs a hard hat. All 12 floors down doubles the total.",
+   "retrigger": "no"
+  },
+  {
+   "name": "Pay Dirt",
+   "trigger": "5 or more beacons, or 500x",
+   "spins": "5 passes",
+   "rule": "30 tiles of dirt; the blade clears one row per pass. Cash is added up and multiplied by the sum of the multipliers found.",
+   "retrigger": "no"
+  }
+ ],
+ "maths": {
+  "no_win": 0.695,
+  "below_price": 0.133,
+  "above_price": 0.172,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 28.1
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "whole bulldozer robot beside the board",
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": "beside the board",
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "census",
+   "what": "Census of comedy games on Engine",
+   "path": "docs/research/dark-comedy/1-ENGINE-CENSUS.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "premise",
+    "act"
+   ]
+  },
+  {
+   "id": "audit",
+   "what": "Our audit of unfair help",
+   "path": "docs/research/dark-comedy/13-ADVANTAGE-AUDIT.md",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "stats"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Symbols, picture sheets, timing and sound not studied yet.",
+  "Under 45 days old: nothing about staying yet. In its later days about 35 players a day were left from about 870 a day in week one."
+ ],
+ "set": "first",
+ "look_tags": {
+  "look": "flat cartoon",
+  "big_face": "no",
+  "cast": "one character",
+  "dominant_colour": "yellow",
+  "main_mechanic": "throw"
+ },
+ "audit": {
+  "fairness": 2,
+  "reasons": "not searched deeply",
+  "usable_for": "All lessons, with the noted caution. Under 45 days old: says nothing yet about holding",
+  "search_depth": "official Engine profile only",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

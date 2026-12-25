@@ -1,0 +1,360 @@
+{
+ "id": "coreffect-interactive__angry-balls",
+ "name": "Angry Balls",
+ "studio": "coreffect-interactive",
+ "released": "2026-01-01",
+ "theme": "slingshot and a tower of coins",
+ "tone": "playful, competitive",
+ "premise": "You shoot a ball at a tower and every coin it breaks adds to one number.",
+ "style": null,
+ "advantages": [
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #18 by turnover the month before release (best ever before: #9)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 6500,
+  "players_all": 125715,
+  "bets": 1804414,
+  "turnover": 7491591,
+  "days_per_player_adj": 1.96,
+  "hold": 0.98,
+  "date": "2026-12-23",
+  "best_month": 56213,
+  "players_by_month": [
+   56213,
+   25618,
+   15535,
+   10408,
+   12104,
+   11737,
+   7839,
+   10492,
+   9190,
+   11211,
+   7025,
+   5366
+  ],
+  "note": "Players by month fell from 56,213 to 7,025 in November (12%). Our older burst study says it kept a quarter, counted another way."
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": "a ball shot at a structure, no reels",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "35342",
+   "price": 1.0,
+   "rtp": 0.9651,
+   "max": 6500.0,
+   "guarantees": null,
+   "max_one_in": 45500000,
+   "above_price": 0.2
+  },
+  {
+   "name": "36913",
+   "price": 1.0,
+   "rtp": 0.9651,
+   "max": 4500.0,
+   "guarantees": null,
+   "max_one_in": 37000000,
+   "above_price": 0.197
+  },
+  {
+   "name": "38484",
+   "price": 1.0,
+   "rtp": 0.965,
+   "max": 3625.0,
+   "guarantees": null,
+   "max_one_in": 25600000,
+   "above_price": 0.194
+  },
+  {
+   "name": "40055",
+   "price": 1.0,
+   "rtp": 0.9649,
+   "max": 3725.0,
+   "guarantees": null,
+   "max_one_in": 23800000,
+   "above_price": 0.194
+  },
+  {
+   "name": "41626",
+   "price": 1.0,
+   "rtp": 0.9648,
+   "max": 3650.0,
+   "guarantees": null,
+   "max_one_in": 1300000,
+   "above_price": 0.187
+  },
+  {
+   "name": "43196",
+   "price": 1.0,
+   "rtp": 0.9649,
+   "max": 3225.0,
+   "guarantees": null,
+   "max_one_in": 20800000,
+   "above_price": 0.195
+  },
+  {
+   "name": "35342 Bomb",
+   "price": 25.0,
+   "rtp": 0.9594,
+   "max": 6500.0,
+   "guarantees": null,
+   "max_one_in": 768000,
+   "above_price": 0.339
+  },
+  {
+   "name": "35342 Max Pigs",
+   "price": 100.0,
+   "rtp": 0.9593,
+   "max": 37168.0,
+   "guarantees": null,
+   "max_one_in": 547000,
+   "above_price": 0.27
+  },
+  {
+   "name": "36913 Bomb",
+   "price": 25.0,
+   "rtp": 0.9595,
+   "max": 6200.0,
+   "guarantees": null,
+   "max_one_in": 838000,
+   "above_price": 0.338
+  },
+  {
+   "name": "36913 Max Pigs",
+   "price": 100.0,
+   "rtp": 0.9593,
+   "max": 24000.0,
+   "guarantees": null,
+   "max_one_in": 608000,
+   "above_price": 0.27
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Coins and diamonds",
+   "rule": "Each one destroyed adds to one multiplier for the round."
+  },
+  {
+   "name": "Angle",
+   "rule": "Five or six standard levels or angles, each its own table with nearly the same return."
+  },
+  {
+   "name": "Bomb Mode",
+   "rule": "The ball explodes on contact."
+  },
+  {
+   "name": "Max Pigs",
+   "rule": "The level is filled with the most coins and diamonds."
+  }
+ ],
+ "act": {
+  "one_sentence": "A ball smashes a tower and each broken coin raises one number.",
+  "trigger": "the shot",
+  "changes": "coins and diamonds break",
+  "number": "one multiplier for the round",
+  "cap": "6,500x in the standard modes, 37,168x in Max Pigs"
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.64,
+  "below_price": 0.16,
+  "above_price": 0.2,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 7.1
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "burst-study",
+   "what": "Our study of burst and instant games",
+   "path": "docs/research/sink-or-roll-maths/07-burst-instant.md",
+   "date": "2026-12-06",
+   "label": "SOURCE",
+   "fields": [
+    "specials",
+    "act",
+    "board",
+    "modes"
+   ]
+  },
+  {
+   "id": "burst-templates",
+   "what": "Measured ranges of the top burst games",
+   "path": "studio/library/maths/atlas/BURST-TEMPLATES.md",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "maths"
+   ]
+  },
+  {
+   "id": "audit",
+   "what": "Our audit of unfair help",
+   "path": "docs/research/dark-comedy/13-ADVANTAGE-AUDIT.md",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "stats"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Six of the ten modes are standard levels with number names; which level is which is not saved.",
+  "Pictures, timing and sound not studied yet.",
+  "Top prize given as 3,225x, 3,725x, 6,500x and 37,168x: it differs by mode."
+ ],
+ "set": "first",
+ "not_applicable": [
+  "board.cols",
+  "board.rows",
+  "board.lines",
+  "symbols",
+  "paytable",
+  "bonuses"
+ ],
+ "audit": {
+  "fairness": 2,
+  "reasons": "fame carried in",
+  "usable_for": "All lessons, with the noted caution",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

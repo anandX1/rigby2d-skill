@@ -1,0 +1,1124 @@
+game,set,name,role,seconds,lufs,loudest_04s,true_peak,attack_ms,brightness_hz,bass_pct,top_pct,stereo_side_pct,phone_loss_db,bpm_estimate,key_estimate,in_file,kb
+angry-balls,A clean,audio_BirdsAndWind.mp3,ambience,85.11,-31.8,-25.8,-9.6,1425,996,55,9.9,44,-1.1,103,Bm,,511.1
+angry-balls,A clean,audio_BubblePop.mp3,other,0.56,-20.8,-20.8,-3.5,15,478,6,0.0,49,-3.1,,,,5.0
+angry-balls,A clean,audio_Explosion.mp3,special lands or acts,2.1,-27.1,-22.8,-15.1,5,376,45,1.7,56,-5.9,,,,21.6
+angry-balls,A clean,audio_Flying.mp3,other,2.21,-31.2,-29.7,-17.6,170,188,25,0.0,38,-8.8,,,,9.4
+angry-balls,A clean,audio_Hit.mp3,special lands or acts,1.84,-27.5,-23.9,-10.5,5,154,76,0.2,50,-9.7,,,,11.5
+angry-balls,A clean,audio_Volcano.mp3,special lands or acts,5.17,-21.9,-20.2,-15.8,15,160,39,0.0,1,-9.3,,,,21.2
+angry-balls,A clean,audio_Woosh.mp3,press,0.87,-28.9,-26.2,-11.4,20,496,6,0.8,1,-3.2,,,,26.4
+angry-balls,A clean,audio_apply-multiplier.mp3,special lands or acts,1.4,-20.3,-16.8,-5.6,50,2981,0,42.9,34,-0.3,,,,14.7
+angry-balls,A clean,audio_birdshoot.mp3,press,2.26,-27.8,-23.3,-10.3,30,355,78,2.3,13,-4.7,,,,93.0
+angry-balls,A clean,audio_button-click.mp3,buttons,0.75,-25.8,-25.8,-8.0,5,242,29,1.0,0,-9.1,,,,32.4
+angry-balls,A clean,audio_collect.mp3,special lands or acts,1.15,-13.3,-9.7,-0.0,20,2858,68,22.7,4,-1.8,,,,29.2
+angry-balls,A clean,audio_enableBonus.mp3,bonus start or end,1.07,-29.6,-26.8,-16.9,0,1093,19,4.9,37,-1.2,,,,13.9
+angry-balls,A clean,audio_fadeout.mp3,round end,2.29,-23.6,-20.4,-8.2,35,81,91,0.1,52,-16.5,,,,94.1
+angry-balls,A clean,audio_lose.mp3,loss,3.23,-19.3,-13.5,-1.6,5,1143,0,3.0,44,-1.5,,,,131.7
+angry-balls,A clean,audio_music-loop.mp3,music base,60.0,-13.9,-10.7,-0.3,5,246,30,0.1,16,-4.3,120,C,,891.1
+angry-balls,A clean,audio_powerup.mp3,special lands or acts,1.18,-12.8,-9.7,-0.1,35,2833,68,22.4,4,-1.8,,,,30.3
+angry-balls,A clean,audio_stretch.mp3,press,1.21,-23.9,-22.1,-1.6,0,1458,3,2.9,1,-0.7,,,,25.7
+angry-balls,A clean,audio_wheelPopup.mp3,other,2.0,-25.4,-21.4,-8.4,5,1663,7,9.4,43,-0.9,,,,16.7
+angry-balls,A clean,audio_wheeltick.mp3,other,0.09,-40.7,-40.7,-19.5,10,2857,0,21.0,12,-0.8,,,,3.3
+angry-balls,A clean,audio_win.mp3,win tier,5.27,-13.5,-9.5,-0.1,0,1323,0,0.6,41,-0.9,,,,49.6
+angry-balls,A clean,audio_win_big.mp3,win tier,9.22,-9.6,-8.2,-0.4,110,865,37,3.0,14,-2.0,133,A,,185.6
+angry-balls,A clean,audio_win_small.mp3,small win,3.28,-13.0,-9.5,-1.4,35,1281,12,3.4,18,-0.7,,,,67.1
+angry-balls,A clean,audio_woodtouch.mp3,special lands or acts,0.25,-36.1,-36.1,-7.1,0,5005,0,53.4,0,-0.1,,,,12.6
+angry-balls,A clean,audio_wooshLong.mp3,special lands or acts,2.01,-18.2,-15.3,-3.3,135,240,60,0.1,52,-4.8,,,,28.9
+bank-basher-2,D left out,bb2_bgm_winlevel_loop,music win,5.99,-21.0,-20.1,-8.9,5,944,57,7.4,12,-2.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_sfx_dynamite_activate,special lands or acts,2.58,-12.7,-9.2,-0.3,480,1398,22,9.4,25,-1.9,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_sfx_dynamite_win,special lands or acts,1.67,-22.0,-17.7,-3.6,20,391,59,0.7,17,-3.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_sfx_fs_win,bonus start or end,5.0,-18.5,-12.4,-2.7,185,3122,28,23.7,21,-1.3,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_sfx_magnet_activate,special lands or acts,0.54,-19.7,-18.8,-5.5,10,2092,20,23.3,12,-0.9,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_sfx_magnet_collect,special lands or acts,1.93,-16.1,-14.0,-4.4,80,2513,10,16.7,26,-0.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_sfx_magnet_win,special lands or acts,1.21,-17.2,-15.0,-6.6,390,1154,0,0.7,36,-0.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_sfx_round_finish,other,1.46,-20.9,-15.8,-4.2,35,2245,20,23.9,18,-1.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_sfx_switch_turn,special lands or acts,0.41,-23.3,-23.3,-8.6,20,6237,5,68.5,0,-0.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_sfx_switch_win,special lands or acts,1.41,-18.7,-16.8,-4.0,85,2358,1,17.2,33,-0.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_announcer_1,character voice,8.25,-17.5,-15.5,-7.8,35,1059,0,0.1,9,-0.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_announcer_2,character voice,7.37,-17.0,-14.6,-6.5,270,1056,0,0.2,10,-0.8,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_announcer_3,character voice,7.12,-18.5,-16.0,-8.0,35,854,0,0.3,9,-0.9,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_announcer_4,character voice,7.37,-18.0,-15.3,-7.2,40,1101,0,0.2,9,-1.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_announcer_5,character voice,5.62,-17.7,-15.2,-7.6,55,1038,0,0.2,8,-1.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_announcer_6,character voice,4.87,-17.3,-15.3,-6.4,45,1065,0,0.1,10,-1.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_announcer_7,character voice,5.72,-17.4,-15.4,-6.3,50,1075,0,0.2,10,-1.0,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_announcer_8,character voice,5.71,-17.4,-15.3,-6.0,50,1072,0,0.2,10,-1.0,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_announcer_fs_start_1,character voice,8.05,-18.1,-14.2,-6.6,5,1035,0,0.3,11,-0.8,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_announcer_fs_start_2,character voice,8.84,-16.9,-14.5,-6.6,25,980,0,0.2,9,-0.9,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_boxer_blue_land_1,character voice,1.03,-14.4,-13.1,-3.3,15,1759,0,13.1,4,-1.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_boxer_blue_land_2,character voice,1.15,-16.7,-15.8,-5.1,5,1423,0,10.7,3,-1.2,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_boxer_blue_land_3,character voice,1.3,-15.6,-14.2,-3.3,20,1614,0,15.1,4,-1.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_boxer_blue_land_4,character voice,1.06,-15.7,-13.9,-3.5,10,2081,0,13.4,2,-0.6,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_boxer_blue_land_5,character voice,1.44,-16.9,-15.0,-3.5,15,1782,0,10.2,3,-1.0,,,audio_sounds.ogg,
+bank-basher-2,D left out,bb2_vo_boxer_blue_land_6,character voice,0.92,-17.2,-14.4,-4.7,35,1067,1,5.4,3,-1.4,,,audio_sounds.ogg,
+bank-basher-2,D left out,bgm_base,music base,59.98,-30.7,-26.0,-16.9,15,500,14,0.5,11,-2.2,143,C,audio_sounds.ogg,
+bank-basher-2,D left out,bgm_bonus,music bonus,28.25,-22.2,-20.9,-9.4,0,917,36,5.8,3,-2.0,113,Bm,audio_sounds.ogg,
+bank-basher-2,D left out,jng_fs_intro_end,bonus start or end,0.89,-11.6,-10.4,0.1,270,1514,10,9.7,18,-1.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,jng_fs_intro_start,bonus start or end,1.45,-18.1,-14.8,-2.9,60,3834,1,37.8,14,-0.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,jng_fs_outro_end,bonus start or end,1.59,-19.5,-16.8,-8.1,5,985,7,5.5,14,-2.3,,,audio_sounds.ogg,
+bank-basher-2,D left out,jng_fs_outro_start,bonus start or end,3.02,-19.0,-15.4,-7.9,245,1371,41,12.0,10,-1.2,,,audio_sounds.ogg,
+bank-basher-2,D left out,jng_game_intro,bonus start or end,3.08,-19.0,-12.2,-3.3,25,691,52,4.0,20,-3.2,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_anticipation,tease,3.66,-18.7,-17.1,-7.8,30,2600,45,24.3,19,-1.2,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_bell,other,0.72,-23.0,-20.0,-6.9,40,4408,0,40.2,33,-0.3,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_bigwin_coinloop_loop,win tier,13.5,-27.1,-24.1,-6.4,45,8443,0,88.8,17,-0.0,107,Abm,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_bigwin_coinloop_start,win tier,4.64,-24.5,-22.4,-1.9,0,2449,1,14.5,27,-0.3,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_collect,special lands or acts,1.38,-19.2,-14.0,-2.2,0,895,47,7.7,21,-2.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_land,special lands or acts,0.66,-18.1,-15.3,-3.7,15,1096,61,10.3,9,-2.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_land_blue,special lands or acts,0.66,-15.7,-13.6,-4.1,20,1100,36,6.4,51,-1.4,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_default,special lands or acts,0.48,-18.6,-18.6,-2.2,40,1534,4,9.5,2,-1.4,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_end,special lands or acts,0.77,-17.0,-13.5,-4.9,0,5486,0,70.7,36,-0.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_h1_1,special lands or acts,0.51,-18.9,-17.5,-6.0,10,960,38,6.1,0,-2.2,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_h1_2,special lands or acts,0.51,-19.5,-18.2,-6.4,10,904,38,6.9,0,-2.3,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_h2_1,special lands or acts,0.35,-19.3,-19.3,-3.0,40,1520,3,9.2,2,-1.4,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_h2_2,special lands or acts,0.37,-19.3,-19.3,-3.4,40,1503,3,9.7,2,-1.6,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_h2_3,special lands or acts,0.37,-17.7,-17.7,-2.9,30,955,3,5.2,1,-2.6,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_h2_4,special lands or acts,0.37,-19.3,-19.3,-4.4,35,1443,3,8.5,2,-1.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_h3,special lands or acts,0.66,-21.7,-19.3,-6.3,0,1275,15,8.0,0,-1.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_h4,special lands or acts,0.45,-18.6,-18.6,-7.3,10,1110,19,9.0,0,-1.6,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_boxer_punch_miss,special lands or acts,0.41,-19.7,-19.7,-4.7,0,514,1,0.4,26,-3.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_btn_general,buttons,0.56,-24.5,-23.1,-5.5,10,702,74,4.8,4,-4.0,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_btn_special,special lands or acts,1.98,-20.5,-16.9,-4.4,15,1441,57,12.0,23,-2.8,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_btn_spin,press,0.71,-26.6,-23.6,-8.8,5,444,38,2.1,5,-5.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_buybtn_general,buttons,0.87,-28.3,-24.6,-11.4,35,1619,31,15.0,8,-2.4,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_coinloop_base,count-up,7.15,-27.7,-27.2,-8.1,0,2027,1,11.1,28,-0.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_coinloop_end,count-up,0.64,-20.0,-17.7,-4.3,0,3082,2,27.8,15,-0.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_collector_intro,bonus start or end,0.87,-24.5,-23.5,-12.2,240,800,46,6.5,26,-4.2,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_highsymbol_win,small win,1.41,-21.4,-16.8,-6.1,0,2890,16,24.8,28,-1.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_hns_decrease,special lands or acts,0.36,-20.3,-20.3,-1.8,10,11755,0,89.8,1,-0.0,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_hns_intro,bonus start or end,1.08,-22.6,-20.7,-8.3,335,3360,25,33.8,7,-0.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_hns_reset,special lands or acts,0.81,-20.7,-18.8,-6.0,40,3426,11,31.0,9,-0.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_lowsymbol_win,small win,0.98,-22.3,-17.8,-5.3,0,2813,17,23.1,27,-0.9,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prize_multiply,special lands or acts,0.64,-20.0,-19.8,-6.7,70,2189,6,15.2,25,-0.8,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_1,special lands or acts,0.94,-25.8,-21.0,-6.0,10,2071,28,21.9,21,-1.6,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_10,special lands or acts,0.8,-21.1,-18.7,-4.7,5,4656,18,40.2,15,-0.8,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_11,special lands or acts,0.87,-25.0,-20.2,-5.5,0,3841,24,34.5,17,-1.2,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_12,special lands or acts,0.84,-23.3,-19.3,-6.5,0,4394,19,44.4,10,-0.9,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_13,special lands or acts,0.76,-19.5,-17.0,-1.6,0,6099,11,64.1,7,-0.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_14,special lands or acts,0.89,-22.2,-18.8,-8.3,0,4511,18,45.9,9,-0.9,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_15,special lands or acts,0.86,-20.5,-16.8,-1.5,10,5760,13,59.9,8,-0.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_2,special lands or acts,1.13,-25.8,-21.1,-6.1,5,2171,29,22.4,19,-1.6,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_3,special lands or acts,0.97,-24.6,-21.1,-7.2,5,2160,27,19.9,19,-1.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_4,special lands or acts,1.11,-23.1,-19.4,-6.4,10,3453,22,37.6,17,-1.0,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_5,special lands or acts,0.96,-21.8,-19.1,-5.5,5,3752,20,41.9,15,-0.9,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_6,special lands or acts,0.79,-22.7,-19.8,-5.0,5,3303,23,34.7,16,-1.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_7,special lands or acts,0.91,-22.3,-18.6,-4.6,10,4637,18,47.4,11,-0.8,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_8,special lands or acts,0.84,-23.3,-19.7,-5.5,5,4087,22,36.0,16,-1.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_9,special lands or acts,0.82,-20.3,-16.9,-2.0,10,6018,13,63.3,9,-0.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizecollect_final,special lands or acts,1.53,-17.4,-12.9,-3.3,10,784,65,5.9,20,-3.4,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizesymbol_land,special lands or acts,1.0,-22.6,-17.6,-2.2,0,2727,25,22.3,4,-1.3,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizesymbol_punched,special lands or acts,1.22,-21.7,-16.8,-5.3,35,581,77,4.0,6,-6.8,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizesymbol_special_land,special lands or acts,0.76,-19.6,-16.5,-2.2,0,3798,21,32.6,5,-1.0,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_prizesymbol_win,special lands or acts,1.35,-20.0,-15.6,-4.8,35,740,66,4.8,17,-3.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_reel_loop,reel stop,7.0,-37.8,-36.7,-24.6,30,5188,1,68.7,0,-0.1,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_reel_stop_1,reel stop,0.29,-26.3,-26.3,-7.3,10,2477,11,27.1,50,-1.0,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_reel_stop_2,reel stop,0.27,-25.8,-25.8,-8.8,10,2678,14,31.7,18,-1.0,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_reel_stop_3,reel stop,0.25,-26.5,-26.5,-12.3,10,1731,26,18.4,11,-1.7,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_reel_stop_4,reel stop,0.25,-28.6,-28.6,-11.2,5,1693,23,17.0,22,-1.5,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_reel_stop_5,reel stop,0.28,-27.2,-27.2,-10.3,10,1892,18,20.3,50,-1.6,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_winlevel_intro,win tier,15.48,-21.2,-13.4,-3.4,195,1289,14,3.7,25,-2.0,98,Gm,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_winlevel_outro,win tier,2.98,-22.7,-20.2,-10.7,15,785,28,4.4,30,-3.0,,,audio_sounds.ogg,
+bank-basher-2,D left out,sfx_winlevel_threshold,win tier,2.49,-15.7,-11.6,-0.8,125,1375,40,8.4,13,-2.5,,,audio_sounds.ogg,
+butcher-vs-glutton,ours,beat.ogg,other,0.39,-17.0,-17.0,-2.3,10,169,64,0.2,3,-8.0,,,,10.2
+butcher-vs-glutton,ours,bell.ogg,scatter lands,1.9,-21.4,-17.7,-6.8,5,420,0,0.0,18,-3.3,,,,25.4
+butcher-vs-glutton,ours,bellow_0.ogg,character voice,2.03,-9.4,-8.0,-1.8,125,917,10,3.8,6,-2.0,,,,31.8
+butcher-vs-glutton,ours,bellow_1.ogg,character voice,2.03,-9.9,-7.9,-1.8,205,676,0,0.2,31,-1.8,,,,32.9
+butcher-vs-glutton,ours,bite_0.ogg,special lands or acts,0.18,-22.4,-22.4,-8.6,15,2606,2,23.2,11,-0.5,,,,7.3
+butcher-vs-glutton,ours,bite_1.ogg,special lands or acts,0.18,-22.3,-22.3,-9.7,0,2377,3,19.4,8,-0.6,,,,7.0
+butcher-vs-glutton,ours,bite_2.ogg,special lands or acts,0.18,-22.3,-22.3,-7.1,5,2719,2,24.5,13,-0.5,,,,6.8
+butcher-vs-glutton,ours,chain_0.ogg,small win,0.45,-20.9,-20.9,-10.3,10,2382,1,23.5,32,-0.5,,,,12.2
+butcher-vs-glutton,ours,chain_1.ogg,small win,0.45,-20.7,-20.7,-4.3,80,2516,1,21.5,28,-0.8,,,,12.4
+butcher-vs-glutton,ours,chain_2.ogg,small win,0.44,-20.9,-20.9,-5.9,25,4015,1,45.5,24,-0.3,,,,12.3
+butcher-vs-glutton,ours,charge_3.ogg,special lands or acts,0.4,-15.5,-15.5,-1.9,170,723,47,5.2,18,-2.4,,,,11.1
+butcher-vs-glutton,ours,charge_4.ogg,special lands or acts,0.67,-14.9,-12.7,-1.1,330,635,50,4.0,17,-2.3,,,,14.6
+butcher-vs-glutton,ours,cheer.ogg,other,4.25,-13.8,-9.6,-2.2,35,1118,2,0.9,37,-0.7,,,,69.7
+butcher-vs-glutton,ours,chew_0.ogg,special lands or acts,0.57,-15.1,-14.7,-2.7,25,2024,18,16.0,9,-0.7,,,,12.7
+butcher-vs-glutton,ours,chew_1.ogg,special lands or acts,0.54,-15.0,-14.8,-3.5,5,3177,6,29.0,8,-0.5,,,,12.2
+butcher-vs-glutton,ours,chomp.ogg,special lands or acts,0.78,-12.9,-11.4,-1.9,10,705,24,3.4,5,-3.2,,,,15.2
+butcher-vs-glutton,ours,chop_0.ogg,special lands or acts,0.78,-14.1,-11.4,-1.3,5,2416,31,28.7,4,-1.0,,,,14.8
+butcher-vs-glutton,ours,chop_1.ogg,special lands or acts,0.76,-14.6,-11.4,-0.6,10,2425,36,33.2,4,-0.9,,,,14.3
+butcher-vs-glutton,ours,crash.ogg,special lands or acts,2.31,-12.5,-9.4,-1.5,15,539,43,2.3,3,-3.3,,,,31.8
+butcher-vs-glutton,ours,end_1.ogg,win tier,2.26,-16.2,-10.3,-1.8,10,427,54,0.8,27,-3.6,,,,36.9
+butcher-vs-glutton,ours,end_2.ogg,win tier,2.85,-14.6,-9.4,-1.3,15,412,51,0.5,31,-3.5,,,,45.5
+butcher-vs-glutton,ours,end_3.ogg,win tier,3.44,-12.9,-8.3,-1.6,5,429,45,0.3,33,-3.5,,,,54.0
+butcher-vs-glutton,ours,end_4.ogg,win tier,4.03,-11.2,-7.3,-0.8,15,442,41,0.3,36,-3.6,,,,62.5
+butcher-vs-glutton,ours,epic.ogg,win tier,4.61,-9.0,-7.0,-1.3,50,459,13,0.4,12,-4.4,,,,61.9
+butcher-vs-glutton,ours,fan_1.ogg,win tier,3.59,-13.6,-12.9,-3.4,15,746,28,2.4,21,-2.3,,,,57.4
+butcher-vs-glutton,ours,fan_2.ogg,win tier,4.38,-13.9,-11.9,-2.6,5,725,28,1.6,18,-3.2,,,,67.5
+butcher-vs-glutton,ours,fan_3.ogg,win tier,5.58,-12.5,-11.0,-1.9,5,706,27,1.3,18,-2.8,,,,85.9
+butcher-vs-glutton,ours,fan_4.ogg,win tier,6.88,-11.2,-9.8,-1.6,5,714,26,1.9,19,-2.2,,,,106.3
+butcher-vs-glutton,ours,flame_0.ogg,other,0.45,-21.1,-21.1,-9.8,30,316,18,0.2,0,-5.9,,,,10.3
+butcher-vs-glutton,ours,flame_1.ogg,other,0.45,-21.0,-21.0,-9.3,30,374,13,0.3,1,-5.1,,,,10.4
+butcher-vs-glutton,ours,flare.ogg,other,1.05,-16.2,-14.2,-3.7,85,236,29,0.1,1,-7.1,,,,18.4
+butcher-vs-glutton,ours,growl_0.ogg,character voice,2.23,-9.6,-8.3,-1.5,65,565,10,0.7,1,-2.8,,,,30.2
+butcher-vs-glutton,ours,growl_1.ogg,character voice,2.23,-9.4,-8.4,-1.5,35,614,14,1.0,1,-2.5,,,,30.6
+butcher-vs-glutton,ours,grunt.ogg,character voice,0.54,-12.8,-12.7,-3.4,55,473,13,0.0,4,-3.4,,,,11.0
+butcher-vs-glutton,ours,gulp.ogg,special lands or acts,1.66,-13.0,-10.6,-2.1,105,313,9,0.0,0,-6.3,,,,21.6
+butcher-vs-glutton,ours,hack_1.ogg,special lands or acts,1.1,-14.3,-9.8,-1.3,10,1846,18,21.1,2,-1.1,,,,17.5
+butcher-vs-glutton,ours,hack_2.ogg,special lands or acts,1.13,-11.8,-8.4,-0.9,15,613,46,1.6,2,-3.0,,,,19.4
+butcher-vs-glutton,ours,high_0.ogg,reel stop,0.25,-31.0,-31.0,-11.5,5,234,26,0.0,1,-7.3,,,,7.4
+butcher-vs-glutton,ours,high_1.ogg,reel stop,0.26,-31.0,-31.0,-13.7,10,233,35,0.0,1,-7.1,,,,7.6
+butcher-vs-glutton,ours,jaws_open.ogg,special lands or acts,0.78,-20.9,-19.9,-9.3,75,181,59,0.0,9,-6.3,,,,13.6
+butcher-vs-glutton,ours,jaws_shut.ogg,special lands or acts,1.29,-15.3,-11.8,-2.0,10,121,80,0.1,2,-7.8,,,,21.4
+butcher-vs-glutton,ours,kill.ogg,special lands or acts,1.96,-8.3,-7.0,-0.7,20,321,50,0.7,1,-4.2,,,,29.5
+butcher-vs-glutton,ours,land_0.ogg,reel stop,0.18,-35.5,-35.5,-21.2,5,225,33,0.0,5,-7.2,,,,6.9
+butcher-vs-glutton,ours,land_1.ogg,reel stop,0.19,-35.4,-35.4,-18.4,0,241,11,0.0,0,-7.5,,,,5.0
+butcher-vs-glutton,ours,land_2.ogg,reel stop,0.18,-35.4,-35.4,-19.7,0,199,41,0.0,2,-8.0,,,,6.6
+butcher-vs-glutton,ours,land_3.ogg,reel stop,0.18,-35.3,-35.3,-20.0,5,229,52,0.0,2,-6.7,,,,6.6
+butcher-vs-glutton,ours,last.ogg,reel stop,0.38,-25.9,-25.9,-9.8,5,174,58,0.0,1,-7.6,,,,8.6
+butcher-vs-glutton,ours,level_1.ogg,special lands or acts,0.53,-23.5,-22.2,-10.5,0,784,0,0.3,13,-1.3,,,,11.6
+butcher-vs-glutton,ours,level_2.ogg,special lands or acts,0.95,-18.9,-14.9,-2.8,5,719,39,4.4,6,-3.1,,,,15.7
+butcher-vs-glutton,ours,level_3.ogg,special lands or acts,1.91,-13.8,-10.0,-1.6,15,774,30,4.8,4,-2.3,,,,24.9
+butcher-vs-glutton,ours,level_4.ogg,special lands or acts,3.11,-11.2,-7.5,-1.3,15,495,31,1.9,5,-3.4,,,,40.0
+butcher-vs-glutton,ours,maul.ogg,special lands or acts,1.38,-12.1,-8.4,-1.6,15,783,29,3.7,6,-3.8,,,,23.8
+butcher-vs-glutton,ours,mus_feast.ogg,music bonus,43.17,-16.5,-14.6,-2.3,265,955,34,4.4,20,-1.2,90,D,,675.3
+butcher-vs-glutton,ours,mus_harvest.ogg,music bonus,43.17,-16.6,-14.3,-4.2,110,546,32,0.3,23,-2.6,90,D,,603.3
+butcher-vs-glutton,ours,mus_main.ogg,music base,43.17,-21.5,-17.4,-4.9,225,395,33,0.1,11,-3.4,91,E,,625.5
+butcher-vs-glutton,ours,mus_main_hot.ogg,music base,21.83,-16.0,-14.5,-4.7,5,491,37,0.5,27,-2.6,72,Dm,,317.7
+butcher-vs-glutton,ours,mus_slaughter.ogg,music bonus,32.5,-16.6,-14.8,-2.3,265,477,52,2.0,4,-2.9,90,Dm,,494.9
+butcher-vs-glutton,ours,mus_slaughter_hot.ogg,music bonus,33.83,-15.8,-13.7,-2.2,5,901,52,5.8,10,-2.0,90,Am,,540.3
+butcher-vs-glutton,ours,name.ogg,other,2.03,-17.5,-10.8,-1.7,35,371,47,0.8,8,-4.0,,,,28.8
+butcher-vs-glutton,ours,nibble.ogg,other,0.27,-21.3,-21.3,-8.3,5,577,7,0.9,0,-3.0,,,,8.0
+butcher-vs-glutton,ours,press_0.ogg,press,0.49,-13.4,-13.4,-1.4,5,590,44,3.3,5,-3.4,,,,10.3
+butcher-vs-glutton,ours,press_1.ogg,press,0.49,-13.4,-13.4,-1.2,0,527,52,3.0,6,-3.5,,,,10.7
+butcher-vs-glutton,ours,press_2.ogg,press,0.48,-13.7,-13.7,-1.4,10,279,69,1.3,7,-6.2,,,,10.8
+butcher-vs-glutton,ours,ram_1.ogg,special lands or acts,1.07,-13.0,-10.5,-1.6,5,612,32,2.7,4,-3.3,,,,17.2
+butcher-vs-glutton,ours,ram_2.ogg,special lands or acts,1.57,-11.4,-8.4,-1.5,5,667,36,2.9,5,-2.6,,,,23.4
+butcher-vs-glutton,ours,reign_0.ogg,character voice,3.35,-8.7,-7.4,-1.5,60,529,10,0.5,1,-2.9,,,,43.4
+butcher-vs-glutton,ours,reign_1.ogg,character voice,3.45,-8.2,-7.0,-1.5,45,824,11,2.5,10,-1.9,,,,50.7
+butcher-vs-glutton,ours,roar.ogg,character voice,3.75,-9.9,-7.9,-1.6,105,460,15,0.2,14,-3.9,,,,51.3
+butcher-vs-glutton,ours,slash.ogg,other,0.5,-12.9,-12.9,-1.1,0,481,54,0.6,1,-3.3,,,,11.3
+butcher-vs-glutton,ours,slide_0.ogg,other,0.8,-19.7,-18.6,-7.9,315,1185,19,4.5,6,-1.3,,,,15.9
+butcher-vs-glutton,ours,slide_1.ogg,other,0.81,-19.8,-18.6,-8.5,300,1128,17,3.2,7,-1.3,,,,16.1
+butcher-vs-glutton,ours,soul_0.ogg,special lands or acts,0.49,-18.3,-18.3,-9.6,135,1469,0,3.1,39,-0.5,,,,12.0
+butcher-vs-glutton,ours,soul_1.ogg,special lands or acts,0.49,-18.4,-18.4,-9.4,110,1707,0,5.6,39,-0.4,,,,12.2
+butcher-vs-glutton,ours,soul_2.ogg,special lands or acts,0.49,-18.2,-18.2,-9.1,85,1293,0,2.4,40,-0.6,,,,11.9
+butcher-vs-glutton,ours,stamp_1.ogg,special lands or acts,1.21,-22.2,-18.6,-4.3,5,493,10,0.0,15,-2.8,,,,20.1
+butcher-vs-glutton,ours,stamp_2.ogg,special lands or acts,1.25,-19.7,-13.4,-1.7,10,490,58,1.9,5,-3.8,,,,20.6
+butcher-vs-glutton,ours,stamp_3.ogg,special lands or acts,2.06,-15.1,-9.9,-1.4,10,434,55,1.6,20,-3.9,,,,32.8
+butcher-vs-glutton,ours,stamp_4.ogg,special lands or acts,3.06,-12.1,-7.9,-1.1,15,424,50,0.7,27,-3.9,,,,47.3
+butcher-vs-glutton,ours,stomp.ogg,special lands or acts,1.6,-14.3,-10.2,-1.3,5,407,65,1.0,11,-3.3,,,,25.2
+butcher-vs-glutton,ours,suck.ogg,special lands or acts,0.68,-11.5,-11.1,-2.1,115,1155,3,4.2,9,-2.0,,,,14.8
+butcher-vs-glutton,ours,taut.ogg,small win,0.58,-17.5,-16.6,-6.5,10,1491,15,6.7,8,-1.0,,,,13.1
+butcher-vs-glutton,ours,tick_0.ogg,count-up,0.04,-35.0,-35.0,-13.1,0,826,0,2.0,4,-2.3,,,,5.3
+butcher-vs-glutton,ours,tick_1.ogg,count-up,0.04,-35.0,-35.0,-14.8,0,902,0,2.6,2,-2.0,,,,5.1
+butcher-vs-glutton,ours,tick_2.ogg,count-up,0.04,-35.1,-35.1,-12.3,0,834,0,1.1,4,-2.1,,,,5.2
+butcher-vs-glutton,ours,ui.ogg,buttons,0.05,-33.4,-33.4,-13.6,0,643,0,1.1,4,-3.0,,,,5.3
+butcher-vs-glutton,ours,wake.ogg,other,1.05,-26.3,-24.1,-14.3,10,271,1,0.0,21,-6.1,,,,18.3
+butcher-vs-glutton,ours,word_1.ogg,win tier,0.68,-17.4,-13.9,-2.3,10,401,74,1.7,3,-4.6,,,,14.0
+butcher-vs-glutton,ours,word_2.ogg,win tier,0.68,-15.7,-12.4,-1.5,5,335,74,1.1,5,-4.9,,,,13.7
+butcher-vs-glutton,ours,word_3.ogg,win tier,0.68,-13.9,-11.0,-1.4,10,232,83,0.9,4,-6.3,,,,14.0
+butcher-vs-glutton,ours,zap_2.ogg,special lands or acts,0.47,-17.8,-17.8,-7.8,5,1715,9,15.0,2,-1.6,,,,10.1
+butcher-vs-glutton,ours,zap_3.ogg,special lands or acts,0.85,-15.2,-13.5,-3.9,15,1149,21,9.2,3,-1.9,,,,13.8
+butcher-vs-glutton,ours,zap_4.ogg,special lands or acts,1.22,-13.0,-10.6,-1.9,10,859,30,5.7,3,-2.1,,,,18.2
+clock,sibling (tied studio),amb_base_loop,ambience,95.4,-34.5,-31.5,-21.4,80,166,70,0.1,49,-4.9,176,Bm,audio_sounds.ogg,
+clock,sibling (tied studio),amb_bonus_loop,ambience,52.8,-29.0,-24.1,-13.8,8365,245,58,0.0,40,-6.1,103,Dm,audio_sounds.ogg,
+clock,sibling (tied studio),bgm_base_l0_loop,music base,106.67,-20.5,-15.9,-7.5,10,407,27,0.1,27,-3.5,107,Cm,audio_sounds.ogg,
+clock,sibling (tied studio),bgm_base_l1_loop,music base,106.67,-22.3,-18.0,-7.6,0,635,17,0.5,24,-1.5,107,Cm,audio_sounds.ogg,
+clock,sibling (tied studio),bgm_bonus_l0_loop,music bonus,162.51,-20.6,-16.4,-3.3,1330,387,42,0.2,20,-3.2,95,Dm,audio_sounds.ogg,
+clock,sibling (tied studio),bgm_bonus_l1_loop,music bonus,162.51,-21.2,-16.4,-7.8,13445,560,6,0.0,33,-1.4,107,Dm,audio_sounds.ogg,
+clock,sibling (tied studio),bgm_fanfare,music win,9.47,-13.6,-11.0,-3.6,0,827,20,1.3,28,-1.0,95,A,audio_sounds.ogg,
+clock,sibling (tied studio),bgm_fs_intro_loop,music bonus,122.47,-22.7,-17.9,-8.0,555,504,3,0.2,48,-2.4,97,Cm,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_anticipation,tease,17.34,-20.4,-11.0,-0.9,13840,962,30,7.4,26,-3.1,130,Eb,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_anticipation_stop,tease,4.5,-16.4,-11.3,-0.7,10,468,30,0.8,21,-3.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_btn_buy,buttons,0.81,-21.4,-18.2,-5.2,15,580,72,4.2,8,-4.0,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_btn_general,buttons,0.4,-26.0,-26.0,-8.0,0,4541,0,43.4,11,-0.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_btn_special,special lands or acts,1.99,-14.2,-10.5,-0.1,45,376,59,1.5,22,-4.2,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_btn_spin,press,3.33,-14.1,-11.3,-0.8,125,288,82,2.1,33,-6.4,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_clock_charge,special lands or acts,1.5,-17.7,-13.6,-5.0,0,2068,0,15.6,0,-0.5,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_clock_hands_appear,special lands or acts,1.54,-19.1,-17.0,-3.5,105,1334,36,9.1,10,-1.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_clock_hands_disappear,special lands or acts,0.85,-17.5,-15.4,-4.4,10,135,98,1.0,2,-9.1,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_clock_hands_rotate,special lands or acts,4.95,-19.3,-10.4,-0.5,35,638,80,6.0,32,-5.3,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_clock_hands_stop_gold,special lands or acts,3.61,-13.9,-9.1,0.2,5,963,81,9.0,14,-2.5,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_clock_hands_stop_red,special lands or acts,2.55,-12.4,-9.0,-0.6,30,1402,68,12.3,27,-2.0,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_count_gears_loop,count-up,13.21,-24.6,-18.6,-4.4,35,7076,0,83.9,2,-0.0,113,Abm,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_count_numbers_loop,count-up,12.19,-26.9,-25.1,-12.7,0,1407,0,4.6,11,-0.7,113,C#m,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_count_start,count-up,1.09,-18.0,-17.0,-9.1,35,1794,0,10.0,1,-1.0,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_count_stop,count-up,2.84,-20.7,-15.1,-4.9,5,2289,11,19.4,15,-0.8,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_cuckoo_appear,other,2.02,-9.0,-6.5,-0.6,5,1109,0,0.1,0,-0.6,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_cuckoo_disappear,other,0.37,-23.7,-23.7,-8.3,0,4080,6,42.2,4,-0.4,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_cuckoo_door_open_1,other,0.77,-18.3,-14.5,-1.7,30,731,76,7.8,1,-4.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_cuckoo_door_open_2,other,0.79,-18.0,-15.3,-0.9,25,633,80,6.7,0,-3.7,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_cuckoo_win,small win,0.6,-16.9,-15.9,-8.3,0,5404,0,68.6,0,-0.1,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_fs_bite,special lands or acts,1.21,-13.3,-9.8,-0.5,5,1584,13,10.0,8,-1.0,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_fs_disappear,other,3.09,-16.3,-13.3,-3.0,155,490,38,0.9,42,-4.3,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_fs_intro_end,bonus start or end,4.09,-10.3,-7.8,-0.0,70,521,62,3.0,22,-3.5,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_fs_intro_start,bonus start or end,3.66,-12.7,-8.3,0.0,55,1724,62,15.3,11,-2.5,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_fs_move,other,1.73,-15.8,-12.4,-4.1,35,1736,1,9.0,39,-1.8,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_fs_zoom_in,other,3.12,-17.4,-13.5,-1.2,30,410,50,0.7,3,-4.6,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_fs_zoom_out,other,2.82,-16.7,-13.5,-3.3,40,984,58,3.5,4,-1.4,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_game_enter,bonus start or end,7.37,-13.5,-9.9,-0.3,140,416,41,0.8,31,-4.3,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_reel_spin_loop,other,1.8,-31.3,-30.7,-18.2,5,1310,0,4.8,1,-1.0,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_reel_stop_1,reel stop,0.77,-25.2,-22.3,-7.5,5,142,83,0.1,1,-9.2,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_reel_stop_2,reel stop,0.83,-23.5,-20.7,-6.0,5,144,84,0.1,0,-9.4,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_reel_stop_3,reel stop,0.69,-19.7,-19.7,-4.8,10,163,84,0.2,0,-8.6,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_reel_stop_4,reel stop,0.67,-23.2,-20.3,-3.5,5,164,79,0.1,0,-8.4,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_reel_stop_5,reel stop,0.73,-25.0,-22.2,-6.3,10,166,80,0.1,0,-8.1,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_symb_disappear,other,1.8,-15.3,-11.9,-0.0,625,1614,47,14.5,10,-2.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_tick_drop_1,small win,1.52,-16.7,-12.2,-3.0,10,822,0,0.4,0,-1.2,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_tick_drop_2,small win,1.52,-16.8,-11.6,-1.8,40,950,0,0.3,1,-0.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_tick_drop_3,small win,1.52,-16.0,-11.1,-1.6,40,1068,0,0.2,0,-0.7,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_tick_drop_4,small win,1.52,-15.6,-10.5,-0.7,40,1131,0,0.2,1,-0.6,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_tick_loop,other,3.32,-19.2,-16.4,-0.3,20,3753,15,39.7,23,-1.0,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_tick_start,other,3.74,-14.0,-9.5,-0.5,15,1078,42,7.2,13,-2.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_tick_stop,other,2.09,-17.7,-15.9,-1.8,20,647,75,5.6,22,-2.5,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_totalwin_end,bonus start or end,3.44,-11.0,-7.6,-0.2,125,347,69,1.9,20,-6.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_totalwin_start,bonus start or end,2.37,-13.7,-9.5,-0.7,50,987,73,8.2,8,-3.7,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_win_line_1,small win,2.75,-18.3,-12.0,-2.4,50,4268,27,44.1,28,-0.7,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_win_line_2,small win,3.1,-15.2,-9.5,-0.0,55,3415,31,35.9,26,-0.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_win_line_3,small win,2.71,-15.1,-11.1,-1.1,200,2458,41,24.2,30,-1.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_win_line_4,small win,2.49,-14.8,-10.6,-0.4,45,3518,36,38.3,22,-1.0,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_winlevel_bigwin,win tier,2.23,-16.2,-10.9,-3.3,100,982,66,6.9,32,-2.4,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_winlevel_epicwin,win tier,3.34,-12.7,-9.7,-2.3,40,693,78,5.4,24,-2.1,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_winlevel_maxwin,win tier,3.72,-14.1,-9.6,-2.7,15,1149,56,7.5,30,-2.6,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_winlevel_megawin,win tier,2.06,-14.2,-9.8,-3.4,10,2163,29,19.9,48,-0.9,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_wintext_gold,small win,1.23,-18.9,-16.1,-0.9,20,7197,39,60.7,0,-0.4,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_wintext_merge,small win,2.05,-11.3,-8.2,-0.4,150,3149,49,29.9,17,-1.6,,,audio_sounds.ogg,
+clock,sibling (tied studio),sfx_wintext_white,small win,0.87,-16.9,-14.2,-1.1,30,6559,27,72.8,0,-0.2,,,audio_sounds.ogg,
+ganja-snail,C tied or pushed,audio_add-balance.ogg,buttons,0.5,-19.0,-16.4,-2.8,10,14284,0,99.9,0,-0.0,,,,11.2
+ganja-snail,C tied or pushed,audio_amount_increase.ogg,count-up,0.27,-16.4,-16.4,-1.8,10,14226,0,99.9,0,-0.0,,,,8.9
+ganja-snail,C tied or pushed,audio_bet_start.ogg,press,1.3,-19.4,-13.9,-1.0,5,155,85,0.7,16,-7.8,,,,13.8
+ganja-snail,C tied or pushed,audio_character_activate.ogg,character voice,1.13,-21.8,-20.9,-4.3,15,559,2,1.7,0,-3.5,,,,9.4
+ganja-snail,C tied or pushed,audio_cheatcode.ogg,other,3.54,-18.4,-11.9,-0.7,75,2692,51,22.0,9,-1.0,,,,59.4
+ganja-snail,C tied or pushed,audio_column_all_fall.ogg,reel stop,2.96,-21.8,-14.2,-3.0,5,53,97,0.1,19,-15.3,,,,21.5
+ganja-snail,C tied or pushed,audio_column_fall.ogg,reel stop,1.29,-23.6,-23.6,-4.4,0,297,4,0.0,0,-6.0,,,,13.9
+ganja-snail,C tied or pushed,audio_f1_reveal_1.ogg,special lands or acts,0.81,-18.1,-17.3,-11.9,15,3069,0,3.9,10,-0.1,,,,6.9
+ganja-snail,C tied or pushed,audio_f1_reveal_2.ogg,special lands or acts,1.02,-18.4,-17.0,-10.6,25,3063,0,3.9,10,-0.1,,,,7.7
+ganja-snail,C tied or pushed,audio_f1_reveal_3.ogg,special lands or acts,1.22,-18.9,-17.1,-11.8,15,3067,0,4.0,11,-0.1,,,,8.4
+ganja-snail,C tied or pushed,audio_f2_reveal_1.ogg,special lands or acts,0.81,-18.1,-17.3,-11.9,15,3069,0,3.9,10,-0.1,,,,6.9
+ganja-snail,C tied or pushed,audio_f2_reveal_2.ogg,special lands or acts,1.02,-18.4,-17.0,-10.6,25,3063,0,3.9,10,-0.1,,,,7.7
+ganja-snail,C tied or pushed,audio_f2_reveal_3.ogg,special lands or acts,1.22,-18.9,-17.1,-11.8,15,3067,0,4.0,11,-0.1,,,,8.4
+ganja-snail,C tied or pushed,audio_finale_win.ogg,small win,1.03,-16.4,-13.3,-2.8,105,288,50,1.0,0,-5.7,,,,10.9
+ganja-snail,C tied or pushed,audio_fs_activate.ogg,bonus start or end,3.41,-16.1,-13.4,-2.0,135,338,70,2.0,24,-6.9,,,,16.2
+ganja-snail,C tied or pushed,audio_gauge_activate.ogg,other,3.33,-18.2,-15.2,-3.4,60,2486,47,25.1,7,-1.8,,,,26.3
+ganja-snail,C tied or pushed,audio_glitch_bait.ogg,other,2.64,-15.7,-12.8,0.2,35,73,92,0.0,0,-7.7,,,,16.9
+ganja-snail,C tied or pushed,audio_multi_highlight.ogg,special lands or acts,0.55,-22.7,-21.8,-7.5,40,4267,4,43.9,0,-0.1,,,,7.3
+ganja-snail,C tied or pushed,audio_multi_stack.ogg,special lands or acts,0.55,-22.7,-21.8,-7.5,40,4267,4,43.9,0,-0.1,,,,7.3
+ganja-snail,C tied or pushed,audio_multi_stack_end.ogg,special lands or acts,4.3,-18.9,-15.3,-7.5,5,1672,22,11.0,13,-1.2,,,,40.0
+ganja-snail,C tied or pushed,audio_multi_translate.ogg,special lands or acts,0.51,-16.0,-15.4,-2.4,40,385,0,0.1,2,-4.4,,,,7.6
+ganja-snail,C tied or pushed,audio_pop1.ogg,small win,1.85,-16.8,-12.7,-1.1,0,1545,1,6.5,2,-0.9,,,,36.3
+ganja-snail,C tied or pushed,audio_pop2.ogg,small win,1.85,-16.3,-12.2,-1.0,5,1786,0,8.3,2,-0.8,,,,37.2
+ganja-snail,C tied or pushed,audio_pop3.ogg,small win,1.85,-15.7,-11.0,-1.1,5,1919,0,8.9,4,-0.6,,,,38.0
+ganja-snail,C tied or pushed,audio_wild_multi_highlight.ogg,special lands or acts,0.89,-20.6,-17.5,-8.1,0,1945,0,12.0,4,-0.7,,,,8.3
+ganja-snail,C tied or pushed,music_bg_hit.ogg,music base,25.6,-13.3,-8.6,0.3,5,337,66,1.3,3,-6.0,150,Bm,,626.0
+ganja-snail,C tied or pushed,music_bg_idle.ogg,music base,54.86,-17.8,-15.6,-1.9,15,457,44,0.3,4,-2.4,70,Bm,,1335.9
+ganja-snail,C tied or pushed,music_win_1.ogg,music win,7.56,-9.7,-5.6,0.7,130,214,82,0.7,3,-5.2,,,,187.3
+ganja-snail,C tied or pushed,music_win_2.ogg,music win,7.02,-9.6,-5.4,0.7,130,295,80,1.8,2,-3.3,,,,174.0
+ganja-snail,C tied or pushed,music_win_3.ogg,music win,8.56,-8.9,-5.8,0.5,90,640,55,2.5,8,-1.7,,,,212.1
+ganja-snail,C tied or pushed,sfx_bait_idle.ogg,tease,6.86,-16.1,-13.2,-2.1,5,258,45,0.4,4,-6.4,,,,171.8
+ganja-snail,C tied or pushed,sfx_bait_success.ogg,other,1.46,-11.4,-8.0,-1.0,20,2630,0,15.7,21,-0.2,,,,26.2
+ganja-snail,C tied or pushed,sfx_bong_activate.ogg,special lands or acts,1.31,-22.1,-19.6,-5.1,130,583,3,0.1,36,-2.4,,,,22.6
+ganja-snail,C tied or pushed,sfx_bong_appear1.ogg,special lands or acts,1.61,-16.3,-14.0,-3.2,5,2127,0,12.0,14,-0.5,,,,30.2
+ganja-snail,C tied or pushed,sfx_bong_appear2.ogg,special lands or acts,1.5,-16.5,-14.2,-4.1,5,2286,0,12.5,14,-0.5,,,,29.8
+ganja-snail,C tied or pushed,sfx_bong_appear3.ogg,special lands or acts,1.5,-16.5,-14.1,-3.9,5,2339,0,12.0,14,-0.4,,,,30.2
+ganja-snail,C tied or pushed,sfx_bong_appear4.ogg,special lands or acts,1.5,-16.5,-14.1,-4.0,5,2478,0,11.9,14,-0.4,,,,30.3
+ganja-snail,C tied or pushed,sfx_bong_fall.ogg,special lands or acts,1.73,-12.8,-9.1,0.3,5,790,29,3.7,3,-2.3,,,,40.0
+ganja-snail,C tied or pushed,sfx_click.mp3,buttons,0.37,-34.8,-34.8,-14.3,35,2081,75,22.6,0,-0.0,,,,8.8
+ganja-snail,C tied or pushed,sfx_firesteel.ogg,special lands or acts,2.96,-17.7,-14.8,1.0,5,1529,69,14.9,34,-2.4,,,,56.6
+ganja-snail,C tied or pushed,sfx_fs_fall.ogg,scatter lands,3.23,-13.9,-8.9,-0.2,15,1480,49,13.4,11,-1.9,,,,53.5
+ganja-snail,C tied or pushed,sfx_grind.ogg,special lands or acts,3.23,-10.6,-7.3,0.9,40,2781,13,22.2,10,-0.6,,,,53.1
+ganja-snail,C tied or pushed,sfx_hit.ogg,small win,2.19,-13.0,-9.9,-0.2,45,1628,15,9.3,17,-1.2,,,,45.0
+ganja-snail,C tied or pushed,sfx_number_impact.ogg,other,1.85,-10.6,-6.5,1.6,65,7130,0,64.5,18,-0.1,,,,45.9
+ganja-snail,C tied or pushed,sfx_symbol_appear.ogg,reel stop,0.17,-20.1,-20.1,-2.1,0,554,7,0.0,10,-2.4,,,,7.4
+ganja-snail,C tied or pushed,sfx_symbol_leave.ogg,other,1.95,-27.9,-22.9,-8.7,25,192,8,0.4,1,-11.3,,,,24.6
+ganja-snail,C tied or pushed,sfx_transition.ogg,bonus start or end,1.29,-25.0,-22.5,-9.2,80,1541,35,14.6,20,-2.0,,,,23.5
+ganja-snail,C tied or pushed,sfx_win1_number_evolve.ogg,count-up,4.6,-24.5,-24.1,-14.3,10,2676,0,15.8,3,-0.2,,,,60.4
+ganja-snail,C tied or pushed,sfx_win2_number_evolve.ogg,count-up,4.6,-24.5,-24.1,-14.3,10,2676,0,15.8,3,-0.2,,,,60.4
+ganja-snail,C tied or pushed,sfx_win3_number_evolve.ogg,count-up,4.6,-24.5,-24.1,-14.3,10,2676,0,15.8,3,-0.2,,,,60.4
+hard-hat-havoc,A clean,audio_base.mp3,music base,36.94,-18.3,-15.1,-4.1,20,1074,40,7.5,6,-1.4,103,Bm,,592.3
+hard-hat-havoc,A clean,audio_bigwin.mp3,music win,30.23,-18.3,-16.5,-5.7,25,884,52,5.2,10,-1.9,128,Eb,,484.8
+hard-hat-havoc,A clean,audio_dirt.mp3,music bonus,71.76,-18.4,-16.5,-4.9,5,704,42,2.4,5,-1.6,107,G,,1149.1
+hard-hat-havoc,A clean,audio_swing.mp3,music bonus,63.46,-18.4,-15.9,-5.9,2510,1079,27,4.5,8,-1.5,120,Gm,,1016.6
+hard-hat-havoc,A clean,audio_tower.mp3,music bonus,58.64,-18.4,-16.3,-6.6,1185,769,43,3.8,15,-1.3,130,D,,939.4
+hard-hat-havoc,A clean,sfx_award.mp3,small win,0.9,-26.5,-25.1,-14.4,10,5467,0,56.6,0,-0.2,,,,15.5
+hard-hat-havoc,A clean,sfx_blade.mp3,other,1.6,-28.3,-24.6,-13.0,5,2066,6,7.9,0,-0.5,,,,26.7
+hard-hat-havoc,A clean,sfx_burst.mp3,other,1.01,-26.1,-23.7,-10.8,60,620,15,2.0,0,-3.3,,,,17.4
+hard-hat-havoc,A clean,sfx_cash.mp3,count-up,0.46,-27.3,-27.3,-14.9,20,2574,1,14.5,0,-0.2,,,,8.6
+hard-hat-havoc,A clean,sfx_click.mp3,buttons,0.16,-39.7,-39.7,-17.1,10,2148,0,3.3,0,-0.2,,,,3.6
+hard-hat-havoc,A clean,sfx_count.mp3,count-up,1.28,-28.2,-26.5,-18.1,5,7529,0,82.0,0,-0.0,,,,21.7
+hard-hat-havoc,A clean,sfx_crack.mp3,other,0.54,-33.6,-32.3,-13.0,0,2802,0,11.7,0,-0.1,,,,9.8
+hard-hat-havoc,A clean,sfx_hiss.mp3,other,0.38,-21.8,-21.8,-13.1,20,7835,0,82.2,0,-0.1,,,,7.1
+hard-hat-havoc,A clean,sfx_horn.mp3,bonus start or end,1.01,-17.6,-16.7,-13.0,5,1214,0,1.8,0,-0.7,,,,17.4
+hard-hat-havoc,A clean,sfx_land.mp3,reel stop,0.18,-38.4,-38.4,-16.1,0,928,1,0.1,0,-1.3,,,,4.0
+hard-hat-havoc,A clean,sfx_mult.mp3,special lands or acts,0.9,-21.6,-19.3,-15.2,5,1367,0,1.7,0,-0.6,,,,15.5
+hard-hat-havoc,A clean,sfx_pop.mp3,other,0.6,-37.2,-35.4,-15.2,0,2535,1,15.3,0,-0.3,,,,10.5
+hard-hat-havoc,A clean,sfx_press.mp3,press,0.15,-37.6,-37.6,-15.0,15,1210,6,0.1,0,-0.6,,,,3.6
+hard-hat-havoc,A clean,sfx_rev.mp3,special lands or acts,1.36,-16.9,-16.1,-12.0,15,1338,0,0.2,0,-0.4,,,,22.8
+hard-hat-havoc,A clean,sfx_riser.mp3,tease,2.18,-23.2,-20.1,-13.9,750,1506,5,4.2,0,-0.7,,,,35.9
+hard-hat-havoc,A clean,sfx_rumble.mp3,other,2.0,-25.1,-23.3,-14.0,10,328,57,0.3,0,-5.1,,,,33.2
+hard-hat-havoc,A clean,sfx_shovel.mp3,other,0.63,-27.6,-25.7,-14.0,35,2250,8,18.3,0,-0.9,,,,11.3
+hard-hat-havoc,A clean,sfx_sign.mp3,scatter lands,0.61,-23.9,-22.6,-13.8,10,3292,0,22.8,0,-0.2,,,,10.9
+hard-hat-havoc,A clean,sfx_slab.mp3,other,0.68,-31.0,-28.8,-13.9,10,1623,12,8.7,0,-1.0,,,,12.1
+hard-hat-havoc,A clean,sfx_slam.mp3,other,0.95,-32.7,-30.4,-10.1,5,800,6,0.6,0,-2.0,,,,16.3
+hard-hat-havoc,A clean,sfx_stomp.mp3,special lands or acts,0.62,-27.9,-25.3,-13.0,10,81,94,0.0,0,-17.9,,,,10.9
+hard-hat-havoc,A clean,sfx_wildland.mp3,special lands or acts,0.4,-19.5,-19.5,-13.1,5,8728,0,99.7,0,-0.0,,,,7.5
+haunted-duels,C tied or pushed,fx_anticipation,tease,15.77,-23.4,-17.5,-6.8,465,160,51,0.0,53,-11.1,120,E,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_big_win,win tier,3.76,-12.8,-8.9,0.0,10,268,66,0.1,12,-5.2,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_blue_ghost_win_1,character voice,3.14,-18.1,-13.1,-2.6,50,202,88,0.8,6,-7.7,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_blue_ghost_win_2,character voice,3.14,-16.5,-12.4,-2.5,20,351,78,0.8,7,-4.6,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_blue_ghost_win_3,character voice,3.14,-17.6,-12.8,-2.8,50,254,83,0.5,6,-6.8,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_bonus_buy,buttons,2.01,-29.7,-25.6,-17.2,5,922,0,0.0,0,-1.2,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_bonus_end_board,bonus start or end,6.01,-10.1,-8.1,0.0,310,383,49,0.1,22,-4.3,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_bonus_start_board,bonus start or end,6.27,-9.7,-6.5,0.1,490,374,47,0.1,26,-3.9,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_duplication,other,2.51,-18.0,-15.0,-8.8,130,601,0,0.0,3,-2.0,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_epic_win,win tier,3.76,-9.9,-8.3,0.0,5,536,32,0.1,19,-2.6,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_max_win,win tier,5.51,-11.7,-9.4,-0.1,5,501,31,0.2,26,-3.3,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_mega_win,win tier,3.76,-11.2,-9.2,-0.1,35,375,53,0.1,26,-3.7,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_money_score,count-up,7.26,-17.0,-16.8,-14.6,40,714,0,0.0,0,-1.6,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_new_level_popup,special lands or acts,0.53,-39.2,-38.2,-22.8,85,2807,34,30.9,0,-0.5,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_nice_win,win tier,3.76,-14.6,-11.8,-1.4,5,361,57,0.1,20,-2.6,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_orange_ghost_win_1,character voice,4.13,-20.0,-15.9,-6.5,30,798,31,1.4,22,-1.9,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_orange_ghost_win_2,character voice,4.13,-19.4,-15.6,-6.9,35,715,29,1.3,20,-2.2,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_orange_ghost_win_3,character voice,4.13,-21.0,-15.8,-7.0,30,776,30,1.4,20,-2.0,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_progress_bar_house_land,other,0.5,-34.9,-34.9,-19.6,5,178,63,0.1,0,-7.5,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_purple_ghost_win_1,character voice,3.62,-18.5,-14.0,-4.9,5,479,12,0.2,22,-4.1,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_purple_ghost_win_2,character voice,3.62,-19.3,-14.2,-4.8,5,503,12,0.1,23,-4.4,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_purple_ghost_win_3,character voice,3.62,-19.2,-13.8,-4.8,5,584,11,0.4,25,-3.7,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_reel_land,reel stop,0.74,-40.6,-39.1,-23.7,20,107,88,0.0,9,-11.3,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_retrigger,bonus start or end,4.52,-10.4,-8.1,0.0,5,347,50,0.1,17,-3.6,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_scatter_activation,bonus start or end,3.26,-17.5,-15.0,-5.4,185,829,10,0.1,15,-1.5,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_scatter_land,scatter lands,1.39,-29.0,-24.8,-10.8,15,520,77,4.3,2,-1.9,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_spin_start_normal_fast,press,1.46,-46.6,-44.1,-24.3,0,2121,11,11.9,31,-0.5,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_spin_start_turbo,press,0.97,-45.0,-44.2,-24.6,0,2143,11,12.2,30,-0.5,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_versus_expand,special lands or acts,1.96,-21.7,-19.2,-7.6,130,229,48,0.7,4,-6.3,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_versus_hit,special lands or acts,1.65,-20.0,-18.3,-5.4,15,672,58,3.9,3,-3.1,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_versus_land,special lands or acts,1.39,-19.5,-16.0,-0.1,20,48,97,0.0,2,-12.8,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_wild_land,special lands or acts,1.93,-23.8,-20.1,-5.5,15,159,64,0.0,68,-10.3,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_win_1,small win,2.01,-16.8,-13.4,-5.8,85,344,0,0.1,49,-5.1,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_win_2,small win,2.01,-23.8,-21.1,-13.1,210,2198,0,15.0,29,-0.3,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_win_3,small win,2.77,-24.9,-21.9,-14.6,25,4050,0,31.8,44,-0.1,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_win_4,small win,2.01,-20.9,-18.9,-12.9,50,2137,0,13.4,17,-0.4,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_win_5,small win,2.77,-20.9,-17.4,-8.9,155,624,0,1.8,48,-4.2,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_win_6,small win,2.51,-25.6,-22.3,-14.0,110,1696,0,1.2,56,-0.3,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_win_7,small win,2.51,-18.3,-14.7,-5.0,115,587,0,0.0,31,-2.2,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_win_8,small win,2.4,-19.6,-17.5,-8.1,10,922,0,6.2,31,-0.8,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,fx_win_9,small win,2.4,-10.8,-7.6,-0.7,180,734,0,0.0,39,-1.4,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,music_bonus_loop,music bonus,80.98,-21.9,-18.5,-8.6,160,363,52,0.4,12,-2.7,146,C#m,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,music_loop,music base,109.87,-23.5,-19.6,-10.6,20,290,50,0.1,18,-4.0,118,Cm,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,ui_click,buttons,0.5,-47.8,-47.8,-34.1,10,1337,0,1.2,0,-0.6,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,ui_not_enough_money,buttons,2.02,-17.2,-14.8,-9.8,95,553,0,0.0,0,-2.2,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,btn_minus,buttons,0.55,-38.9,-37.1,-23.4,200,479,16,0.0,32,-4.1,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,btn_plus,buttons,0.55,-20.4,-19.7,-6.8,220,125,77,0.0,51,-8.9,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,not_enough_money_for_bet,other,0.57,-20.6,-20.1,-8.9,0,108,71,0.0,62,-11.8,,,assets-packed_sounds.opus,
+haunted-duels,C tied or pushed,assets-ui_sounds.opus,buttons,2.26,-28.2,-25.4,-4.8,5,3224,0,15.2,13,-0.2,,,,22.1
+lazy-vampire,C tied or pushed,lk_fs_land_0,scatter lands,2.6,-15.1,-11.0,-1.8,0,466,48,1.9,15,-3.3,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_fs_land_1,scatter lands,2.48,-16.0,-12.1,-1.7,50,344,65,1.0,9,-3.1,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_fs_land_2,scatter lands,2.32,-15.3,-11.8,-1.5,10,417,64,1.8,8,-3.0,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_fs_land_3,scatter lands,2.74,-13.6,-10.5,-1.4,20,388,65,1.7,6,-3.7,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_fs_land_4,scatter lands,2.82,-14.1,-10.7,-1.5,40,421,66,1.9,5,-3.6,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_fs_retrigger,bonus start or end,3.71,-14.6,-11.7,-1.8,5,712,57,4.4,20,-2.0,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_fs_win,bonus start or end,2.89,-12.5,-10.3,-1.5,20,705,43,2.2,22,-1.2,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_reel_start,press,0.42,-19.7,-19.7,-4.7,10,1640,24,17.9,0,-1.7,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_reel_stop_0,reel stop,0.19,-26.5,-26.5,-9.8,0,1083,44,8.4,3,-3.0,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_reel_stop_1,reel stop,0.21,-26.2,-26.2,-9.7,0,1378,22,9.4,2,-2.4,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_reel_stop_2,reel stop,0.19,-28.5,-28.5,-11.2,0,1627,15,14.5,1,-2.3,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_reel_stop_3,reel stop,0.21,-27.1,-27.1,-10.0,0,1780,11,11.9,2,-1.7,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_reel_stop_4,reel stop,0.17,-27.2,-27.2,-10.1,0,768,17,2.6,2,-3.0,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_reel_stop_5,reel stop,0.22,-26.7,-26.7,-10.1,0,1709,11,15.5,2,-2.2,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_wintext_big,small win,1.54,-23.4,-18.2,-6.2,10,5641,0,67.4,19,-0.1,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lk_wintext_small,small win,1.58,-23.6,-18.7,-3.5,10,5459,0,64.8,19,-0.1,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_amb_base,ambience,41.27,-26.7,-23.2,-6.2,215,131,80,0.4,26,-9.0,74,F#,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_amb_blood_bonus,ambience,27.35,-29.9,-24.0,-14.6,1020,302,50,0.1,22,-1.9,80,Bm,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_amb_blood_bonus_thunder,ambience,4.32,-18.8,-14.9,-4.6,35,419,26,1.6,21,-3.3,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_amb_lazy_bonus,ambience,41.18,-29.1,-22.3,-12.5,95,229,29,0.2,41,-6.1,94,Em,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_anticipation,tease,13.58,-20.1,-19.0,-7.9,10,1262,4,8.0,5,-1.4,122,Am,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_background_coffin,other,4.05,-27.5,-25.3,-9.9,40,229,70,0.2,5,-6.0,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_bgm_base_l0,music base,49.23,-24.5,-20.1,-8.8,20,208,45,0.0,24,-7.2,78,G,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_bgm_base_l1,music base,49.23,-22.5,-19.0,-8.0,30,453,15,0.0,27,-1.5,78,G,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_bgm_base_l2,music base,49.23,-19.9,-17.7,-8.0,10,513,7,0.0,25,-1.6,78,Cm,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_bgm_bonus_blood,music bonus,22.86,-20.8,-18.7,-8.9,65,367,38,0.0,23,-2.4,85,Cm,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_bgm_bonus_l0,music bonus,22.86,-20.1,-18.2,-7.3,25,301,4,0.0,27,-5.0,85,Gm,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_bgm_bonus_l1,music bonus,22.86,-20.1,-18.2,-7.5,25,301,4,0.0,27,-5.0,85,Gm,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_bgm_bonus_l2,music bonus,22.86,-18.8,-17.6,-6.5,10,360,21,0.2,35,-3.6,85,Cm,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_bgm_fanfare,music win,6.83,-15.3,-12.3,-3.0,375,545,28,0.7,13,-3.4,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_blood_bonus_start,bonus start or end,16.21,-23.1,-18.7,-5.9,465,139,77,0.1,34,-4.2,76,F#,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_chr_drink_0,character voice,6.5,-32.7,-26.4,-15.0,75,450,43,2.2,2,-5.3,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_chr_drink_1,character voice,9.68,-35.3,-29.8,-14.4,90,673,34,3.8,10,-2.7,65,Fm,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_chr_drink_2,character voice,8.18,-34.4,-29.4,-12.1,95,732,21,3.7,2,-3.5,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_chr_explode_0,character voice,2.12,-15.3,-11.1,-0.0,80,2552,30,23.8,2,-1.5,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_chr_explode_1,character voice,2.12,-14.1,-10.1,0.2,85,3116,28,29.4,6,-1.2,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_chr_explode_2,character voice,2.12,-15.5,-10.9,-0.1,105,2426,30,23.0,2,-1.5,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_chr_explodes_appears,character voice,6.49,-17.0,-11.2,-0.4,110,2455,31,23.5,2,-1.5,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_fs_shoot_0,special lands or acts,2.56,-14.6,-8.8,-0.3,15,1079,31,8.6,10,-2.4,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_fs_shoot_1,special lands or acts,2.53,-15.0,-9.9,-0.9,5,1153,38,9.8,14,-2.8,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_fs_shoot_2,special lands or acts,2.65,-13.7,-8.7,-0.3,15,1207,31,9.1,11,-2.5,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_game_enter,bonus start or end,6.76,-15.0,-11.7,-1.3,275,317,27,0.8,13,-6.7,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_lazy_bonus_start,bonus start or end,7.6,-18.4,-11.9,-1.9,295,159,52,0.1,13,-9.3,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_appears_0,special lands or acts,4.84,-13.2,-9.1,-1.6,20,2090,3,16.7,13,-1.2,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_appears_1,special lands or acts,5.7,-13.9,-11.3,-2.4,35,1116,3,8.1,19,-2.6,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_appears_2,special lands or acts,4.8,-14.7,-11.9,-2.6,50,1508,4,11.2,25,-2.3,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_appears_3,special lands or acts,4.23,-12.0,-8.4,-1.8,10,2300,3,20.8,18,-0.7,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_appears_4,special lands or acts,5.13,-11.9,-9.1,-0.9,30,1866,4,13.4,21,-1.2,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_appears_5,special lands or acts,4.47,-14.8,-11.3,-2.7,5,1694,4,11.7,23,-1.2,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_win_0,special lands or acts,2.73,-17.0,-13.4,-4.9,5,2530,5,10.2,6,-0.2,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_win_1,special lands or acts,2.72,-10.9,-9.3,-1.1,295,2552,2,5.5,3,-0.2,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_win_2,special lands or acts,2.75,-18.5,-14.3,-3.1,90,2261,6,12.7,6,-0.5,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_win_3,special lands or acts,2.7,-16.4,-11.7,-3.3,135,1862,3,5.8,4,-0.4,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_win_4,special lands or acts,2.71,-12.7,-9.2,-0.0,80,2191,2,4.6,4,-0.2,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_special_win_5,special lands or acts,3.03,-19.0,-14.7,-4.3,135,2941,6,19.8,7,-0.4,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_totalwin_end,bonus start or end,3.7,-17.9,-13.7,-3.5,55,270,60,0.5,25,-6.4,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_totalwin_start,bonus start or end,5.67,-17.1,-10.4,-1.1,1075,449,66,4.0,12,-6.0,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,lzva_transition,bonus start or end,4.33,-11.3,-8.7,-1.1,310,611,32,3.0,14,-3.2,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_counting_pitched,count-up,12.36,-23.6,-19.9,-8.5,30,7068,1,77.7,0,-0.0,176,Abm,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_counting_start,count-up,0.55,-17.9,-17.3,-6.2,20,642,27,3.2,19,-3.8,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_counting_stop,count-up,3.45,-20.2,-15.6,-7.5,25,6038,0,53.5,24,-0.1,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_fs_intro_end,bonus start or end,3.14,-13.7,-10.2,-0.8,10,758,9,0.6,4,-2.0,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_fs_intro_start,bonus start or end,3.79,-17.7,-14.1,-5.9,50,1541,8,13.3,30,-0.8,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_win_big,small win,3.78,-19.8,-12.9,-0.8,0,1485,28,9.4,26,-0.9,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_win_line_0,small win,0.51,-22.6,-21.5,-8.8,20,4323,14,37.4,13,-0.4,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_win_line_1,small win,0.51,-22.2,-21.4,-10.7,40,4856,7,46.0,12,-0.3,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_win_line_2,small win,0.51,-21.2,-20.2,-8.7,30,4270,8,37.2,12,-0.4,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_win_line_3,small win,0.51,-21.5,-20.6,-9.0,35,5322,10,49.3,15,-0.3,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_win_small,small win,1.58,-18.2,-13.3,-2.4,25,1479,24,8.6,31,-0.9,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_wincap_bigwin,win tier,2.91,-15.7,-12.2,-2.3,295,754,76,5.6,22,-3.8,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_wincap_epicwin,win tier,2.88,-16.5,-13.4,-1.0,5,1409,62,12.2,19,-2.5,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_wincap_maxwin,win tier,4.37,-14.2,-10.1,-0.7,170,1189,39,8.6,26,-3.3,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_wincap_megawin,win tier,2.41,-15.4,-12.8,-1.4,240,1191,58,12.1,22,-2.3,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_wincap_out,win tier,1.81,-25.7,-22.5,-9.9,65,1846,26,17.4,45,-2.0,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_wincap_start,win tier,2.46,-19.6,-14.3,-3.2,20,3483,36,28.7,9,-1.9,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,p_shared_wincap_superwin,win tier,2.85,-13.4,-10.0,-0.4,215,1183,47,9.2,17,-2.7,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,shared_betlevel,special lands or acts,0.24,-35.2,-35.2,-11.6,5,5067,1,60.4,0,-0.1,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,shared_buy_click,buttons,0.94,-18.9,-17.9,-6.8,5,1139,6,1.1,0,-1.1,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,shared_click,buttons,0.13,-28.0,-28.0,-3.3,5,4855,0,45.1,0,-0.1,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,shared_totalwin_big,bonus start or end,1.01,-21.7,-18.3,-6.9,0,2435,0,13.4,21,-0.4,,,assets_lv_sounds.ogg,
+lazy-vampire,C tied or pushed,shared_totalwin_small,bonus start or end,0.75,-20.4,-17.2,-6.1,0,2772,0,15.3,7,-0.2,,,assets_lv_sounds.ogg,
+midas-squares,D left out,p_mdsq_amb_base_loop,ambience,47.8,-39.7,-36.6,-21.5,380,671,20,2.5,26,-2.4,103,Gm,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_amb_golden_bonus_loop,ambience,52.8,-41.2,-35.3,-25.5,8365,219,70,0.0,38,-7.7,103,Dm,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_amb_king_midas_bonus_loop,ambience,57.82,-36.8,-28.2,-22.3,2735,684,25,1.7,34,-0.4,82,A,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_anticipation_loop,tease,13.58,-23.6,-21.4,-12.4,0,1869,4,14.5,14,-0.5,82,Am,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_base_l0,music base,35.56,-27.8,-23.2,-11.8,45,423,27,0.1,27,-3.5,107,Eb,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_base_l1,music base,35.56,-25.7,-18.5,-12.1,35,940,0,1.0,32,-0.4,107,Bb,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_base_l2,music base,35.56,-19.7,-15.0,-4.0,30,694,15,0.8,33,-2.3,107,D,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_golden_bonus_fanfare,music win,10.62,-23.2,-20.3,-10.8,5,555,8,1.1,37,-2.7,97,Gm,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_golden_bonus_l0,music bonus,55.0,-26.2,-23.5,-13.0,30,471,30,1.6,50,-3.0,95,Gm,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_golden_bonus_l1,music bonus,55.0,-38.4,-33.8,-13.4,0,4608,0,39.0,41,-0.1,95,Bbm,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_golden_bonus_l2,music bonus,55.0,-26.1,-21.6,-13.5,0,601,0,1.1,27,-3.3,97,Gm,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_king_midas_bonus_fanfare,music win,9.0,-17.0,-14.9,-6.1,20,838,38,1.4,33,-1.5,171,F,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_king_midas_bonus_l0,music bonus,48.0,-25.5,-22.4,-13.2,100,280,44,0.0,36,-4.7,80,Eb,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_king_midas_bonus_l1,music bonus,48.0,-28.2,-25.6,-15.3,0,944,4,1.3,31,-1.8,80,Bb,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_bgm_king_midas_bonus_l2,music bonus,48.0,-21.8,-18.7,-10.4,0,532,33,0.7,28,-3.0,81,F,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_char_anim_cry_0,other,4.4,-23.5,-19.4,-7.4,175,1272,0,3.4,6,-0.9,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_char_anim_cry_1,other,4.4,-23.3,-19.6,-6.5,80,883,0,2.1,6,-1.8,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_char_anim_cry_2,other,4.4,-22.8,-17.4,-7.0,670,1148,0,4.1,6,-0.8,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_char_anim_finger_click,buttons,5.02,-23.6,-19.0,-1.0,10,2748,41,27.4,26,-0.8,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_char_anim_long,other,9.59,-24.7,-20.7,-4.2,15,669,39,3.1,11,-2.1,78,Abm,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_char_anim_sparkle_fly_0,other,2.33,-14.0,-12.0,-4.3,170,9776,0,96.9,0,-0.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_char_anim_sparkle_fly_1,other,2.29,-20.0,-18.4,-9.8,80,2696,45,28.1,15,-1.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_char_anim_sparkle_fly_2,other,2.15,-16.0,-12.6,-4.0,20,5578,17,71.7,5,-0.3,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_char_anim_sparkle_fly_3,other,2.15,-18.3,-15.5,-4.9,115,8496,18,61.6,6,-0.3,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_fs_intro_end,bonus start or end,2.03,-13.5,-10.6,-0.9,10,371,29,0.9,11,-4.6,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_fs_intro_start,bonus start or end,3.6,-15.3,-10.4,-1.3,5,377,4,1.1,54,-5.4,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_fs_retrigger,bonus start or end,3.82,-13.6,-11.1,-0.6,235,1553,7,8.4,59,-1.2,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_fs_win,bonus start or end,3.82,-13.6,-11.1,-1.0,230,1551,7,8.5,59,-1.2,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_game_enter,bonus start or end,4.14,-13.7,-10.3,-1.7,10,810,41,6.3,34,-2.8,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_mult_land,special lands or acts,4.55,-16.1,-11.1,-1.4,15,795,27,4.2,7,-2.8,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_mult_update,special lands or acts,3.33,-13.8,-10.4,-1.2,70,1157,4,6.8,8,-2.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_reel_start,press,3.88,-18.7,-15.5,-2.4,95,1420,36,8.9,15,-2.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_reel_stop_0,reel stop,0.19,-30.4,-30.4,-12.7,0,793,56,6.1,2,-3.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_reel_stop_1,reel stop,0.21,-30.7,-30.7,-13.2,0,1168,28,8.5,2,-2.2,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_reel_stop_2,reel stop,0.19,-32.8,-32.8,-14.2,0,1228,11,13.0,2,-2.5,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_reel_stop_3,reel stop,0.21,-30.5,-30.5,-11.0,0,1207,29,7.5,2,-2.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_reel_stop_4,reel stop,0.17,-30.9,-30.9,-14.0,0,534,15,1.2,2,-3.9,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_reel_stop_5,reel stop,0.22,-30.5,-30.5,-15.9,0,1265,20,10.6,1,-2.5,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_reel_stop_6,reel stop,0.21,-29.9,-29.9,-13.5,0,1004,23,6.5,2,-2.7,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_sparkle_symb_change,other,1.49,-20.3,-16.6,-5.6,25,957,21,2.2,5,-1.4,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_mdsq_transition,bonus start or end,4.03,-11.6,-8.2,-0.4,65,1148,57,9.8,43,-3.7,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_betlevel,special lands or acts,0.23,-34.4,-34.4,-10.3,5,4650,1,55.4,0,-0.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_buy_click,buttons,0.94,-17.1,-16.1,-5.1,5,1161,3,1.0,0,-1.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_click,buttons,0.13,-26.9,-26.9,-2.6,5,4366,0,38.9,0,-0.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_counting_pitched,count-up,12.36,-24.4,-21.1,-9.8,30,8426,0,84.6,0,-0.0,176,Abm,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_counting_start,count-up,0.55,-16.5,-15.8,-4.7,20,601,24,2.7,21,-3.8,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_counting_stop,count-up,3.45,-19.3,-14.8,-6.2,25,4871,0,45.2,27,-0.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_explosion_small_0,other,1.65,-28.0,-21.3,-7.9,0,1147,43,7.7,2,-2.7,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_explosion_small_1,other,2.4,-24.7,-18.4,-6.5,15,1357,33,8.0,4,-2.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_explosion_small_2,other,2.61,-28.3,-20.2,-7.9,5,1255,18,7.8,3,-2.4,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_explosion_small_3,other,2.49,-26.3,-18.5,-6.9,5,1296,45,9.3,4,-2.5,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_explosion_small_4,other,3.59,-26.5,-17.1,-5.8,5,1474,23,10.3,3,-2.2,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_explosion_small_5,other,2.35,-26.5,-19.0,-6.8,0,1087,45,7.6,2,-3.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_fs_land_0,scatter lands,2.6,-18.4,-14.3,-3.9,5,503,38,1.7,20,-3.3,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_fs_land_1,scatter lands,2.48,-20.0,-15.5,-2.6,15,475,45,1.2,16,-3.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_fs_land_2,scatter lands,2.32,-19.4,-15.1,-4.4,10,496,52,2.0,13,-3.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_fs_land_3,scatter lands,2.74,-17.7,-14.0,-3.8,20,410,58,1.5,8,-3.6,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_fs_land_4,scatter lands,2.82,-17.8,-14.2,-4.1,40,444,59,1.7,7,-3.5,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_fs_land_5,scatter lands,2.82,-17.7,-14.1,-4.3,25,505,57,2.0,7,-3.3,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_reel_spin,other,0.13,-44.8,-44.8,-24.0,0,3842,0,31.9,0,-0.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_symbols_land_0,other,1.43,-35.9,-33.8,-22.7,25,7702,0,93.5,25,-0.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_symbols_land_1,other,1.3,-36.2,-32.4,-13.3,0,6978,0,80.0,1,-0.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_symbols_land_2,other,1.27,-38.9,-35.7,-16.4,0,8405,0,97.2,23,-0.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_symbols_land_3,other,1.43,-36.5,-33.2,-16.3,0,8611,0,97.9,13,-0.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_symbols_land_4,other,1.3,-27.2,-25.0,-9.1,0,7727,0,97.4,15,-0.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_symbols_land_5,other,1.45,-31.1,-25.5,-8.7,5,6572,0,94.1,13,-0.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_symbols_land_6,other,1.62,-30.3,-26.4,-4.7,15,5492,0,69.2,16,-0.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_totalwin_big,bonus start or end,1.01,-14.2,-10.9,-0.9,0,2147,0,10.6,21,-0.4,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_totalwin_intro,bonus start or end,1.78,-14.1,-10.9,-1.6,25,1229,23,9.4,7,-2.4,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_totalwin_outro,bonus start or end,0.61,-16.8,-15.4,-4.4,70,408,17,0.3,42,-3.9,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_totalwin_small,bonus start or end,0.75,-12.4,-9.7,-1.2,10,2386,0,10.8,7,-0.2,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_cluster_win_0,small win,1.33,-15.5,-12.2,-2.1,70,1519,1,6.2,5,-1.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_cluster_win_1,small win,1.31,-16.3,-13.5,-5.1,55,2399,1,14.4,6,-0.5,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_cluster_win_2,small win,1.48,-16.9,-13.2,-2.1,55,2312,1,12.4,7,-0.5,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_cluster_win_3,small win,1.52,-15.2,-12.6,-3.3,40,2447,1,14.1,7,-0.4,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_cluster_win_4,small win,1.85,-19.1,-14.9,-5.4,130,3243,1,25.6,8,-0.3,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wincap_bigwin,win tier,2.91,-18.0,-14.5,-4.1,295,694,71,5.2,23,-3.7,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wincap_epicwin,win tier,2.88,-18.6,-15.4,-4.0,5,1147,59,10.5,21,-2.7,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wincap_maxwin,win tier,4.37,-15.7,-11.6,-0.8,265,1023,34,7.1,28,-3.4,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wincap_megawin,win tier,2.41,-17.4,-14.9,-3.5,215,1165,48,12.6,25,-2.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wincap_out,win tier,3.04,-18.7,-14.4,-4.7,180,1233,49,10.7,17,-2.4,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wincap_start,win tier,2.46,-21.3,-15.6,-4.5,20,2775,30,24.2,12,-2.3,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wincap_superwin,win tier,2.85,-15.3,-12.0,-3.0,215,965,42,7.5,19,-2.9,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wintext_big,small win,1.54,-17.4,-12.2,-1.3,10,6191,0,71.5,18,-0.1,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wintext_count_end,count-up,0.26,-21.1,-21.1,-3.0,30,10254,0,96.6,3,-0.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wintext_count,count-up,0.12,-26.2,-26.2,-8.8,0,8606,0,88.8,0,-0.0,,,assets_ms_sounds.ogg,
+midas-squares,D left out,p_shared_wintext_small,small win,1.58,-16.9,-12.0,-0.5,10,5918,0,68.2,19,-0.1,,,assets_ms_sounds.ogg,
+missprint,ours,act_bonk.ogg,character voice,0.28,-23.6,-23.6,-8.2,20,1827,7,10.6,25,-0.8,,,,8.7
+missprint,ours,act_boom.ogg,character voice,2.13,-18.3,-14.0,-2.2,5,161,43,0.0,17,-8.6,,,,27.2
+missprint,ours,act_gum.ogg,character voice,1.69,-24.0,-22.2,-3.2,1000,1425,0,14.2,3,-1.0,,,,22.9
+missprint,ours,act_sneeze.ogg,character voice,0.78,-24.3,-21.9,-9.5,25,4463,0,46.3,9,-0.2,,,,12.5
+missprint,ours,act_yawn.ogg,character voice,0.86,-26.8,-24.5,-13.8,10,671,0,0.1,1,-2.1,,,,15.9
+missprint,ours,bank.ogg,small win,0.88,-17.3,-13.0,-1.1,0,2931,19,21.8,2,-1.5,,,,17.3
+missprint,ours,bomb.ogg,special lands or acts,1.28,-15.0,-11.7,-0.3,0,595,69,4.1,24,-3.2,,,,19.1
+missprint,ours,bonus.ogg,bonus start or end,4.54,-11.3,-9.4,-2.4,530,1154,13,4.1,40,-1.0,,,,78.6
+missprint,ours,brawl.ogg,special lands or acts,2.32,-23.2,-19.9,-9.7,35,1697,24,20.7,4,-0.5,,,,36.7
+missprint,ours,burst.ogg,other,0.4,-14.7,-14.7,-1.7,5,3309,5,28.1,13,-0.4,,,,10.2
+missprint,ours,card_back.ogg,bonus start or end,0.14,-25.2,-25.2,-9.3,5,4266,0,49.1,18,-0.1,,,,6.5
+missprint,ours,card_fan.ogg,bonus start or end,0.71,-23.3,-20.0,-1.4,365,3531,19,33.0,15,-0.6,,,,15.5
+missprint,ours,card_land.ogg,bonus start or end,0.57,-13.9,-12.7,-1.4,5,1030,16,5.3,1,-2.1,,,,12.5
+missprint,ours,card_split.ogg,bonus start or end,0.22,-16.2,-16.2,-3.4,55,1865,0,11.8,4,-0.5,,,,8.5
+missprint,ours,catch_0.ogg,other,0.12,-23.6,-23.6,-7.0,5,4998,0,60.1,16,-0.1,,,,6.4
+missprint,ours,catch_1.ogg,other,0.11,-23.5,-23.5,-9.1,0,4160,0,47.9,23,-0.1,,,,6.3
+missprint,ours,catch_2.ogg,other,0.12,-23.5,-23.5,-6.9,15,4803,0,55.7,19,-0.1,,,,6.7
+missprint,ours,coin_0.ogg,special lands or acts,0.64,-18.7,-16.8,-2.8,0,2985,0,25.7,3,-0.3,,,,15.6
+missprint,ours,coin_1.ogg,special lands or acts,0.63,-18.0,-16.8,-2.1,0,3695,0,37.1,3,-0.2,,,,14.8
+missprint,ours,coin_2.ogg,special lands or acts,0.63,-18.2,-17.3,-2.9,10,4282,0,52.9,3,-0.2,,,,14.9
+missprint,ours,copy.ogg,special lands or acts,0.84,-18.2,-16.4,-6.9,25,1928,0,12.0,4,-0.5,,,,16.9
+missprint,ours,count.ogg,count-up,0.86,-24.7,-24.7,-16.2,10,2717,0,20.4,45,-0.6,,,,17.7
+missprint,ours,drape.ogg,other,1.2,-22.9,-20.7,-11.1,165,2099,2,8.1,20,-0.5,,,,21.5
+missprint,ours,draw_in.ogg,other,1.14,-19.1,-17.8,-7.9,220,4321,6,31.5,3,-0.5,,,,19.0
+missprint,ours,fall.ogg,other,0.77,-23.5,-20.7,-15.1,10,1262,0,0.0,17,-0.5,,,,14.4
+missprint,ours,gal_big_0.ogg,character voice,2.3,-17.3,-13.8,-4.7,135,1444,0,4.8,0,-0.5,,,,26.3
+missprint,ours,gal_big_1.ogg,character voice,1.85,-15.4,-14.3,-3.8,185,704,0,0.8,0,-1.5,,,,20.5
+missprint,ours,gal_breath_0.ogg,character voice,0.89,-19.2,-18.5,-6.5,245,3035,1,20.7,0,-0.2,,,,12.5
+missprint,ours,gal_chain_0.ogg,character voice,0.91,-16.0,-13.5,-5.3,120,1335,0,3.0,0,-0.6,,,,12.1
+missprint,ours,gal_chain_1.ogg,character voice,2.74,-17.8,-13.8,-5.1,10,1017,0,1.6,0,-0.7,,,,28.4
+missprint,ours,gal_chain_2.ogg,character voice,1.18,-15.0,-13.8,-5.0,85,1859,0,5.7,0,-0.4,,,,14.6
+missprint,ours,gal_free_0.ogg,character voice,1.96,-15.8,-13.7,-4.3,75,1563,0,4.9,0,-0.9,,,,21.7
+missprint,ours,gal_free_1.ogg,character voice,2.77,-16.7,-14.5,-2.6,125,680,0,2.9,0,-3.1,,,,31.1
+missprint,ours,gal_hello_0.ogg,character voice,2.41,-19.6,-16.2,-8.1,110,876,0,0.5,0,-1.0,,,,24.6
+missprint,ours,gal_here_0.ogg,character voice,1.21,-16.7,-15.2,-6.8,65,1114,0,3.5,0,-2.0,,,,14.7
+missprint,ours,gal_here_1.ogg,character voice,1.68,-18.7,-15.7,-8.5,45,1901,0,13.6,0,-1.4,,,,18.6
+missprint,ours,gal_last_0.ogg,character voice,2.1,-16.1,-13.6,-4.7,135,1367,0,3.4,0,-0.9,,,,23.3
+missprint,ours,gal_lock_0.ogg,character voice,1.19,-14.5,-13.6,-4.2,75,1273,0,4.6,0,-1.0,,,,14.7
+missprint,ours,gal_max_0.ogg,character voice,2.31,-18.5,-14.6,-5.2,115,2022,1,17.3,0,-0.4,,,,24.6
+missprint,ours,gal_mega_0.ogg,character voice,1.12,-14.7,-13.9,-4.0,210,1608,0,5.0,0,-0.6,,,,14.6
+missprint,ours,gal_mega_1.ogg,character voice,2.43,-18.0,-14.5,-6.4,55,1878,0,16.7,0,-1.6,,,,26.4
+missprint,ours,gal_more_0.ogg,character voice,1.22,-14.7,-13.7,-3.3,195,1273,0,1.9,0,-0.7,,,,14.5
+missprint,ours,gal_more_1.ogg,character voice,0.95,-14.7,-14.0,-3.6,25,1567,0,2.0,0,-0.5,,,,12.6
+missprint,ours,gal_nice_0.ogg,character voice,1.99,-16.5,-14.1,-3.2,160,1066,0,4.2,0,-1.4,,,,21.6
+missprint,ours,gal_nice_1.ogg,character voice,1.66,-16.6,-14.1,-2.9,285,789,0,0.7,0,-2.0,,,,19.1
+missprint,ours,gal_super_0.ogg,character voice,2.48,-16.8,-14.2,-5.2,180,1571,0,3.3,0,-0.5,,,,25.8
+missprint,ours,gal_super_1.ogg,character voice,2.76,-16.4,-13.6,-3.8,5,1080,0,2.3,0,-0.7,,,,29.8
+missprint,ours,gather_0.ogg,small win,0.38,-20.7,-20.7,-6.9,0,481,0,0.2,30,-4.5,,,,9.4
+missprint,ours,gather_1.ogg,small win,0.38,-20.7,-20.7,-6.6,0,534,0,0.2,29,-3.9,,,,9.5
+missprint,ours,gather_2.ogg,small win,0.4,-20.6,-20.6,-6.0,0,585,0,0.4,29,-3.4,,,,10.0
+missprint,ours,gather_3.ogg,small win,0.38,-20.6,-20.6,-6.1,0,683,0,1.4,28,-2.7,,,,9.5
+missprint,ours,gather_4.ogg,small win,0.38,-20.6,-20.6,-6.3,0,741,0,1.7,28,-2.3,,,,9.8
+missprint,ours,gather_5.ogg,small win,0.38,-20.5,-20.5,-6.2,0,862,0,1.8,27,-1.7,,,,9.5
+missprint,ours,gather_6.ogg,small win,0.37,-20.4,-20.4,-7.3,0,934,0,1.7,27,-1.4,,,,9.4
+missprint,ours,gather_7.ogg,small win,0.37,-20.4,-20.4,-7.7,0,1075,0,2.5,26,-1.1,,,,9.8
+missprint,ours,gather_8.ogg,small win,0.37,-20.2,-20.2,-6.4,0,1253,0,3.0,25,-0.8,,,,9.5
+missprint,ours,gather_9.ogg,small win,0.36,-20.2,-20.2,-6.0,0,1363,0,2.5,25,-0.7,,,,9.7
+missprint,ours,gift.ogg,other,1.22,-20.9,-17.7,-9.4,60,1258,0,12.1,17,-1.5,,,,25.4
+missprint,ours,growl.ogg,character voice,0.81,-23.4,-21.3,-11.2,310,280,1,0.0,0,-6.7,,,,8.1
+missprint,ours,gulp.ogg,special lands or acts,0.6,-20.9,-18.9,-9.2,325,307,2,0.0,0,-5.9,,,,7.7
+missprint,ours,gun_0.ogg,special lands or acts,0.55,-14.9,-13.8,-1.1,5,1589,28,12.3,1,-1.1,,,,12.9
+missprint,ours,gun_1.ogg,special lands or acts,0.55,-15.5,-13.9,-1.3,5,1094,41,8.3,1,-2.4,,,,12.1
+missprint,ours,gun_2.ogg,special lands or acts,0.54,-15.0,-13.7,-1.1,5,1614,7,11.6,2,-1.2,,,,12.4
+missprint,ours,gun_lock.ogg,special lands or acts,0.27,-21.1,-21.1,-0.3,0,5312,0,58.3,6,-0.1,,,,8.7
+missprint,ours,head_move.ogg,other,0.49,-24.6,-24.6,-14.8,50,730,5,1.0,23,-2.0,,,,11.9
+missprint,ours,horn.ogg,other,0.83,-17.3,-16.1,-7.2,25,1199,0,1.9,0,-0.9,,,,15.7
+missprint,ours,kiss.ogg,other,1.4,-21.7,-17.0,-2.7,5,4934,0,62.3,5,-0.1,,,,28.5
+missprint,ours,land_0.ogg,reel stop,0.2,-22.6,-22.6,-5.5,0,212,28,0.1,0,-8.5,,,,6.4
+missprint,ours,land_1.ogg,reel stop,0.18,-22.5,-22.5,-7.5,0,216,26,0.1,0,-8.2,,,,6.5
+missprint,ours,land_2.ogg,reel stop,0.22,-22.5,-22.5,-7.4,0,223,28,0.0,0,-7.8,,,,6.6
+missprint,ours,land_last.ogg,reel stop,0.31,-18.4,-18.4,-3.6,0,155,70,0.0,0,-9.7,,,,5.9
+missprint,ours,letter_0.ogg,other,0.31,-15.5,-15.5,-2.1,15,427,9,1.6,1,-5.5,,,,8.4
+missprint,ours,letter_1.ogg,other,0.32,-15.5,-15.5,-1.2,10,556,28,2.2,1,-4.4,,,,8.4
+missprint,ours,letter_2.ogg,other,0.32,-15.4,-15.4,-1.6,10,770,12,5.3,1,-3.3,,,,8.3
+missprint,ours,letterend.ogg,other,0.94,-16.6,-12.1,-1.3,0,403,29,1.3,2,-5.4,,,,15.6
+missprint,ours,lock_open.ogg,special lands or acts,1.81,-16.1,-13.1,-1.0,20,3730,4,37.9,9,-0.7,,,,30.3
+missprint,ours,lock_tick.ogg,special lands or acts,0.17,-23.4,-23.4,-1.8,0,4009,0,54.6,2,-0.1,,,,7.0
+missprint,ours,mag_drop.ogg,special lands or acts,0.59,-20.1,-19.6,-5.9,25,849,11,0.6,19,-1.7,,,,14.6
+missprint,ours,mag_hit.ogg,special lands or acts,1.34,-20.9,-13.8,-1.8,5,847,14,6.1,1,-2.4,,,,21.5
+missprint,ours,mag_tug.ogg,special lands or acts,0.36,-19.0,-19.0,-2.9,0,1204,0,2.3,23,-0.8,,,,11.6
+missprint,ours,magnet.ogg,special lands or acts,2.11,-19.7,-14.8,-1.9,385,871,13,6.2,2,-2.4,,,,33.3
+missprint,ours,max_clean_0.ogg,other,1.12,-14.6,-13.3,-4.3,5,954,0,0.7,12,-1.1,,,,20.0
+missprint,ours,max_clean_1.ogg,other,1.35,-13.3,-12.1,-3.8,5,1170,0,0.6,12,-0.8,,,,23.8
+missprint,ours,max_clean_2.ogg,other,1.78,-11.3,-9.5,-2.1,20,2001,0,8.9,46,-0.5,,,,34.3
+missprint,ours,max_slam_0.ogg,win tier,1.27,-15.9,-11.9,-1.7,5,423,31,0.8,23,-3.8,,,,21.6
+missprint,ours,max_slam_1.ogg,win tier,1.75,-14.1,-10.5,-0.8,35,334,63,1.1,15,-3.8,,,,27.5
+missprint,ours,max_slam_2.ogg,win tier,2.33,-13.0,-8.9,-0.5,10,304,61,0.7,17,-3.7,,,,35.1
+missprint,ours,mult.ogg,special lands or acts,0.49,-14.8,-14.8,-2.2,0,501,22,0.7,13,-3.4,,,,10.9
+missprint,ours,mus_base.ogg,music base,30.5,-21.2,-18.3,-8.3,15,205,61,0.3,9,-6.4,128,C,,450.6
+missprint,ours,mus_base_hot.ogg,music base,30.5,-15.8,-14.3,-4.4,260,502,50,0.4,8,-2.9,128,C,,467.8
+missprint,ours,mus_bonus.ogg,music bonus,30.5,-20.3,-16.6,-5.2,20,293,60,0.7,9,-4.7,128,Ebm,,452.9
+missprint,ours,mus_bonus_hot.ogg,music bonus,30.5,-16.6,-13.4,-3.8,15,408,58,1.3,20,-3.9,128,Ebm,,472.7
+missprint,ours,mus_gold.ogg,music bonus,30.5,-22.5,-17.0,-5.5,125,181,69,0.0,6,-8.1,128,C,,413.4
+missprint,ours,note_0.ogg,small win,1.43,-22.7,-17.8,-10.8,5,533,0,0.0,20,-3.9,,,,21.2
+missprint,ours,note_1.ogg,small win,1.43,-22.9,-17.8,-10.5,5,585,0,0.0,20,-3.6,,,,22.1
+missprint,ours,note_10.ogg,small win,1.29,-22.4,-16.9,-6.4,0,1926,0,11.3,17,-0.5,,,,21.1
+missprint,ours,note_11.ogg,small win,1.25,-22.6,-16.9,-6.4,0,2158,0,11.2,17,-0.4,,,,20.8
+missprint,ours,note_2.ogg,small win,1.42,-23.1,-17.8,-10.6,5,638,0,0.0,19,-3.2,,,,22.7
+missprint,ours,note_3.ogg,small win,1.42,-22.9,-17.7,-9.9,5,757,0,8.4,19,-2.6,,,,22.6
+missprint,ours,note_4.ogg,small win,1.42,-23.1,-17.6,-9.4,0,835,0,8.3,19,-2.2,,,,22.6
+missprint,ours,note_5.ogg,small win,1.4,-23.3,-17.5,-9.1,0,994,0,8.4,18,-1.7,,,,22.1
+missprint,ours,note_6.ogg,small win,1.39,-22.9,-17.4,-8.6,0,1104,0,8.2,18,-1.4,,,,21.5
+missprint,ours,note_7.ogg,small win,1.37,-23.1,-17.3,-8.2,0,1221,0,7.9,18,-1.2,,,,21.8
+missprint,ours,note_8.ogg,small win,1.35,-22.7,-17.1,-7.2,0,1442,0,7.9,17,-0.9,,,,21.2
+missprint,ours,note_9.ogg,small win,1.33,-22.8,-17.0,-7.0,0,1620,0,7.9,17,-0.7,,,,21.1
+missprint,ours,out.ogg,other,0.35,-25.5,-25.5,-14.7,25,2120,1,8.2,12,-0.6,,,,9.9
+missprint,ours,pay.ogg,small win,0.56,-17.7,-16.7,-3.4,5,2720,0,27.7,13,-0.6,,,,13.9
+missprint,ours,peel_0.ogg,special lands or acts,0.32,-20.2,-20.2,-9.4,75,4349,0,41.4,13,-0.1,,,,9.1
+missprint,ours,peel_1.ogg,special lands or acts,0.35,-20.5,-20.5,-1.1,0,3124,0,24.6,3,-0.2,,,,9.4
+missprint,ours,peel_2.ogg,special lands or acts,0.34,-20.3,-20.3,-3.9,85,4876,0,50.4,4,-0.2,,,,9.4
+missprint,ours,plate_0.ogg,special lands or acts,1.09,-15.2,-10.8,-2.1,55,735,21,1.3,7,-2.5,,,,19.2
+missprint,ours,plate_1.ogg,special lands or acts,1.09,-15.2,-10.7,-2.4,5,587,29,0.7,2,-2.7,,,,16.9
+missprint,ours,plate_down.ogg,special lands or acts,0.45,-19.9,-19.9,-8.6,75,500,14,0.2,20,-3.0,,,,11.2
+missprint,ours,plate_up.ogg,special lands or acts,0.58,-24.8,-24.8,-12.4,100,696,6,1.4,19,-2.4,,,,13.6
+missprint,ours,poster.ogg,special lands or acts,2.42,-13.8,-11.5,-3.0,5,1336,6,2.7,38,-1.0,,,,45.0
+missprint,ours,press_run.ogg,other,2.17,-22.9,-20.0,-7.9,5,1097,16,6.8,32,-2.0,,,,38.6
+missprint,ours,rat_hit.ogg,special lands or acts,0.29,-19.6,-19.6,-3.4,0,1108,10,2.3,28,-1.2,,,,9.5
+missprint,ours,rat_out.ogg,special lands or acts,1.13,-24.9,-18.7,-4.0,15,948,14,7.3,1,-2.1,,,,19.0
+missprint,ours,rattle.ogg,other,0.62,-21.4,-21.0,-9.1,90,1075,14,4.7,2,-2.1,,,,13.7
+missprint,ours,refill.ogg,other,0.38,-25.6,-25.6,-9.9,175,581,2,1.3,5,-3.1,,,,9.1
+missprint,ours,register.ogg,other,2.32,-14.9,-10.1,-1.3,0,422,41,2.0,21,-5.5,,,,39.7
+missprint,ours,rod_cast.ogg,special lands or acts,0.53,-18.5,-16.1,-1.6,20,1245,7,1.9,1,-0.7,,,,10.9
+missprint,ours,rod_hook.ogg,special lands or acts,0.28,-16.9,-16.9,-1.6,0,1221,1,5.3,25,-1.1,,,,9.1
+missprint,ours,rod_reel.ogg,special lands or acts,0.64,-22.2,-21.1,-4.7,180,5559,0,85.1,3,-0.0,,,,15.5
+missprint,ours,rod_snap.ogg,special lands or acts,0.77,-15.7,-12.1,-2.1,50,1070,7,1.6,14,-1.0,,,,15.8
+missprint,ours,roller.ogg,special lands or acts,1.11,-18.2,-17.4,-4.2,25,3196,0,34.5,19,-0.4,,,,21.6
+missprint,ours,rustle.ogg,other,1.19,-27.3,-24.9,-10.5,110,6061,0,71.7,2,-0.1,,,,19.8
+missprint,ours,seal.ogg,small win,0.57,-14.8,-13.0,-2.2,5,303,33,0.0,4,-5.3,,,,11.6
+missprint,ours,shine.ogg,other,2.33,-24.1,-20.1,-6.2,5,9430,0,96.4,7,-0.0,,,,42.8
+missprint,ours,shutter.ogg,other,1.43,-20.9,-18.2,-4.5,380,1146,31,6.7,2,-3.0,,,,22.4
+missprint,ours,smudge.ogg,other,0.38,-16.5,-16.5,-1.6,0,1389,1,1.2,1,-0.7,,,,9.4
+missprint,ours,spark.ogg,other,1.05,-26.2,-24.1,-12.4,135,11009,0,99.4,8,-0.0,,,,22.9
+missprint,ours,special.ogg,special lands or acts,1.19,-20.8,-18.0,-3.2,0,464,8,1.5,1,-5.6,,,,24.2
+missprint,ours,spin_0.ogg,press,0.56,-14.6,-12.9,-0.6,50,554,72,3.4,1,-3.9,,,,9.8
+missprint,ours,spin_1.ogg,press,0.59,-14.5,-12.9,-0.8,25,528,68,2.7,0,-4.0,,,,12.1
+missprint,ours,spin_2.ogg,press,0.59,-14.5,-12.7,-0.8,10,862,48,4.6,1,-2.3,,,,12.6
+missprint,ours,squeegee.ogg,special lands or acts,1.53,-23.9,-20.7,-3.7,35,668,0,1.5,10,-2.6,,,,25.6
+missprint,ours,stamp_0.ogg,special lands or acts,0.43,-15.0,-15.0,-2.1,10,574,36,3.6,1,-4.4,,,,10.2
+missprint,ours,stamp_1.ogg,special lands or acts,0.43,-15.0,-15.0,-1.3,15,821,24,5.8,1,-3.6,,,,10.4
+missprint,ours,stamp_2.ogg,special lands or acts,0.43,-15.1,-15.1,-1.1,10,599,39,3.8,0,-4.4,,,,9.9
+missprint,ours,ticket_0.ogg,scatter lands,1.28,-19.1,-14.7,-6.5,5,839,0,8.3,19,-2.6,,,,24.1
+missprint,ours,ticket_1.ogg,scatter lands,1.28,-19.2,-14.7,-5.9,0,909,0,8.0,19,-2.2,,,,24.2
+missprint,ours,ticket_2.ogg,scatter lands,1.38,-19.2,-14.5,-6.2,0,1330,0,9.4,17,-1.2,,,,25.6
+missprint,ours,ticket_in.ogg,scatter lands,0.99,-18.8,-17.1,-3.2,35,5678,1,73.2,8,-0.1,,,,19.5
+missprint,ours,tier_0.ogg,win tier,2.5,-14.4,-12.5,-2.6,5,1522,1,3.1,44,-0.4,,,,43.3
+missprint,ours,tier_1.ogg,win tier,3.24,-14.0,-11.2,-3.5,35,1628,0,1.3,6,-0.3,,,,53.6
+missprint,ours,tier_2.ogg,win tier,4.64,-14.1,-10.9,-2.5,35,1325,0,1.2,26,-0.6,,,,76.3
+missprint,ours,tier_3.ogg,win tier,4.74,-11.9,-10.4,-2.2,15,1309,0,1.6,37,-0.7,,,,83.2
+missprint,ours,tier_4.ogg,win tier,6.45,-11.7,-10.0,-2.5,80,996,21,2.8,39,-1.2,,,,109.8
+missprint,ours,tier_5.ogg,win tier,6.54,-11.6,-9.5,-2.1,15,1152,12,3.0,43,-1.1,,,,113.0
+missprint,ours,tier_6.ogg,win tier,11.87,-10.7,-8.4,-1.2,55,1239,17,3.8,34,-0.9,109,G,,208.2
+missprint,ours,title.ogg,win tier,1.19,-15.3,-11.4,-2.2,5,1145,19,4.5,20,-1.3,,,,22.8
+missprint,ours,total.ogg,bonus start or end,2.37,-12.6,-10.4,-2.8,5,1579,3,2.5,34,-0.7,,,,43.1
+missprint,ours,toy_metal.ogg,buttons,0.28,-21.7,-21.7,-2.6,5,669,1,1.1,23,-2.1,,,,9.0
+missprint,ours,toy_paint.ogg,buttons,0.28,-22.1,-22.1,-2.6,5,3231,0,32.2,1,-0.4,,,,8.2
+missprint,ours,toy_paper.ogg,buttons,0.35,-23.4,-23.4,-2.0,0,3488,0,37.2,3,-0.1,,,,9.3
+missprint,ours,toy_wood.ogg,buttons,0.36,-21.1,-21.1,-7.8,5,770,12,0.4,15,-2.0,,,,9.5
+missprint,ours,ui.ogg,buttons,0.08,-33.4,-33.4,-8.6,0,3781,0,32.9,2,-0.2,,,,5.7
+missprint,ours,ui_close.ogg,buttons,0.23,-27.6,-27.6,-4.4,100,3087,0,27.0,4,-0.2,,,,7.9
+missprint,ours,ui_on.ogg,buttons,0.55,-20.1,-19.5,-5.3,0,900,0,2.7,27,-2.1,,,,11.9
+missprint,ours,ui_open.ogg,buttons,0.3,-26.4,-26.4,-2.7,160,3833,0,35.1,2,-0.2,,,,8.9
+missprint,ours,whoosh.ogg,other,0.41,-25.7,-25.7,-9.7,65,2491,9,17.0,3,-0.3,,,,9.2
+missprint,ours,word.ogg,win tier,0.8,-13.9,-11.1,-1.5,0,265,32,0.3,2,-6.5,,,,13.2
+mr-chuckles,ours,air_main.ogg,ambience,10.4,-34.5,-32.8,-23.2,105,471,2,0.6,43,-4.5,118,Abm,,157.6
+mr-chuckles,ours,bell.ogg,scatter lands,2.12,-13.7,-10.2,-1.6,5,2322,6,19.8,28,-1.2,,,,45.0
+mr-chuckles,ours,burst.ogg,other,1.18,-14.4,-9.9,-1.4,10,567,69,3.1,2,-4.1,,,,20.9
+mr-chuckles,ours,card.ogg,bonus start or end,0.67,-15.3,-15.1,-2.1,45,257,51,0.6,4,-6.1,,,,14.0
+mr-chuckles,ours,charge.ogg,special lands or acts,0.66,-15.3,-14.1,-3.3,160,2724,30,27.8,14,-1.2,,,,17.4
+mr-chuckles,ours,cheer.ogg,other,4.23,-15.0,-11.9,-3.2,20,1180,0,1.2,42,-0.7,,,,63.5
+mr-chuckles,ours,cheer_m.ogg,character voice,1.58,-21.8,-17.0,-7.4,700,1110,0,0.3,1,-0.8,,,,23.9
+mr-chuckles,ours,clack.ogg,other,0.27,-23.1,-23.1,-3.0,0,2889,0,30.5,1,-0.3,,,,8.0
+mr-chuckles,ours,coins.ogg,count-up,10.0,-19.2,-16.9,-6.1,10,10475,0,89.1,6,-0.1,91,Dm,,160.0
+mr-chuckles,ours,count_0.ogg,count-up,0.08,-29.1,-29.1,-7.5,0,8878,0,69.9,4,-0.1,,,,5.9
+mr-chuckles,ours,count_1.ogg,count-up,0.08,-29.6,-29.6,-9.6,0,5348,0,53.0,17,-0.1,,,,6.2
+mr-chuckles,ours,curtain_close.ogg,bonus start or end,1.07,-18.6,-16.9,-3.7,215,1278,20,10.5,2,-1.4,,,,17.7
+mr-chuckles,ours,curtain_open.ogg,bonus start or end,1.09,-18.8,-16.8,-7.7,30,1108,4,8.2,1,-1.7,,,,17.0
+mr-chuckles,ours,drop.ogg,small win,0.57,-16.5,-14.2,-1.1,5,850,53,7.6,3,-4.5,,,,13.9
+mr-chuckles,ours,final.ogg,other,1.94,-14.7,-9.2,-0.8,10,1757,39,14.6,10,-1.3,,,,38.5
+mr-chuckles,ours,full.ogg,win tier,5.23,-10.4,-6.3,-0.2,15,1406,22,7.1,30,-1.9,,,,90.5
+mr-chuckles,ours,fx_pack.ogg,other,130.93,-13.7,-6.2,0.6,2130,2210,25,15.7,20,-1.9,103,Bm,,2380.0
+mr-chuckles,ours,gasp.ogg,tease,2.16,-20.7,-18.4,-8.9,60,653,0,0.9,31,-2.3,,,,33.9
+mr-chuckles,ours,gather.ogg,small win,0.78,-17.4,-16.0,-6.9,190,7029,1,77.8,37,-0.2,,,,19.9
+mr-chuckles,ours,giant.ogg,special lands or acts,1.19,-12.5,-8.7,-0.7,5,665,52,2.8,7,-2.7,,,,20.8
+mr-chuckles,ours,grow.ogg,special lands or acts,2.02,-13.2,-9.6,-1.2,30,690,65,3.5,7,-2.9,,,,35.8
+mr-chuckles,ours,hand.ogg,special lands or acts,1.01,-17.1,-14.5,-2.2,95,658,14,0.0,24,-2.2,,,,18.2
+mr-chuckles,ours,heave.ogg,special lands or acts,0.78,-14.2,-13.1,-2.8,50,407,5,0.1,14,-4.6,,,,15.2
+mr-chuckles,ours,hook_0.ogg,reel stop,0.1,-32.4,-32.4,-9.0,0,5437,0,80.6,9,-0.0,,,,6.1
+mr-chuckles,ours,hook_1.ogg,reel stop,0.1,-32.3,-32.3,-8.2,5,4585,0,58.9,4,-0.1,,,,6.1
+mr-chuckles,ours,hook_2.ogg,reel stop,0.1,-32.0,-32.0,-11.4,0,5254,0,75.1,6,-0.1,,,,6.1
+mr-chuckles,ours,knock.ogg,other,0.28,-18.5,-18.5,-1.8,10,215,42,0.1,1,-7.9,,,,8.3
+mr-chuckles,ours,land_0.ogg,reel stop,0.23,-30.0,-30.0,-12.7,0,787,10,1.9,2,-2.5,,,,8.2
+mr-chuckles,ours,land_1.ogg,reel stop,0.23,-30.0,-30.0,-10.5,10,947,17,3.2,2,-2.0,,,,8.5
+mr-chuckles,ours,land_2.ogg,reel stop,0.22,-30.2,-30.2,-13.7,0,520,16,0.4,3,-3.7,,,,7.5
+mr-chuckles,ours,land_last.ogg,reel stop,0.37,-25.0,-25.0,-9.7,15,291,47,0.3,4,-5.9,,,,10.0
+mr-chuckles,ours,laugh_b_0.ogg,character voice,1.39,-14.2,-10.9,-2.7,135,885,0,0.4,0,-1.4,,,,22.0
+mr-chuckles,ours,laugh_b_1.ogg,character voice,2.38,-13.6,-11.0,-1.4,35,1843,0,2.4,2,-0.3,,,,39.9
+mr-chuckles,ours,laugh_s_0.ogg,character voice,1.02,-16.5,-14.8,-5.4,70,1735,0,5.6,1,-1.1,,,,17.6
+mr-chuckles,ours,laugh_s_1.ogg,character voice,2.03,-21.4,-15.3,-2.8,10,2207,0,9.8,2,-0.4,,,,30.3
+mr-chuckles,ours,link_0.ogg,small win,0.38,-14.3,-14.3,-0.8,5,2922,12,30.5,3,-0.8,,,,10.6
+mr-chuckles,ours,link_1.ogg,small win,0.38,-14.4,-14.4,-1.5,5,3489,20,35.9,2,-0.7,,,,10.4
+mr-chuckles,ours,link_2.ogg,small win,0.39,-14.3,-14.3,0.2,5,3275,10,29.0,5,-0.7,,,,10.7
+mr-chuckles,ours,mus_encore.ogg,music bonus,30.0,-22.4,-18.4,-6.2,0,671,53,4.2,14,-1.8,128,Abm,,477.4
+mr-chuckles,ours,mus_encore_hot.ogg,music bonus,30.0,-16.9,-14.8,-4.5,5,715,51,4.4,25,-1.7,128,G,,498.6
+mr-chuckles,ours,mus_late.ogg,music bonus,21.33,-23.7,-19.0,-3.7,340,937,0,2.4,25,-1.6,90,Cm,,332.6
+mr-chuckles,ours,mus_late_hot.ogg,music bonus,42.67,-19.5,-15.4,-3.2,5,510,62,3.0,6,-2.7,90,Cm,,658.6
+mr-chuckles,ours,mus_main.ogg,music base,33.1,-20.9,-18.9,-5.0,0,663,52,4.3,11,-2.6,115,Cm,,540.7
+mr-chuckles,ours,mus_main2.ogg,music base,36.92,-21.0,-18.9,-3.8,0,707,38,4.3,15,-2.4,103,Gm,,609.7
+mr-chuckles,ours,mus_main2_hot.ogg,music base,36.92,-18.3,-15.4,-4.2,5,720,39,4.3,26,-1.8,103,Gm,,620.0
+mr-chuckles,ours,mus_main3.ogg,music base,32.5,-22.1,-18.9,-2.7,295,603,47,3.5,22,-3.1,120,Cm,,512.4
+mr-chuckles,ours,mus_main3_hot.ogg,music base,32.5,-18.3,-15.6,-4.8,10,675,46,4.0,26,-2.4,120,Cm,,526.2
+mr-chuckles,ours,mus_main_hot.ogg,music base,33.1,-17.2,-15.2,-4.3,20,659,50,4.0,10,-2.6,115,Cm,,560.5
+mr-chuckles,ours,mus_show.ogg,music win,27.43,-15.1,-13.4,-3.8,0,746,49,5.0,20,-1.7,140,Eb,,435.1
+mr-chuckles,ours,mus_strings.ogg,music bonus,34.29,-26.5,-19.2,-4.1,5,573,16,1.9,43,-6.5,111,Eb,,549.7
+mr-chuckles,ours,mus_strings_hot.ogg,music bonus,34.29,-20.5,-15.7,-2.8,10,457,51,1.3,30,-4.6,111,Eb,,526.2
+mr-chuckles,ours,oooh.ogg,tease,1.83,-19.1,-16.7,-10.9,10,586,0,1.2,0,-2.9,,,,29.6
+mr-chuckles,ours,page_0.ogg,buttons,0.57,-30.1,-29.8,-18.3,225,2804,0,22.4,6,-0.2,,,,11.2
+mr-chuckles,ours,page_1.ogg,buttons,0.55,-30.2,-29.6,-15.7,15,1620,0,2.2,3,-0.5,,,,11.0
+mr-chuckles,ours,paper_up.ogg,other,0.74,-27.5,-26.0,-11.3,260,3005,0,25.5,4,-0.2,,,,14.0
+mr-chuckles,ours,pay_0.ogg,small win,1.22,-15.5,-12.0,-1.9,5,1022,6,3.5,20,-1.5,,,,23.5
+mr-chuckles,ours,pay_1.ogg,small win,1.59,-15.3,-10.7,-1.5,5,1192,13,6.9,16,-1.9,,,,32.5
+mr-chuckles,ours,pay_2.ogg,small win,2.25,-12.7,-9.1,-1.0,5,1660,19,11.9,13,-1.6,,,,42.2
+mr-chuckles,ours,pay_3.ogg,small win,3.74,-12.7,-8.3,-0.8,10,1809,18,11.5,19,-1.6,,,,65.9
+mr-chuckles,ours,pay_4.ogg,small win,4.26,-12.6,-7.7,-0.9,10,1940,20,12.7,23,-1.6,,,,73.2
+mr-chuckles,ours,rip.ogg,special lands or acts,0.56,-14.8,-12.6,-1.2,0,1960,8,14.4,18,-0.7,,,,13.2
+mr-chuckles,ours,rose.ogg,special lands or acts,1.06,-18.7,-13.8,-1.5,25,3777,0,39.6,21,-0.5,,,,23.4
+mr-chuckles,ours,slam_0.ogg,win tier,4.6,-13.0,-8.3,-1.3,10,1829,26,13.2,31,-1.7,,,,79.7
+mr-chuckles,ours,slam_1.ogg,win tier,6.42,-12.0,-7.3,-0.4,5,1439,16,7.7,31,-1.8,,,,108.7
+mr-chuckles,ours,slam_2.ogg,win tier,6.6,-12.1,-6.8,-0.7,10,1518,19,7.5,29,-1.8,,,,111.8
+mr-chuckles,ours,slam_3.ogg,win tier,9.01,-11.6,-6.3,-0.7,10,1361,14,5.6,30,-2.1,111,G,,152.1
+mr-chuckles,ours,slump.ogg,character voice,0.48,-20.7,-20.7,-1.8,0,1841,0,3.3,1,-0.6,,,,10.5
+mr-chuckles,ours,smash_0.ogg,special lands or acts,0.93,-13.7,-10.0,-1.0,0,1075,31,7.9,6,-3.3,,,,18.2
+mr-chuckles,ours,smash_1.ogg,special lands or acts,1.21,-12.0,-7.7,0.3,10,1317,40,8.4,8,-1.5,,,,24.2
+mr-chuckles,ours,smash_2.ogg,special lands or acts,2.06,-12.4,-6.4,0.2,10,1276,41,7.2,8,-2.0,,,,39.4
+mr-chuckles,ours,spin_0.ogg,press,0.62,-12.9,-9.5,0.6,15,830,68,6.0,3,-3.1,,,,11.8
+mr-chuckles,ours,spin_1.ogg,press,0.61,-12.6,-9.5,0.5,15,596,69,3.8,0,-3.8,,,,12.0
+mr-chuckles,ours,spin_2.ogg,press,0.61,-12.7,-9.3,-0.7,15,771,53,4.2,1,-2.7,,,,12.4
+mr-chuckles,ours,stretch.ogg,other,0.91,-20.1,-19.1,-5.2,45,458,1,0.0,2,-3.9,,,,15.8
+mr-chuckles,ours,swell.ogg,bonus start or end,2.51,-21.4,-17.9,-8.8,305,1194,0,0.7,50,-0.6,,,,40.5
+mr-chuckles,ours,tease_up_0.ogg,tease,1.6,-17.0,-13.8,-2.6,15,455,56,3.1,9,-5.0,,,,32.1
+mr-chuckles,ours,tease_up_1.ogg,tease,1.6,-15.4,-11.8,-2.5,15,717,55,6.2,12,-4.0,,,,33.8
+mr-chuckles,ours,tease_up_2.ogg,tease,1.6,-12.3,-9.8,-1.5,15,865,53,8.0,15,-3.2,,,,35.3
+mr-chuckles,ours,throw.ogg,special lands or acts,0.45,-16.7,-16.7,-2.1,80,1539,2,9.2,47,-0.8,,,,11.6
+mr-chuckles,ours,ticket_0.ogg,scatter lands,1.36,-18.3,-12.5,-1.5,65,482,58,1.5,10,-2.8,,,,25.9
+mr-chuckles,ours,ticket_1.ogg,scatter lands,1.36,-17.2,-11.2,-1.1,15,1138,48,7.6,14,-2.0,,,,28.4
+mr-chuckles,ours,ticket_2.ogg,scatter lands,3.18,-14.9,-7.9,-0.6,5,1906,23,15.4,11,-2.5,,,,57.1
+mr-chuckles,ours,tight.ogg,small win,0.93,-16.8,-12.6,-0.8,25,2176,25,21.8,22,-2.2,,,,18.5
+mr-chuckles,ours,touch.ogg,special lands or acts,0.92,-17.9,-12.9,-1.4,0,4363,4,49.2,6,-0.3,,,,19.4
+mr-chuckles,ours,toy.ogg,buttons,0.23,-23.7,-23.7,-2.7,0,904,0,1.6,2,-1.8,,,,7.8
+mr-chuckles,ours,trunk.ogg,other,0.48,-16.2,-16.2,-2.1,5,224,35,0.0,3,-7.4,,,,11.0
+mr-chuckles,ours,ui.ogg,buttons,0.06,-34.9,-34.9,-9.0,0,2810,0,6.3,2,-0.1,,,,5.3
+mr-chuckles,ours,ui_close.ogg,buttons,0.19,-28.8,-28.8,-13.3,30,2724,0,25.4,5,-0.5,,,,7.2
+mr-chuckles,ours,ui_open.ogg,buttons,0.23,-26.9,-26.9,-8.3,110,2056,0,11.2,4,-0.5,,,,8.0
+mr-chuckles,ours,wild.ogg,special lands or acts,0.8,-18.5,-13.6,-1.5,5,1052,46,9.7,3,-3.2,,,,16.9
+mr-chuckles,ours,woohoo.ogg,character voice,1.57,-15.6,-12.5,-8.6,240,519,0,0.2,0,-2.6,,,,25.7
+mr-chuckles,ours,yank.ogg,special lands or acts,0.47,-14.0,-14.0,-2.0,5,369,11,0.2,32,-5.5,,,,11.7
+odins-vault,C tied or pushed,ambient_basegame,ambience,101.25,-41.4,-32.2,-22.5,4380,208,69,0.7,0,-8.5,78,Dm,audio_sounds.ogg,
+odins-vault,C tied or pushed,ambient_freegame1,ambience,34.86,-47.5,-43.4,-29.6,5,297,66,1.5,0,-1.5,118,Bm,audio_sounds.ogg,
+odins-vault,C tied or pushed,ambient_freegame2,ambience,34.86,-44.2,-41.8,-30.7,5,375,42,0.5,0,-3.0,118,G,audio_sounds.ogg,
+odins-vault,C tied or pushed,ambient_freegame3,ambience,34.86,-46.8,-44.7,-32.5,5,301,62,1.7,0,-2.5,118,Am,audio_sounds.ogg,
+odins-vault,C tied or pushed,ambient_freegame4,ambience,84.0,-36.5,-29.2,-21.5,1850,138,50,0.1,0,-12.0,118,Em,audio_sounds.ogg,
+odins-vault,C tied or pushed,ambient_torches,ambience,34.86,-52.0,-49.7,-32.7,5,86,98,0.4,0,-7.0,87,Bm,audio_sounds.ogg,
+odins-vault,C tied or pushed,bgm_basegame,music base,57.93,-35.5,-29.2,-19.3,1090,232,54,0.0,0,-3.9,113,Am,audio_sounds.ogg,
+odins-vault,C tied or pushed,bgm_freegame,music bonus,57.5,-33.7,-28.4,-18.3,8150,110,90,0.1,0,-7.7,95,E,audio_sounds.ogg,
+odins-vault,C tied or pushed,bgm_superfreegame,music bonus,58.54,-31.7,-27.2,-18.3,10,199,71,0.3,0,-2.9,122,Bm,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_btn_general,buttons,0.21,-38.6,-38.6,-20.0,10,9180,1,64.9,0,-0.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_character_01,character voice,2.18,-28.8,-25.8,-15.6,300,1981,63,18.6,0,-1.9,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_character_02,character voice,2.22,-27.8,-24.1,-14.1,100,277,83,1.6,0,-4.9,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_character_03,character voice,3.03,-30.4,-27.5,-17.5,225,489,78,3.4,0,-5.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_character_idle,character voice,3.52,-38.3,-33.0,-19.9,180,1000,26,5.9,0,-1.1,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_coin_land,special lands or acts,0.85,-26.9,-25.2,-15.7,75,3216,40,36.4,0,-1.1,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_coin_win,special lands or acts,1.53,-23.9,-20.8,-10.2,70,1595,58,17.6,0,-2.7,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_collector_landing,special lands or acts,1.15,-29.6,-28.5,-13.9,140,4541,37,38.3,0,-0.9,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_collector_win,special lands or acts,1.85,-26.9,-23.5,-9.6,135,6167,27,49.3,0,-0.6,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_countup_loop,count-up,7.16,-28.5,-27.4,-19.3,145,8293,7,65.7,0,-0.4,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_eye_landing,special lands or acts,0.85,-25.0,-23.5,-11.4,95,1148,49,8.7,0,-2.7,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_eye_win,special lands or acts,3.29,-24.1,-20.8,-9.3,85,814,72,7.3,0,-3.5,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_increase,count-up,0.44,-33.7,-33.7,-21.8,25,10546,0,97.7,0,-0.0,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_intro,bonus start or end,5.68,-22.4,-18.0,-8.3,105,883,82,7.8,0,-4.4,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_key_landing,special lands or acts,0.85,-27.9,-26.0,-15.9,160,562,59,2.3,0,-3.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_key_win,special lands or acts,1.15,-22.4,-20.9,-10.5,50,1215,43,6.8,0,-1.8,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_multiplier_landing,special lands or acts,0.85,-28.3,-26.9,-13.8,175,1268,61,10.0,0,-2.4,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_multiplier_win,special lands or acts,2.09,-23.0,-20.5,-8.5,115,660,71,4.7,0,-3.1,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_multiplier_win_fire,special lands or acts,2.18,-24.3,-20.1,-10.8,230,268,78,1.2,0,-6.6,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_multi_bar,special lands or acts,1.75,-34.6,-33.2,-18.6,30,3189,12,27.8,0,-0.8,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_multi_lock,special lands or acts,1.91,-33.1,-29.4,-19.8,530,8499,14,67.1,0,-0.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_mystery_despawn,special lands or acts,1.92,-22.8,-20.1,-10.7,25,243,84,1.3,0,-8.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_mystery_landing,special lands or acts,0.85,-26.5,-24.9,-14.0,150,355,81,2.0,0,-5.5,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_mystery_loop,special lands or acts,5.41,-40.0,-36.8,-28.8,235,3180,41,31.9,0,-0.9,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_mystery_spawn,special lands or acts,2.13,-21.0,-18.8,-9.3,140,303,82,1.9,0,-6.8,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_mystery_transform,special lands or acts,1.92,-26.2,-21.4,-8.4,55,3630,42,31.8,0,-1.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_outro,bonus start or end,4.13,-21.1,-17.7,-8.1,415,1088,78,8.5,0,-2.8,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_popup_bigwin,win tier,3.68,-23.1,-19.5,-8.3,105,1507,69,11.6,0,-3.0,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_popup_insanewin,win tier,3.57,-21.5,-18.8,-8.6,150,1711,70,12.8,0,-3.3,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_popup_maxwin,win tier,3.19,-21.6,-18.5,-7.9,380,1733,61,13.1,0,-2.8,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_popup_megawin,win tier,3.6,-22.6,-18.6,-9.2,290,2281,65,17.0,0,-2.5,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_popup_nicewin,win tier,3.55,-25.1,-22.3,-9.7,50,4132,54,29.5,0,-1.3,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_redrop_landing,special lands or acts,1.15,-29.8,-27.2,-17.3,200,1047,73,9.3,0,-3.9,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_redrop_win,special lands or acts,2.31,-23.6,-19.6,-9.0,315,950,73,9.2,0,-2.6,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_reelstart,press,1.08,-31.8,-30.1,-14.5,40,7489,3,62.1,0,-0.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_reelstop,reel stop,1.46,-27.7,-23.8,-13.2,5,227,80,0.5,0,-6.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_reelstop_02,reel stop,1.46,-27.7,-23.8,-13.2,5,227,80,0.5,0,-6.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_scatter_land,scatter lands,0.72,-26.0,-24.9,-13.9,70,508,62,2.4,0,-3.9,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_scatter_spawn,bonus start or end,2.42,-24.6,-21.0,-9.8,135,445,62,1.9,0,-3.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_scatter_win,bonus start or end,2.41,-22.2,-19.1,-9.6,190,1712,52,13.9,0,-2.3,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_staff_landing,special lands or acts,0.85,-29.8,-27.8,-16.9,75,613,62,3.8,0,-4.1,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_staff_win,special lands or acts,1.28,-21.4,-19.7,-9.0,115,2751,51,25.8,0,-1.6,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_transition,bonus start or end,2.23,-30.0,-27.0,-14.6,10,229,81,0.7,0,-4.2,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_win_high,small win,1.09,-27.6,-25.3,-12.9,115,3916,58,29.8,0,-1.0,,,audio_sounds.ogg,
+odins-vault,C tied or pushed,sfx_win_low,small win,1.16,-30.9,-28.8,-13.4,120,6665,34,48.9,0,-0.7,,,audio_sounds.ogg,
+rack-city-baddies,C tied or pushed,audio_add-balance.ogg,buttons,0.5,-19.0,-16.4,-2.8,10,14284,0,99.9,0,-0.0,,,,11.2
+rack-city-baddies,C tied or pushed,audio_bait_end.ogg,other,2.6,-18.1,-14.7,-2.0,330,61,95,0.1,3,-12.0,,,,30.8
+rack-city-baddies,C tied or pushed,audio_bait_start.ogg,tease,12.0,-22.4,-17.8,-3.0,145,2752,34,36.4,8,-3.7,115,E,,288.3
+rack-city-baddies,C tied or pushed,audio_bet_start.ogg,press,1.3,-19.4,-13.9,-1.0,5,155,85,0.7,16,-7.8,,,,13.8
+rack-city-baddies,C tied or pushed,audio_character2_activate.ogg,character voice,3.0,-13.7,-9.9,-0.7,105,1967,34,19.1,11,-1.7,,,,64.4
+rack-city-baddies,C tied or pushed,audio_character_select_1.ogg,character voice,2.21,-15.7,-8.9,0.8,15,4762,36,37.2,11,-1.0,,,,53.9
+rack-city-baddies,C tied or pushed,audio_character_select_2.ogg,character voice,2.21,-13.5,-9.0,0.9,15,4892,37,38.6,11,-1.0,,,,49.3
+rack-city-baddies,C tied or pushed,audio_character_select_3.ogg,character voice,3.36,-14.5,-8.4,1.3,15,4475,31,36.5,16,-1.0,,,,79.8
+rack-city-baddies,C tied or pushed,audio_character_select_go.ogg,character voice,5.32,-13.6,-8.9,0.2,25,4512,40,37.0,11,-1.1,,,,58.2
+rack-city-baddies,C tied or pushed,audio_cheatcode.ogg,other,3.54,-18.4,-11.9,-0.7,75,2692,51,22.0,9,-1.0,,,,59.4
+rack-city-baddies,C tied or pushed,audio_click.ogg,buttons,0.96,-28.2,-28.2,-1.9,5,6170,0,81.0,14,-0.0,,,,19.2
+rack-city-baddies,C tied or pushed,audio_column_all_fall.ogg,reel stop,2.96,-21.8,-14.2,-3.0,5,53,97,0.1,19,-15.3,,,,21.5
+rack-city-baddies,C tied or pushed,audio_column_fall.ogg,reel stop,1.29,-25.8,-25.8,-6.4,0,271,8,0.0,0,-6.6,,,,13.5
+rack-city-baddies,C tied or pushed,audio_cta_end.ogg,other,8.31,-20.6,-15.7,-3.1,110,2038,47,19.8,18,-1.4,,,,126.7
+rack-city-baddies,C tied or pushed,audio_finale_win.ogg,small win,1.03,-16.4,-13.3,-2.8,105,288,50,1.0,0,-5.7,,,,10.9
+rack-city-baddies,C tied or pushed,audio_fs_activate.ogg,bonus start or end,2.77,-13.6,-10.7,0.0,85,2137,15,17.6,11,-1.0,,,,51.7
+rack-city-baddies,C tied or pushed,audio_fs_fall.ogg,scatter lands,3.0,-9.4,-5.1,1.6,10,3377,31,29.8,15,-1.1,,,,55.0
+rack-city-baddies,C tied or pushed,audio_glitch_bait.ogg,other,2.64,-15.7,-12.8,0.2,35,73,92,0.0,0,-7.7,,,,16.9
+rack-city-baddies,C tied or pushed,audio_payline.ogg,small win,3.53,-12.1,-7.8,0.7,20,3035,37,24.8,12,-0.7,,,,67.9
+rack-city-baddies,C tied or pushed,audio_reveal_win.ogg,small win,5.42,-17.4,-13.6,-1.1,115,1251,40,9.0,17,-3.8,,,,38.6
+rack-city-baddies,C tied or pushed,audio_skip_win1.ogg,small win,1.85,-10.3,-6.0,1.3,50,7201,0,62.7,22,-0.1,,,,39.4
+rack-city-baddies,C tied or pushed,audio_skip_win2.ogg,small win,1.85,-11.3,-7.0,1.1,40,7400,0,64.7,23,-0.1,,,,43.0
+rack-city-baddies,C tied or pushed,audio_skip_win3.ogg,small win,1.85,-10.6,-6.5,1.6,65,7130,0,64.5,18,-0.1,,,,45.9
+rack-city-baddies,C tied or pushed,audio_spin_leave.ogg,press,1.71,-21.7,-20.7,-6.6,35,454,4,3.4,1,-6.5,,,,19.3
+rack-city-baddies,C tied or pushed,audio_transition_bonus.ogg,bonus start or end,6.0,-14.7,-7.7,0.7,120,1738,33,11.9,9,-2.0,,,,150.1
+rack-city-baddies,C tied or pushed,audio_transition_fx_start.ogg,bonus start or end,6.55,-11.2,-7.5,2.1,135,286,55,0.1,16,-4.1,,,,31.9
+rack-city-baddies,C tied or pushed,audio_ui_item_activate_boost_all.ogg,buttons,1.96,-9.5,-6.0,3.1,20,3102,18,19.5,12,-0.6,,,,41.4
+rack-city-baddies,C tied or pushed,audio_ui_item_activate_boost_one.ogg,buttons,1.96,-9.5,-6.7,3.0,20,3291,21,21.5,13,-0.7,,,,41.0
+rack-city-baddies,C tied or pushed,audio_ui_item_activate_place_board.ogg,buttons,2.19,-7.4,-3.3,1.4,20,3261,15,26.7,12,-0.6,,,,55.3
+rack-city-baddies,C tied or pushed,audio_ui_item_activate_place_column_1.ogg,reel stop,1.96,-8.1,-5.1,3.6,20,3092,14,19.0,12,-0.6,,,,42.1
+rack-city-baddies,C tied or pushed,audio_ui_item_activate_place_column_2.ogg,reel stop,2.31,-8.1,-5.0,1.8,20,2845,11,19.2,19,-0.6,,,,43.4
+rack-city-baddies,C tied or pushed,audio_ui_item_activate_place_column_3.ogg,reel stop,2.31,-7.6,-4.5,2.1,20,2988,9,20.4,21,-0.5,,,,45.2
+rack-city-baddies,C tied or pushed,audio_wild_activate.ogg,special lands or acts,2.57,-11.0,-7.1,-1.0,15,1264,47,9.7,7,-1.5,,,,56.2
+rack-city-baddies,C tied or pushed,audio_wild_appear_high.ogg,special lands or acts,2.08,-11.8,-7.8,1.3,10,1560,14,7.6,6,-0.8,,,,47.3
+rack-city-baddies,C tied or pushed,audio_wild_appear_low.ogg,special lands or acts,2.08,-14.3,-9.6,1.3,10,1541,21,7.2,5,-1.0,,,,40.1
+rack-city-baddies,C tied or pushed,audio_wild_appear_mid.ogg,special lands or acts,2.08,-12.5,-8.3,1.3,10,1470,15,6.0,5,-0.9,,,,47.3
+rack-city-baddies,C tied or pushed,audio_wild_extend_end.ogg,special lands or acts,2.57,-11.0,-7.1,-1.0,15,1264,47,9.7,7,-1.5,,,,56.2
+rack-city-baddies,C tied or pushed,audio_wild_extend_formation.ogg,special lands or acts,2.57,-8.7,-4.9,0.6,20,1838,13,13.0,9,-1.1,,,,46.7
+rack-city-baddies,C tied or pushed,audio_wild_fall.ogg,special lands or acts,2.08,-10.1,-6.3,1.8,5,2070,40,17.7,19,-1.2,,,,46.1
+rack-city-baddies,C tied or pushed,audio_wild_moving_end.ogg,special lands or acts,2.36,-22.5,-17.2,-6.0,75,604,72,3.6,17,-3.2,,,,57.7
+rack-city-baddies,C tied or pushed,audio_wild_moving_start.ogg,special lands or acts,3.06,-18.6,-18.0,-8.7,35,1408,1,1.2,47,-0.4,,,,47.7
+rack-city-baddies,C tied or pushed,audio_wild_multi_highlight.ogg,special lands or acts,0.89,-20.6,-17.5,-8.1,0,1945,0,12.0,4,-0.7,,,,8.3
+rack-city-baddies,C tied or pushed,audio_wild_reveal.ogg,special lands or acts,2.14,-13.8,-10.8,-0.9,100,2476,2,12.8,9,-0.4,,,,13.9
+rack-city-baddies,C tied or pushed,audio_wild_translate_start.ogg,special lands or acts,1.15,-14.8,-12.6,-2.4,55,195,61,0.2,1,-9.1,,,,20.9
+rack-city-baddies,C tied or pushed,menu_bonus_start.ogg,bonus start or end,1.85,-17.1,-15.0,-0.5,85,727,36,3.5,35,-3.7,,,,26.6
+rack-city-baddies,C tied or pushed,menu_bonus_start_cheatcode.ogg,bonus start or end,3.12,-16.6,-12.4,-1.7,80,3077,38,24.8,16,-1.6,,,,47.7
+rack-city-baddies,C tied or pushed,menu_bonus_start_regular.ogg,bonus start or end,3.12,-20.5,-17.5,-3.4,70,1568,44,12.6,19,-3.0,,,,35.3
+rack-city-baddies,C tied or pushed,menu_bonus_start_super.ogg,bonus start or end,3.12,-21.6,-16.8,-3.5,70,1507,49,12.8,21,-2.7,,,,42.2
+rack-city-baddies,C tied or pushed,menu_buy_press.ogg,buttons,1.61,-22.0,-17.5,-3.1,5,7184,0,89.6,9,-0.1,,,,20.1
+rack-city-baddies,C tied or pushed,menu_card_flip.ogg,bonus start or end,2.09,-17.8,-15.5,-3.1,130,296,79,1.2,6,-4.3,,,,35.9
+rack-city-baddies,C tied or pushed,menu_card_hover.ogg,bonus start or end,0.23,-22.2,-22.2,-4.4,5,1980,0,0.5,0,-0.2,,,,8.5
+rack-city-baddies,C tied or pushed,menu_card_pick.ogg,bonus start or end,,,,,,,,,,,,,,4.1
+rack-city-baddies,C tied or pushed,menu_cards_deal.ogg,bonus start or end,1.59,-19.4,-16.4,-3.9,15,387,68,2.9,32,-6.1,,,,14.2
+rack-city-baddies,C tied or pushed,menu_cards_ready.ogg,bonus start or end,2.33,-20.1,-14.9,-5.3,0,2959,1,3.6,19,-0.1,,,,27.7
+rack-city-baddies,C tied or pushed,menu_cards_shuffle.ogg,bonus start or end,3.0,-27.3,-24.7,-3.3,85,6134,0,52.1,4,-0.1,,,,48.1
+rack-city-baddies,C tied or pushed,menu_confirm_cancel.ogg,buttons,1.04,-26.3,-24.6,-11.0,110,218,44,0.3,0,-8.8,,,,26.4
+rack-city-baddies,C tied or pushed,menu_pack_open_mysterious.ogg,buttons,4.5,-15.7,-10.1,0.2,660,1948,45,15.6,15,-1.7,,,,55.4
+rack-city-baddies,C tied or pushed,menu_pack_open_regular.ogg,buttons,3.81,-15.0,-10.5,1.0,615,2454,51,23.2,8,-1.8,,,,22.5
+rack-city-baddies,C tied or pushed,menu_pack_open_super.ogg,buttons,3.81,-9.8,-5.1,2.2,615,3235,49,31.3,12,-1.2,,,,48.7
+rack-city-baddies,C tied or pushed,menu_pack_open_ultimate.ogg,buttons,4.5,-15.7,-10.1,0.2,660,1948,45,15.6,15,-1.7,,,,55.4
+rack-city-baddies,C tied or pushed,menu_pack_reopen.ogg,buttons,1.61,-22.0,-17.5,-3.1,5,7184,0,89.6,9,-0.1,,,,20.1
+rack-city-baddies,C tied or pushed,menu_reward_cheatcode.ogg,buttons,3.69,-11.2,-7.1,2.2,85,3156,52,28.7,16,-1.3,,,,50.1
+rack-city-baddies,C tied or pushed,menu_reward_regular.ogg,buttons,3.69,-10.9,-7.1,2.3,85,2452,57,23.9,13,-1.3,,,,38.1
+rack-city-baddies,C tied or pushed,menu_reward_super.ogg,buttons,16.96,-12.5,-7.1,2.2,85,2601,51,24.5,17,-1.3,194,Abm,,54.0
+rack-city-baddies,C tied or pushed,menu_reward_supercheatcode.ogg,buttons,3.92,-13.0,-7.1,2.2,85,2586,58,23.6,14,-1.3,,,,58.2
+rack-city-baddies,C tied or pushed,menu_sequence_skip.ogg,buttons,1.38,-31.9,-29.4,-12.3,25,934,13,4.2,52,-2.0,,,,30.4
+rack-city-baddies,C tied or pushed,music_music_basegame_china.ogg,music base,46.27,-14.3,-11.4,-0.8,5,346,58,1.7,4,-4.7,83,Em,,580.8
+rack-city-baddies,C tied or pushed,music_music_basegame_club.ogg,music base,46.27,-15.3,-11.9,-0.8,5,401,68,2.5,4,-4.3,111,Em,,543.0
+rack-city-baddies,C tied or pushed,music_music_basegame_club_highlight.ogg,music base,46.27,-14.5,-11.9,-0.2,10,525,64,3.5,6,-3.5,111,Em,,561.6
+rack-city-baddies,C tied or pushed,music_win1_music.ogg,music win,16.76,-12.6,-5.7,1.1,170,1775,41,14.3,18,-1.0,97,Ebm,,365.1
+rack-city-baddies,C tied or pushed,music_win2_music.ogg,music win,16.76,-10.1,-5.5,1.2,215,460,83,3.3,4,-1.7,97,Ebm,,404.0
+rack-city-baddies,C tied or pushed,music_win3_music.ogg,music win,16.76,-9.3,-5.7,1.3,185,448,80,3.0,6,-1.1,146,Ebm,,407.7
+rack-city-baddies,C tied or pushed,music_win4_music.ogg,music win,15.49,-8.8,-6.0,0.7,210,479,78,2.9,5,-1.2,79,Bm,,376.0
+tongue-game,C tied or pushed,tng_amb_base,ambience,64.73,-35.5,-25.6,-16.0,10930,1232,2,2.9,39,-0.7,71,Bm,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_amb_bonus,ambience,49.81,-37.2,-33.5,-22.2,0,370,60,1.3,37,-2.2,103,G,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_bgm_base_loop,music base,135.53,-24.6,-16.7,-6.4,10,254,31,0.0,24,-4.2,171,C,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_bgm_bonus_loop,music bonus,66.98,-24.6,-21.6,-8.0,5,605,47,4.2,14,-3.0,86,C,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_bgm_winlevel_loop,music win,20.0,-24.8,-21.2,-10.6,0,426,42,1.6,18,-3.1,128,C,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_reel_start,press,1.99,-12.7,-9.3,-0.3,425,129,91,0.4,60,-12.8,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_anticipation,tease,2.3,-19.6,-15.7,-5.0,5,2246,13,19.1,23,-0.8,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bloodline_activate,special lands or acts,1.55,-15.7,-13.8,-3.0,10,1985,6,12.6,24,-1.3,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bloodline_land,special lands or acts,1.33,-21.1,-15.7,-0.4,10,2137,7,18.3,20,-1.4,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bomb_explode_0,special lands or acts,2.16,-11.1,-8.7,0.2,190,1904,2,10.4,4,-0.8,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bomb_explode_1,special lands or acts,2.16,-12.0,-8.7,-0.2,345,1486,3,5.0,2,-0.9,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bomb_explode_2,special lands or acts,2.16,-9.7,-6.6,-1.1,190,1510,2,4.5,5,-0.8,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bomb_explode_tone,special lands or acts,2.46,-16.7,-14.5,-6.6,40,1526,2,12.1,49,-0.9,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bomb_land_0,special lands or acts,0.66,-15.9,-13.4,-0.2,20,542,53,3.0,2,-3.9,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bomb_land_1,special lands or acts,0.67,-18.0,-13.9,0.0,5,651,57,3.6,2,-3.3,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bomb_land_2,special lands or acts,0.89,-18.9,-13.9,-0.5,35,481,60,1.9,3,-4.1,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bomb_land_tone,special lands or acts,2.63,-19.6,-16.9,-9.7,370,448,1,0.4,28,-4.3,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_bomb_prize_land,special lands or acts,1.67,-13.0,-10.8,-2.2,175,2221,0,18.7,3,-0.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_cluster_dissolve_0,small win,1.32,-23.0,-19.4,-5.6,20,1203,34,9.9,7,-2.9,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_cluster_dissolve_1,small win,1.6,-19.7,-17.1,-6.1,0,1615,28,13.8,6,-2.3,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_cluster_win_h,small win,1.94,-20.3,-15.8,-1.3,60,3678,0,29.7,13,-0.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_cluster_win_l,small win,1.19,-18.3,-14.8,-2.0,40,2615,0,18.6,11,-0.8,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_count_loop,count-up,0.1,-24.1,-24.1,-3.7,5,5070,4,67.0,0,-0.2,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_count_start,count-up,1.4,-15.8,-13.8,-1.6,60,3282,5,37.6,1,-0.4,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_count_stop,count-up,0.62,-18.1,-16.6,-2.2,100,7033,0,69.7,3,-0.1,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_count,count-up,2.64,-27.3,-20.1,-5.2,30,926,1,5.8,28,-3.1,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_intro_end,bonus start or end,3.59,-11.8,-8.2,-0.2,145,404,55,0.9,9,-3.0,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_intro_start,bonus start or end,2.44,-17.0,-13.3,-1.1,390,1560,8,9.6,28,-1.3,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_land_0,scatter lands,2.03,-19.0,-11.1,0.0,10,695,21,3.1,34,-3.0,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_land_1,scatter lands,1.76,-18.7,-12.5,0.1,5,775,15,2.6,24,-2.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_land_2,scatter lands,1.77,-16.6,-10.6,-0.0,5,1087,22,8.2,41,-2.2,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_land_3,scatter lands,1.27,-18.2,-12.9,-0.4,0,1080,10,5.1,50,-1.9,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_land_4,scatter lands,1.19,-17.0,-11.7,0.1,5,1205,13,7.8,26,-1.7,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_land_5,scatter lands,1.43,-17.7,-11.8,0.2,5,2062,4,18.4,25,-0.9,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_retrigger,bonus start or end,3.7,-17.1,-12.6,-3.1,45,1905,7,15.1,20,-1.3,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_fs_win,bonus start or end,3.82,-14.2,-9.4,0.0,450,1077,33,8.0,32,-2.1,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_game_enter,bonus start or end,2.95,-12.8,-9.3,-0.3,380,1254,2,4.9,3,-1.0,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_maxwin_land_0,win tier,2.28,-16.5,-13.7,-6.1,5,435,4,0.5,42,-4.2,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_maxwin_land_1,win tier,2.03,-19.1,-16.8,-1.7,5,643,9,1.8,28,-3.1,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_maxwin_land_2,win tier,2.07,-20.3,-17.9,-3.4,0,598,14,1.2,34,-2.4,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_maxwin_win,win tier,2.3,-11.9,-8.1,-0.4,185,1678,2,5.3,7,-0.4,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_mult_land_0,special lands or acts,1.81,-15.3,-12.2,-4.0,15,1620,1,5.5,15,-0.9,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_mult_land_1,special lands or acts,2.06,-17.8,-13.3,-4.5,10,1187,1,7.0,19,-1.6,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_mult_land_2,special lands or acts,2.05,-15.3,-12.2,-4.1,10,1196,0,2.2,15,-1.0,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_mult_land_3,special lands or acts,2.11,-15.6,-12.0,-3.1,5,1326,1,3.2,16,-1.0,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_symbol_land_h,other,0.73,-22.3,-18.6,-6.0,10,888,27,6.4,20,-2.8,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_symbol_land_l_0,reel stop,0.17,-23.3,-23.3,-5.6,5,732,0,1.2,0,-2.0,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_symbol_land_l_1,reel stop,0.22,-20.5,-20.5,-2.3,5,715,0,0.7,0,-1.8,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_symbol_land_l_2,reel stop,0.19,-22.5,-22.5,-3.7,20,812,0,0.9,0,-1.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_threshold_big,win tier,5.37,-16.0,-12.6,-1.6,45,1262,9,6.6,19,-1.1,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_threshold_epic,win tier,5.45,-15.8,-12.9,-2.9,35,1696,7,8.7,17,-0.8,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_threshold_max,win tier,6.19,-14.4,-11.5,-2.8,10,1675,5,8.3,19,-1.2,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_threshold_mega,win tier,5.5,-16.6,-13.6,-2.6,30,1591,9,9.4,24,-1.1,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_collect_mult,special lands or acts,0.98,-20.7,-15.5,-0.6,5,2214,0,23.1,9,-0.7,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_collect_prize,special lands or acts,1.17,-25.9,-19.7,-5.6,10,788,0,2.5,12,-2.1,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_land_0,special lands or acts,1.13,-17.6,-16.0,-1.4,0,885,36,4.2,12,-2.1,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_land_1,special lands or acts,0.82,-19.5,-15.3,-0.4,0,1085,3,6.5,6,-2.3,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_land_2,special lands or acts,1.13,-17.8,-14.9,-3.8,0,1031,5,4.7,2,-1.7,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_rotate_0,special lands or acts,2.49,-12.7,-9.8,-1.3,35,1975,0,8.6,1,-0.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_rotate_1,special lands or acts,2.49,-14.3,-10.4,-1.9,185,1867,0,11.9,0,-0.7,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_single_0,special lands or acts,3.43,-17.0,-12.7,-1.6,655,2859,0,16.3,1,-0.4,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_single_1,special lands or acts,3.71,-14.2,-10.0,0.1,1025,2391,0,11.6,2,-0.4,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_totalwin,bonus start or end,1.34,-23.0,-16.6,-2.9,30,2126,1,14.2,5,-1.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_totalwin_move,bonus start or end,1.62,-19.3,-16.9,-4.8,5,4445,1,39.0,5,-0.2,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_tongue_totalwin_smash,bonus start or end,1.32,-18.9,-15.2,-2.4,5,5618,20,58.3,3,-0.4,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_totalwin_end,bonus start or end,4.72,-23.1,-19.7,-5.5,210,1085,1,1.9,1,-1.0,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_totalwin_start,bonus start or end,8.03,-15.9,-13.4,-3.2,130,394,43,0.8,14,-3.0,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_winlevel_coins_loop,win tier,13.21,-25.4,-19.3,-2.8,35,7061,0,83.9,2,-0.0,113,Abm,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_winlevel_end,win tier,2.68,-22.3,-17.6,-5.0,160,802,3,3.7,30,-2.2,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_winlevel_maxwin_loop,win tier,1.81,-26.7,-24.1,-6.0,420,1361,50,10.7,13,-0.9,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_sfx_winlevel_slimy_loop,win tier,4.54,-32.2,-26.3,-11.6,680,3093,3,32.0,2,-0.2,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_vo_threshold_big_0,character voice,3.97,-13.3,-10.0,-1.6,485,935,0,0.0,1,-1.1,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_vo_threshold_big_1,character voice,3.97,-16.8,-13.5,-4.4,160,705,0,0.2,1,-1.7,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_vo_threshold_big_2,character voice,3.97,-17.6,-14.8,-2.9,315,904,0,0.0,1,-1.2,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_vo_threshold_epic_0,character voice,4.22,-16.5,-11.3,-1.5,100,693,0,1.6,1,-2.3,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_vo_threshold_epic_1,character voice,4.22,-13.8,-9.8,-2.6,220,1671,0,5.0,1,-0.7,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_vo_threshold_epic_2,character voice,4.22,-16.3,-11.3,-1.0,850,1666,0,8.7,1,-0.9,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_vo_threshold_max,character voice,6.84,-18.1,-11.7,-2.0,545,1571,0,2.9,3,-0.6,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,tng_vo_threshold_mega,character voice,3.37,-22.4,-18.2,-7.5,55,486,0,1.0,1,-4.2,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,twist_sfx_btn_buy,buttons,0.81,-25.6,-22.4,-9.4,15,670,73,5.0,7,-4.0,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,twist_sfx_btn_general,buttons,0.4,-29.6,-29.6,-10.0,0,5778,0,53.6,9,-0.7,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,twist_sfx_btn_special,special lands or acts,1.99,-18.6,-14.8,-2.1,15,398,61,1.8,19,-4.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,twist_sfx_reel_stop_0,reel stop,0.49,-28.4,-28.4,-13.5,15,83,86,0.0,19,-16.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,twist_sfx_reel_stop_1,reel stop,0.49,-27.6,-27.6,-13.3,15,83,86,0.0,6,-16.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,twist_sfx_reel_stop_2,reel stop,0.49,-26.6,-26.6,-13.4,10,83,85,0.0,1,-16.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,twist_sfx_reel_stop_3,reel stop,0.49,-26.2,-26.2,-13.5,10,83,85,0.0,0,-16.4,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,twist_sfx_reel_stop_4,reel stop,0.49,-27.1,-27.1,-13.6,15,82,86,0.0,3,-16.5,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,twist_sfx_reel_stop_5,reel stop,0.49,-27.9,-27.9,-13.7,10,83,85,0.0,10,-16.4,,,audio_sounds.ogg,
+tongue-game,C tied or pushed,twist_sfx_reel_stop_6,reel stop,0.49,-28.6,-28.6,-13.8,15,83,85,0.0,23,-16.4,,,audio_sounds.ogg,
+toon-biker,sibling (tied studio),p_shared_betlevel,special lands or acts,0.81,-26.5,-22.3,-8.2,25,3600,3,15.7,3,-0.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_shared_buy_click,buttons,0.92,-22.0,-19.7,-10.3,20,5411,0,62.9,13,-0.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_shared_click,buttons,0.16,-29.2,-29.2,-11.5,0,4271,1,54.2,7,-0.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_shared_counting_pitched,count-up,12.36,-20.4,-17.2,-6.1,30,8431,0,84.7,0,-0.0,176,Abm,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_shared_counting_start,count-up,0.55,-18.5,-17.8,-7.2,20,596,25,2.7,21,-3.8,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_shared_counting_stop,count-up,2.83,-21.3,-16.8,-8.4,25,4854,0,45.0,27,-0.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_shared_totalwin_big,bonus start or end,1.27,-21.6,-18.2,-10.4,0,3467,17,41.1,18,-0.4,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_shared_totalwin_small,bonus start or end,1.11,-22.7,-18.9,-5.6,25,5718,0,57.4,12,-0.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_base_loop,ambience,60.02,-40.3,-36.8,-26.2,955,411,27,0.5,16,-2.3,98,Abm,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_base_police_carby_0,ambience,6.48,-36.0,-32.0,-21.9,815,1212,19,5.1,12,-1.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_base_police_carby_1,ambience,5.47,-33.4,-29.3,-18.0,660,632,11,2.4,8,-4.0,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_bonus_loop,ambience,48.28,-39.9,-31.0,-21.0,13985,737,9,0.2,55,-1.0,86,Abm,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_bonus_police_siren,ambience,4.23,-26.2,-23.2,-12.2,365,570,29,0.5,19,-2.3,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_carby_0,ambience,10.38,-36.8,-28.8,-20.0,2495,276,31,0.5,5,-6.9,125,C#m,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_carby_1,ambience,14.91,-40.3,-31.6,-21.4,2460,545,22,1.2,16,-3.6,71,Eb,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_carby_2,ambience,10.93,-39.4,-36.0,-27.2,1720,625,64,5.0,2,-4.4,115,Eb,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_carby_3,ambience,12.37,-35.0,-28.8,-19.9,935,318,40,0.3,18,-6.0,87,Am,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_carby_4,ambience,12.27,-35.2,-29.2,-19.8,1975,189,34,0.2,3,-10.7,118,Dm,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_carby_5,ambience,7.52,-37.0,-33.0,-22.7,1455,534,11,0.6,14,-4.0,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_carby_6,ambience,12.27,-32.2,-27.9,-18.2,1920,193,37,0.1,4,-9.8,83,G,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_carby_7,ambience,17.93,-33.0,-28.3,-18.5,3285,201,39,0.1,15,-9.1,95,F,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_carby_8,ambience,10.45,-40.5,-33.8,-25.1,1675,306,18,0.5,34,-5.7,200,Ebm,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_amb_engine_loop,ambience,9.06,-33.1,-32.1,-21.0,10,151,86,0.4,1,-11.4,154,F#,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_anticipation,tease,13.58,-22.0,-21.0,-11.9,0,1139,4,6.7,2,-1.8,82,Am,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_bgm_base_l0,music base,106.05,-26.0,-22.2,-6.0,10,171,77,0.4,4,-5.0,136,A,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_bgm_base_l1,music base,106.05,-21.9,-17.1,-6.3,480,1069,0,0.3,13,-0.9,136,C#m,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_bgm_base_l2,music base,106.05,-20.9,-16.7,-4.1,465,615,0,0.1,5,-1.1,136,E,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_bgm_bonus_l0,music bonus,60.94,-24.4,-21.7,-10.3,10,328,56,1.4,10,-4.3,109,Am,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_bgm_bonus_l1,music bonus,60.94,-24.9,-21.8,-11.3,0,1817,0,8.1,17,-0.3,111,G,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_bgm_bonus_l2,music bonus,60.94,-19.9,-15.5,-4.9,100,1861,0,11.1,15,-0.2,109,G,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_bgm_totalwin,music win,7.66,-15.7,-10.3,-0.7,35,1025,28,6.0,19,-1.4,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_character_moto_enter,character voice,3.92,-21.3,-17.9,-8.7,290,315,37,0.1,7,-4.6,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_character_moto_exit,character voice,3.83,-19.2,-15.1,-6.3,355,775,39,2.6,5,-1.7,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_character_throttle_twist_0,character voice,1.17,-22.1,-19.4,-5.4,60,196,47,0.1,6,-8.7,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_character_throttle_twist_1,character voice,1.5,-25.0,-22.7,-12.4,110,246,62,1.0,2,-7.8,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_fs_intro_end,bonus start or end,1.76,-12.3,-10.2,-0.6,90,388,15,0.4,5,-4.4,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_fs_intro_start,bonus start or end,3.8,-14.2,-10.6,-1.1,80,1758,5,12.4,5,-1.7,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_fs_land_0,scatter lands,2.5,-15.8,-12.3,-0.7,10,808,1,1.8,51,-2.7,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_fs_land_1,scatter lands,2.53,-18.2,-13.7,-1.2,5,772,2,2.2,35,-2.2,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_fs_land_2,scatter lands,2.53,-19.2,-14.4,-1.7,20,634,1,1.3,28,-2.6,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_fs_land_3,scatter lands,2.55,-17.7,-13.1,-0.6,10,602,8,1.3,29,-3.0,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_fs_land_4,scatter lands,2.55,-17.5,-12.8,-0.7,5,737,1,1.3,28,-2.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_fs_retrigger,bonus start or end,3.8,-16.7,-13.0,-2.4,110,1456,27,11.1,14,-0.8,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_fs_win,bonus start or end,4.03,-12.5,-10.5,-3.0,60,824,1,1.0,15,-1.3,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_game_enter,bonus start or end,3.11,-17.0,-14.3,-4.5,15,407,50,1.6,31,-4.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_moto_mult_land,special lands or acts,1.43,-19.8,-16.6,-8.5,50,580,3,2.4,5,-3.8,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_moto_mult_win_1,special lands or acts,1.53,-13.5,-11.1,-1.4,50,691,12,3.8,4,-2.6,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_moto_mult_win_2,special lands or acts,1.53,-12.3,-9.5,-0.6,365,1138,12,8.7,1,-2.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_moto_mult_win,special lands or acts,1.53,-16.0,-14.3,-5.0,95,1019,4,5.0,2,-1.7,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_spin_0,other,0.06,-36.8,-36.8,-18.6,0,3078,0,24.4,0,-0.2,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_spin_1,other,0.06,-37.3,-37.3,-18.6,0,3395,0,31.7,0,-0.2,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_spin_2,other,0.06,-36.6,-36.6,-16.7,0,2566,0,17.3,0,-0.3,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_spin_3,other,0.06,-36.8,-36.8,-17.4,0,2988,0,22.2,0,-0.2,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_spin_4,other,0.06,-37.3,-37.3,-16.5,0,3004,0,24.6,0,-0.2,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_spin_5,other,0.06,-37.0,-37.0,-16.3,0,2532,0,17.9,0,-0.3,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_start,press,0.95,-19.9,-17.3,-0.7,5,2967,2,22.6,5,-0.4,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_stop_0,reel stop,0.32,-27.4,-27.4,-7.0,30,4673,0,48.4,10,-0.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_stop_1,reel stop,0.32,-27.3,-27.3,-7.4,30,4825,0,47.9,7,-0.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_stop_2,reel stop,0.32,-27.4,-27.4,-6.9,30,4589,0,44.8,9,-0.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_stop_3,reel stop,0.32,-27.5,-27.5,-7.7,30,5127,0,48.2,8,-0.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_reel_stop_4,reel stop,0.32,-27.5,-27.5,-6.1,30,4991,0,43.6,6,-0.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_special_mult_explosion_0,special lands or acts,2.47,-15.6,-11.2,-0.1,35,580,65,3.6,3,-4.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_special_mult_explosion_1,special lands or acts,2.49,-14.8,-9.8,-0.2,20,759,50,4.1,2,-3.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_special_mult_explosion_2,special lands or acts,2.73,-15.1,-9.8,0.2,10,704,45,3.9,2,-3.2,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_special_mult_explosion_3,special lands or acts,2.77,-15.3,-9.5,0.0,5,1005,47,6.8,4,-2.8,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_special_mult_explosion_4,special lands or acts,3.11,-14.4,-9.7,-0.1,35,1210,48,7.7,4,-2.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_special_mult_win,special lands or acts,1.54,-16.5,-13.7,-0.9,135,1207,27,9.0,10,-2.4,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_special_mult_zoom_in,special lands or acts,1.33,-18.5,-17.0,-1.8,35,1502,6,7.2,9,-1.0,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_special_mult_zoom_out,special lands or acts,0.95,-17.8,-16.0,-5.0,45,932,0,3.3,0,-1.3,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_totalwin_intro,bonus start or end,4.5,-16.2,-11.9,-1.8,240,457,79,3.9,3,-6.0,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_totalwin_outro,bonus start or end,2.98,-16.4,-11.7,-0.8,35,551,32,2.3,23,-4.4,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_wild_land,special lands or acts,1.21,-15.9,-14.3,-2.6,95,1473,21,9.0,0,-1.7,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_wild_win,special lands or acts,2.21,-14.8,-11.9,-0.1,640,639,76,5.9,4,-4.8,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_win_numbers_exit,small win,0.36,-23.1,-23.1,-3.4,10,1617,14,12.1,9,-1.0,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_wincap_bigwin,win tier,2.94,-20.0,-16.2,-7.1,55,1051,64,8.4,21,-3.0,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_wincap_epicwin,win tier,2.81,-20.6,-16.2,-5.9,5,1539,53,13.8,19,-2.5,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_wincap_maxwin,win tier,4.41,-14.2,-11.8,-1.7,220,851,22,7.0,6,-1.9,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_wincap_megawin,win tier,2.46,-18.9,-16.6,-6.5,50,1595,44,15.6,22,-3.0,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_wincap_out,win tier,3.36,-20.6,-16.0,-6.8,215,1238,49,10.7,18,-2.5,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_tb_wincap_superwin,win tier,2.85,-17.5,-14.7,-5.3,50,1222,41,9.9,18,-2.8,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_win_clusters_0,small win,1.33,-15.5,-12.2,-2.1,70,1516,1,6.2,5,-1.1,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_win_clusters_1,small win,1.31,-16.3,-13.5,-4.9,55,2390,1,14.3,6,-0.5,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_win_clusters_2,small win,1.48,-16.9,-13.2,-2.7,55,2307,1,12.3,7,-0.5,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_win_clusters_3,small win,1.52,-15.2,-12.6,-3.6,30,2445,1,14.0,7,-0.4,,,assets_tb_sounds.ogg,
+toon-biker,sibling (tied studio),p_win_clusters_4,small win,1.85,-19.0,-14.9,-5.3,140,3246,1,25.5,7,-0.3,,,assets_tb_sounds.ogg,

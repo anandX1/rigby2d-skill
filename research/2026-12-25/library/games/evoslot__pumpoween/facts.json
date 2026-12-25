@@ -1,0 +1,256 @@
+{
+ "id": "evoslot__pumpoween",
+ "name": "PumpOween",
+ "studio": "evoslot",
+ "released": "2026-10-26",
+ "theme": "Halloween pumpkins",
+ "tone": null,
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Streamer Kazlic says in their X bio they are building it; studio site lists their Kick channel; \"our new Slot Deadly Duels\" 29 Dec 2025",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/KazlicRewards/status/2005617295683690630"
+  },
+  {
+   "type": "unusual pattern",
+   "status": "MEASURED",
+   "detail": "one day = 29% of 30-day turnover",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #13 by turnover the month before release (best ever before: #13)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "timing",
+   "status": "OPINION",
+   "detail": "Halloween",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 1665,
+  "players_all": 12386,
+  "bets": 293375,
+  "turnover": 624074,
+  "days_per_player_adj": 1.06,
+  "hold": 0.42,
+  "date": "2026-12-23",
+  "best_month": 7514,
+  "players_by_month": [
+   7514,
+   5336,
+   1102
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.9635,
+   "max": 67666.0,
+   "guarantees": null
+  },
+  {
+   "name": "Ante bet",
+   "price": 3.0,
+   "rtp": 0.9635,
+   "max": 67666.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bonus 1",
+   "price": 150.0,
+   "rtp": 0.9635,
+   "max": 67666.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bonus 2",
+   "price": 300.0,
+   "rtp": 0.9635,
+   "max": 67666.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bonus 3",
+   "price": 500.0,
+   "rtp": 0.9635,
+   "max": 67666.0,
+   "guarantees": null
+  },
+  {
+   "name": "Fs 1",
+   "price": 300.0,
+   "rtp": 0.9635,
+   "max": 67666.0,
+   "guarantees": null
+  },
+  {
+   "name": "Fs 2",
+   "price": 1100.0,
+   "rtp": 0.9635,
+   "max": 67666.0,
+   "guarantees": null
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": null,
+  "below_price": null,
+  "above_price": null,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 35.4
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "No official text or study saved: board, symbols and act are unknown. The why-report mentions merging wilds and chest re-spins."
+ ],
+ "set": "sibling",
+ "notes": "Weaker game from the same studio as evoslot__haunted_duels; kept for comparison.",
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; fame carried in; event timing",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

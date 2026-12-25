@@ -1,0 +1,6 @@
+id,title,author,year,url,type,access_date,quality,sample_size,supports
+MK1,"Which big Engine games had help, and which earned it?",our own study,2026,docs/research/dark-comedy/13-ADVANTAGE-AUDIT.md,repo report,2026-12-25,A,"187 games, random sample of 600","ties, pushes, reach"
+MK2,Why the ten proven games worked,our own study,2026,docs/research/dark-comedy/12-WHY-THEY-WORKED.md,repo report,2026-12-25,A,"10 winners, 11 siblings","launch, staying and cause per game"
+MK3,Census of dark comedy and modern-life games,our own study,2026,docs/research/dark-comedy/1-ENGINE-CENSUS.md,repo report,2026-12-25,A,"13,785 names, 351 described games",joke types against players
+MK4,"How Engine decides what gets published, released and shown",our own study,2026,docs/research/category-dec25/B-how-engine-works.md,repo report,2026-12-25,A,300 random launches,first month of a normal game
+MK5,Which categories should our next games be?,our own study,2026,docs/research/category-dec25/README.md,repo report,2026-12-25,B,random and top samples,themes; corrected after the audit

@@ -1,0 +1,218 @@
+{
+ "id": "coreffect-interactive__cut-n-crash",
+ "name": "Cut N Crash",
+ "studio": "coreffect-interactive",
+ "released": "2026-03-24",
+ "theme": "swinging ball in a candy maze",
+ "tone": "light",
+ "premise": null,
+ "style": null,
+ "advantages": null,
+ "stats": {
+  "players_30d": 2312,
+  "players_all": 92812,
+  "bets": 302506,
+  "turnover": 990431,
+  "days_per_player_adj": 1.68,
+  "hold": 0.85,
+  "date": "2026-12-23",
+  "best_month": 56522,
+  "players_by_month": [
+   16648,
+   56522,
+   22267,
+   8351,
+   6619,
+   4894,
+   3412,
+   3444,
+   2653,
+   1890
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": "a falling ball, no reels",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Main",
+   "price": 1,
+   "rtp": null,
+   "max": null,
+   "guarantees": null
+  },
+  {
+   "name": "No Laser",
+   "price": 5,
+   "rtp": null,
+   "max": null,
+   "guarantees": "the laser is gone"
+  },
+  {
+   "name": "Mayhem",
+   "price": 100,
+   "rtp": null,
+   "max": 10000,
+   "guarantees": null
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Laser",
+   "rule": "Ends the round at nothing."
+  },
+  {
+   "name": "Movers",
+   "rule": "TNT, clouds and springs throw the ball up again."
+  },
+  {
+   "name": "Catcher",
+   "rule": "Holds the ball and pays."
+  }
+ ],
+ "act": {
+  "one_sentence": "You cut the rope and the ball falls past a laser into a hidden level.",
+  "trigger": "your cut",
+  "changes": "the ball bounces, collects or dies",
+  "number": "collected prizes",
+  "cap": "10,000x a round"
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": null,
+  "below_price": null,
+  "above_price": null,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 8.5
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "cnc",
+   "what": "Our teardown from play pictures",
+   "path": "docs/research/slot-2/16-cut-n-crash-teardown-and-v4.md",
+   "date": "2026-11-25",
+   "label": "MEASURED",
+   "fields": [
+    "specials",
+    "act",
+    "modes",
+    "board"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  }
+ ],
+ "gaps": [
+  "The return is given as 96.2%, 97.29% and 97.3% in different places, so we left it out.",
+  "Base odds not measured.",
+  "Motion and sound not measured."
+ ],
+ "set": "teardown",
+ "not_applicable": [
+  "board.cols",
+  "board.rows",
+  "board.lines",
+  "symbols",
+  "paytable"
+ ]
+}

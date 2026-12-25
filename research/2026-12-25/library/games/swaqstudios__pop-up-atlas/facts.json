@@ -1,0 +1,281 @@
+{
+ "id": "swaqstudios__pop-up-atlas",
+ "name": "Pop Up Atlas",
+ "studio": "swaqstudios",
+ "released": "2026-12-06",
+ "theme": "pop-up sea atlas and a clockwork owl",
+ "tone": "quiet, crafted",
+ "premise": null,
+ "style": null,
+ "advantages": null,
+ "stats": {
+  "players_30d": 1821,
+  "players_all": 1821,
+  "bets": 13427789,
+  "turnover": 334447,
+  "days_per_player_adj": null,
+  "hold": null,
+  "date": "2026-12-23",
+  "best_month": 1821,
+  "players_by_month": [
+   1821
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 3,
+  "win_type": "lines",
+  "lines": 10
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 4500000,
+   "above_price": 0.091
+  },
+  {
+   "name": "Pulltab",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 867000,
+   "above_price": 0.061
+  },
+  {
+   "name": "Voyage",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 20000,
+   "above_price": 0.244
+  },
+  {
+   "name": "Grand",
+   "price": 300.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 4940,
+   "above_price": 0.26
+  },
+  {
+   "name": "Uncharted",
+   "price": 700.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 1348,
+   "above_price": 0.239
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Pull tab",
+   "rule": "One symbol pops up over every reel it stands on; such a round always wins."
+  },
+  {
+   "name": "Sheets",
+   "rule": "Thick cards build a stage up to 3 by 3 and add to the multiplier."
+  }
+ ],
+ "act": {
+  "one_sentence": "Paper symbols stand up from the page and fill the reels.",
+  "trigger": "a pull tab or thick card",
+  "changes": "the symbol grows over the board",
+  "number": "+1x for each extra sheet",
+  "cap": "50,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Free spins",
+   "trigger": "3 atlases",
+   "spins": "10",
+   "rule": "The compass picks one symbol that unfolds over whole reels.",
+   "retrigger": "+10 and a new symbol"
+  }
+ ],
+ "maths": {
+  "no_win": 0.792,
+  "below_price": 0.117,
+  "above_price": 0.091,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 34.8
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "owl beside the book",
+  "pieces": 18,
+  "bones": 19,
+  "meshes": null,
+  "springs": 0,
+  "animations": [
+   {
+    "name": "anticipate",
+    "seconds": 1.2,
+    "trigger": null
+   },
+   {
+    "name": "blink",
+    "seconds": 6,
+    "trigger": null
+   },
+   {
+    "name": "feature_enter",
+    "seconds": 2.4,
+    "trigger": null
+   },
+   {
+    "name": "flinch",
+    "seconds": 1,
+    "trigger": null
+   },
+   {
+    "name": "idle",
+    "seconds": 12,
+    "trigger": null
+   },
+   {
+    "name": "peck",
+    "seconds": 1.5,
+    "trigger": null
+   },
+   {
+    "name": "sigh",
+    "seconds": 1.7,
+    "trigger": null
+   },
+   {
+    "name": "watch",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "wince",
+    "seconds": 2,
+    "trigger": null
+   },
+   {
+    "name": "win_big",
+    "seconds": 3.6,
+    "trigger": null
+   },
+   {
+    "name": "win_small",
+    "seconds": 1.8,
+    "trigger": null
+   }
+  ],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Sound not measured."
+ ],
+ "set": "teardown"
+}

@@ -1,0 +1,398 @@
+{
+ "id": "valkyrie__fenrir-unchained",
+ "name": "Fenrir Unchained",
+ "studio": "valkyrie",
+ "released": "2026-11-13",
+ "theme": "chained wolf, dark fantasy",
+ "tone": "grim, epic",
+ "premise": null,
+ "style": "semi-real painted",
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv is co-owner, announced by the studio 24 Mar 2026; site also links streamer ProdigyDDK",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/ValkyrieXStudio/status/2036566454170997152"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Battle pass, weekly raffles and challenges (own site)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://valkyriestudio.gg/"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #1 by turnover the month before release (best ever before: #1)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 23177,
+  "players_all": 46856,
+  "bets": 8978473,
+  "turnover": 9122371,
+  "days_per_player_adj": 1.26,
+  "hold": 0.21,
+  "date": "2026-12-23",
+  "best_month": 41382,
+  "players_by_month": [
+   41382,
+   11262
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 15324,
+   "no_win": 0.9123,
+   "above_price": 0.0138
+  },
+  {
+   "name": "ante",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 5087,
+   "no_win": 0.9106,
+   "above_price": 0.0209
+  },
+  {
+   "name": "deathspin",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 22,
+   "no_win": 0.0,
+   "above_price": 0.0782
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "highs_blade",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1
+  },
+  {
+   "name": "highs_bone",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1
+  },
+  {
+   "name": "highs_bracer",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1
+  },
+  {
+   "name": "highs_helm",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1
+  },
+  {
+   "name": "highs_shield",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1
+  },
+  {
+   "name": "lows_blue",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1.33
+  },
+  {
+   "name": "lows_gray",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1.33
+  },
+  {
+   "name": "lows_green",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1.33
+  },
+  {
+   "name": "lows_magenta",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1.33
+  },
+  {
+   "name": "specials_fenrir",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.67,
+   "win": null
+  }
+ ],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.9123,
+  "below_price": 0.0739,
+  "above_price": 0.0138,
+  "median_win": null,
+  "odds": {
+   "2": 0.00864,
+   "5": 0.00455,
+   "10": 0.00249,
+   "50": 0.00152,
+   "100": 0.000427,
+   "1000": 0.0002432
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 81.4,
+  "median_win_band": [
+   0,
+   0.25
+  ]
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "whole beast in chains",
+  "pieces": 77,
+  "bones": 86,
+  "meshes": null,
+  "springs": 0,
+  "animations": [
+   {
+    "name": "action1",
+    "seconds": 1.67,
+    "trigger": null
+   },
+   {
+    "name": "action2",
+    "seconds": 2.17,
+    "trigger": null
+   },
+   {
+    "name": "idle",
+    "seconds": 2,
+    "trigger": null
+   }
+  ],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "gullet-study",
+   "what": "Our study of dark painted games",
+   "path": "docs/research/gullet/STUDY.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "screen",
+    "symbols",
+    "board",
+    "specials"
+   ]
+  },
+  {
+   "id": "spine-study",
+   "what": "Our Spine, lazy-mascot and pose studies",
+   "path": "studio/library/mascot/SPINE-STUDY.md",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "mascot"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Rules, board and act not saved.",
+  "Sound not measured.",
+  "Average bet only about $0.32 with 876 bets per player, which may be a promotion effect."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "semi-real painted",
+  "big_face": "yes",
+  "cast": "one character",
+  "dominant_colour": "purple",
+  "main_mechanic": "unknown"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

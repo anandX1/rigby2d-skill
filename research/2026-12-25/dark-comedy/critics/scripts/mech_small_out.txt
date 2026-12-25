@@ -1,0 +1,25 @@
+STAGGER one walk, random steps: cells touched average 3.5, only 1 cell 35%, 8 or more 12.8%, 15+ 1 in 104, all 25 1 in 200,000; reaches reel 3 23%
+   bonus of 8 walks, trail stays: cells wild at the end average 14.2, all 25 1 in 500
+   bonus of 10 walks, trail stays: cells wild at the end average 15.6, all 25 1 in 245
+   bonus of 15 walks, trail stays: cells wild at the end average 18.0, all 25 1 in 69
+
+SIT 3x3 on 6x5: always 9+ of the best kind, so it always pays. Count 9: 19%, 10-11: 59%, 12+: 23%. Best kind is the top one 47%, one of the top three 92% of the time
+   a 2x2 seat pays only 21% of the time (needs 8)
+PULL 7x7, 7 equal kinds: biggest group he could pull is never under 7, average 10.8, 16+ 1 in 159, all 49 never. A pull always pays
+   8 equal kinds: biggest group he could pull is never under 7, average 9.8, 16+ 1 in 714, all 49 never. A pull always pays
+   9 equal kinds: biggest group he could pull is never under 6, average 9.1, 16+ 1 in 2,000, all 49 never. A pull always pays
+
+GRAB 5x4: chance that at least one visible prize is out of reach: reach 2 reels, 2 prizes 85%, reach 2 reels, 3 prizes 95%, reach 3 reels, 3 prizes 81%, reach 3 reels, 4 prizes 90%
+
+TOPPLE CHANGED, main game: the pushed person always falls; wobbly share drawn lo-hi each spin; 8 or more down pays
+   5%-45%: under 8 = nothing 89.5% | losing spins: only he falls 47%, 2-4 41%, 5-7 13% | 8-11 1 in 17 | 12-17 1 in 30 | 18-25 1 in 95 | 26+ 1 in 741 | most 35
+   5%-50%: under 8 = nothing 84.7% | losing spins: only he falls 45%, 2-4 41%, 5-7 14% | 8-11 1 in 14 | 12-17 1 in 20 | 18-25 1 in 39 | 26+ 1 in 192 | most 35
+   5%-55%: under 8 = nothing 80.3% | losing spins: only he falls 44%, 2-4 41%, 5-7 15% | 8-11 1 in 13 | 12-17 1 in 16 | 18-25 1 in 24 | 26+ 1 in 63 | most 37
+TOPPLE CHANGED, bonus: 6 already down, 3 pushes, pushed person always falls, N or more down in one push gives 3 pushes back; wobbly share the same for everybody, no steadier rule
+   wobbly 35%, 4+ gives pushes back: down at the end average 22, half of the bonuses 14-29, 40+ 1 in 35, 45+ 1 in 303, whole room 1 in 5,000; pushes 5.6
+   wobbly 40%, 5+ gives pushes back: down at the end average 24, half of the bonuses 15-31, 40+ 1 in 27, 45+ 1 in 270, whole room 1 in 10,000; pushes 5.2
+   wobbly 45%, 6+ gives pushes back: down at the end average 26, half of the bonuses 18-33, 40+ 1 in 15, 45+ 1 in 115, whole room 1 in 1,818; pushes 5.0
+   wobbly 50%, 7+ gives pushes back: down at the end average 29, half of the bonuses 22-36, 40+ 1 in 8, 45+ 1 in 57, whole room 1 in 2,222; pushes 4.9
+   wobbly 50%, 8+ gives pushes back: down at the end average 28, half of the bonuses 20-35, 40+ 1 in 10, 45+ 1 in 89, whole room 1 in 2,000; pushes 4.5
+
+time 19s

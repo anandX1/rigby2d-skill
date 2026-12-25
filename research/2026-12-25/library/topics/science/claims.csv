@@ -1,0 +1,68 @@
+id,claim,number,source_ids,label,confidence,limits
+SCI-C01,Game features explain only a small part of how much people bet in a session,7.7% of bets per session (R2),SCI-001,MEASURED,medium,one operator; volatility and bonuses not measured; observational
+SCI-C02,Faster rounds go with many more bets,"241 bets on average under 11.79 s between bets, 39 when slower",SCI-001,MEASURED,medium,observational; also a harm limit
+SCI-C03,Most slot sessions are short,"mean 25.6 min men, 33.1 min women; 93.4% under 1 hour",SCI-003,MEASURED,high,UK 2018-19; not crypto players
+SCI-C04,Few players end the year ahead,16.0% of gaming accounts,SCI-003,MEASURED,high,"all casino games together, UK 2018-19"
+SCI-C05,Slot income sits on very few players,top 1% of slots accounts by volume = 40.7% of slots revenue; top 0.5% = 29.7%,SCI-003,MEASURED,high,UK 2018-19
+SCI-C06,Enjoying rewards is not linked to problem gambling; enjoying the trance is,n = 129; direction only,SCI-005;SCI-006;SCI-007;SCI-008,MEASURED,medium,mostly one lab group; correlations
+SCI-C07,Bigger effects on every action lower the feeling of skill,-.43,SCI-011,MEASURED,medium,"action game, 8 minutes, n = 1,699"
+SCI-C08,"Effects tied to success raise the feeling of skill, and that raises enjoyment","+.45, then +.26",SCI-011,MEASURED,medium,action game
+SCI-C09,"Curiosity was the only predictor of play time in the largest preregistered game feel test [CORRECTED 25 Dec 2026, partly: Curiosity was the only play-time predictor, n=1,699. 'Largest preregistered test' is not shown. Say: 'in one preregistered test, n=1,699'.]","n = 1,699",SCI-011,MEASURED,medium,"action game, short play"
+SCI-C10,Medium and high effects beat none and extreme,"n = 3,018",SCI-012,SOURCE,medium,"read in later papers, not in the original"
+SCI-C11,"In a slot cabinet, medium show beats minimal; maximum adds nothing","minimal 12.3% lower immersion, p = .048; maximum against medium p = .193",SCI-023,MEASURED,medium,students; borderline p value; immersion is also a risk sign
+SCI-C12,Stronger win effects speed up the next spin but do not make the game feel better,no change in bet size or experience; 200 spins,SCI-024,MEASURED,medium,abstract only; sample size not seen
+SCI-C13,Animation keeps new players longer in casual games,570 against 480 s; 390 against 330 s; returns 13% against 11% and 19.2% against 16.5%,SCI-018,MEASURED,high,"two web games, 2010; not gambling"
+SCI-C14,Extra coins to collect that do not serve the goal lower play time,"510 s without, 330 s with; returns 20.2% against 17.2%",SCI-018,MEASURED,medium,one of two games showed the return effect
+SCI-C15,Sound against silence gives a medium gain in enjoyment,g = 0.48 (0.22 to 0.74),SCI-020,MEASURED,medium,6 small studies; self-report
+SCI-C16,Music on top of sound effects: gain not certain,g = 0.31 (-0.07 to 0.68),SCI-020,MEASURED,low,4 studies
+SCI-C17,"In a live test, sound and music did not change play time or returns","about 3,900 to 5,000 players a test",SCI-018,MEASURED,medium,many may have been muted
+SCI-C18,Music tempo has no steady effect on betting,"three studies, three answers (n small, 101, 144)",SCI-025;SCI-026;SCI-027,MEASURED,medium,different games
+SCI-C19,Freeze on impact is pleasant up to about half a second,pleasant mean 0.37 to 0.39 s; border 0.54 to 0.55 s,SCI-016,MEASURED,low,"16 people, action game"
+SCI-C20,"Close, open results are more enjoyable than easy wins","n = 72; 20,000+ sessions",SCI-034;SCI-039,MEASURED,medium,skill games
+SCI-C21,"Momentary happiness follows result against expectation, not money total","replicated with 18,420 people",SCI-036,MEASURED,high,small gambles
+SCI-C22,A long tease that mostly pays little will feel worse than no tease,none,SCI-035;SCI-036,OPINION,medium,our reading of theory; nobody tested it on slots
+SCI-C23,People remember the strongest moment and the end; length hardly counts,174 effect sizes,SCI-042,MEASURED,high,mostly outside games; in games mixed (43)
+SCI-C24,A session with a big high and a good end is remembered as paying more than it did,n = 24 and 17,SCI-044,MEASURED,low,tiny; use as a warning
+SCI-C25,Repeated pleasure fades; variety and breaks slow this,review; six experiments,SCI-045;SCI-046,SOURCE,medium,other products
+SCI-C26,Moderate newness works better than much or none,"20,000+ sessions",SCI-039,MEASURED,medium,maths game
+SCI-C27,"Free spins sell through their show and value, not the word free",3 experiments,SCI-029,MEASURED,medium,show and win rate changed together
+SCI-C28,People choose machines with bonus rounds more often,68.4% against 51.2%; 48.8% against 31.6%,SCI-030,MEASURED,low,n = 23
+SCI-C29,Offering several themes does not make people play longer,n = 990,SCI-031,MEASURED,medium,does not test how good a theme is
+SCI-C30,Simple games gain nothing clear from a tutorial,"up to 29% more time only in the complex game; 45,000+ players",SCI-019,MEASURED,high,3 web games
+SCI-C31,"Bigger letters, less clutter and strong contrast are faster to read",several experiments,SCI-051;SCI-052;SCI-053,MEASURED,high,"car displays, maps; light-on-dark was slowest in the dark"
+SCI-C32,Strong colour raises arousal,n = 62,SCI-048,MEASURED,medium,plain patches
+SCI-C33,Claims that one colour changes behaviour are not safe yet,review,SCI-050,SOURCE,medium,2014
+SCI-C34,Liking is set within 50 ms and stays,50 against 500 ms; complexity already at 17 ms,SCI-055;SCI-056,MEASURED,high,web pages
+SCI-C35,Simple and typical-looking screens are liked most at first sight,partial eta squared .581 and .812,SCI-056,MEASURED,high,"web pages, students; clashes with the wish to look unusual (59)"
+SCI-C36,Taste differs a lot between people,"shared part 7%, with personal taste 47%",SCI-058,MEASURED,high,web pages
+SCI-C37,"Faces, then text, pull the eye",16.6 and 11.1 times a same-size control area,SCI-063,MEASURED,high,photos; a look is not a click
+SCI-C38,The picture is seen before the title,almost twice as much looking,SCI-062;SCI-061,MEASURED,medium,small studies
+SCI-C39,"Beautiful, well made, unusual game icons get more wish to click","569 people, 68 icons",SCI-059,MEASURED,medium,"stated wish, no real clicks"
+SCI-C40,"Place in the list and visible popularity drive clicks and hits, apart from quality","14,341 people (songs); Expedia searches",SCI-066;SCI-067,MEASURED,high,not games
+SCI-C41,Most new players of a free mobile game leave in the first days,"47.54% play on day 1, 9.02% on day 28",SCI-071,MEASURED,high,one free puzzle game; no public figure for slots
+SCI-C42,The first session alone predicts return poorly; the first week does well,"accuracy about .61, .69, .79",SCI-069,MEASURED,high,one game; .595 is the naive baseline
+SCI-C43,Players come back a little more often after winning sessions,78.0% against 69.2% within about a day,SCI-077;SCI-078,MEASURED,high,one operator each; slots react least
+SCI-C44,After losses people play faster but do not raise the average stake,"2,713 players, 10.4 million rounds",SCI-075;SCI-076,MEASURED,medium,dice game; after a bigger single slot loss the next bet was larger (79)
+SCI-C45,Online players go on more after a win than after a loss,"2,713 players",SCI-075,MEASURED,medium,opposite found in land casinos (80)
+SCI-C46,No public study shows which slot design features bring players back,0 found,SCI-033;SCI-073,OPINION,medium,we searched on 25 Dec 2026; operators may know
+SCI-C47,A joke works when it is wrong and harmless at once,5 + 5 experiments,SCI-081;SCI-082,MEASURED,medium,other theories exist
+SCI-C48,A joke that is easy to see and read is funnier,"4 experiments, n = 999",SCI-085,MEASURED,high,memes and text
+SCI-C49,Liking dark humour goes with lower aggression and good mood,n = 156,SCI-084,MEASURED,low,correlation; one small test
+SCI-C50,"A punch line met 1 to 15 minutes before gets funnier, just before gets weaker",4 experiments,SCI-086,MEASURED,medium,words; supports running gags with a gap
+SCI-C51,Repeats annoy at once and may help the brand weeks later,227 of 400 against 173 of 400,SCI-091,MEASURED,medium,ads
+SCI-C52,Pictures wear out with repeats; music does so far less,268 curves; 28 plays over 4 weeks,SCI-092;SCI-093,MEASURED,medium,simple pictures; small music study
+SCI-C53,Humour lifts liking but persuades weakly,r = .13; 89 studies,SCI-087;SCI-088,MEASURED,high,ads and messages
+SCI-C54,Showing the thought before a move makes a character more appealing,4.83 against 4.27 of 7; n = 273,SCI-096,MEASURED,medium,"robot video, one viewing"
+SCI-C55,"Showing a feeling about the result makes a character seem smarter, even when it fails",4.72 against 3.86 of 7,SCI-096,MEASURED,medium,robot video
+SCI-C56,Exaggerated moves are remembered and preferred,64.8% chose an exaggerated move; n = 54 and 68,SCI-097,MEASURED,medium,"robot; for faces, calmer motion was liked more on cartoons (98)"
+SCI-C57,Returns below the stake with win effects make people overcount wins,3.02 against 2.14; d = 0.44; n = 940,SCI-102;SCI-103,MEASURED,high,short play
+SCI-C58,Many popular UK slots still play win sounds on returns below the stake,17 of 26,SCI-107,MEASURED,high,"one operator's site, 2026 paper"
+SCI-C59,A negative or neutral sound corrects the false win count,n = 157,SCI-105;SCI-106,MEASURED,medium,one lab group
+SCI-C60,"Near-misses raise the urge to go on, speed and stake","4 experiments, 659 people",SCI-109,MEASURED,high,online simulation; they do not work as a reward (110)
+SCI-C61,"Slower rounds reduce money gambled [CORRECTED 25 Dec 2026, partly: n=1,002 is online roulette at one spin per 60 s, not slots at 2.5 s. Say: 'very slow roulette cut spend; after the UK 2.5 s rules long sessions fell 7.8 to 6.9%, no control'.]","n = 1,002; field data after the UK 2.5 s rule point the same way",SCI-114;SCI-115;SCI-116,MEASURED,medium,field data without control group; reports disagree on long sessions
+SCI-C62,A machine that acts like a person raises gambling and losses,4 experiments; stronger in lonely people,SCI-117;SCI-118,MEASURED,medium,"one lab; text, not mascots"
+SCI-C63,Sad people play longer,"n = 60, p = .011",SCI-119,MEASURED,low,one study
+SCI-C64,Return-to-player text misleads; house edge text does not,"n = 6,062",SCI-120;SCI-121,MEASURED,high,"perception, not spend"
+SCI-C65,Having paid already makes people go on,98 effect sizes,SCI-126,MEASURED,medium,mostly not gambling
+SCI-C66,"A visible road to a big jackpot raises bets [CORRECTED 25 Dec 2026, partly: Two different designs: visible sure jackpot +20.3%, progressive +17.8%, above average bet. Only the first is a 'visible road'.]",about 18 to 20%,SCI-127,MEASURED,medium,simulation; size not seen
+SCI-C67,Gambling ads can please under-25s more than adults,about 650 people,SCI-124,MEASURED,medium,"ads, not games"

@@ -1,0 +1,31 @@
+
+towel  k=2.35 base=(0, 0) bonus=(2, 0.055)  (1,000,000 base spins, 60,000 bonuses, 59 s)
+ base: pays 62.8% alone (error +-0.2) | nothing 78.8% | above the bet 21.2% | growth used or seen 4.2%, twice or more 0.4% | 10x+ 1 in 147 | 100x+ 1 in 55,556 | 1000x+ never | best 182 | winning drops when it wins 1.12, longest 6 | end size when seen: middle 7, 1 in 100 14
+ bonus: average 99.7 (error +-0.7) | middle 57.6 | under 25 26.9% | under 5 7.5% | beats 100 31.5% | 500+ 1 in 54 | 1000+ 1 in 283 | 10,000+ 1 in 60,000 | top win never | growth steps 2.6, end size middle 21, 1 in 100 37 | winning drops 4.0, most 15 | spread 1.7x its average
+ whole game at 96% back: bonus 1 in 300 | nothing 78.6% | 10x+ 1 in 103 | 100x+ 1 in 936 | 1000x+ 1 in 84,986
+
+fence  k=1.85 base=(0.3, 0) bonus=(2, 0.115)  (1,000,000 base spins, 60,000 bonuses, 49 s)
+ base: pays 58.1% alone (error +-0.2) | nothing 78.8% | above the bet 17.3% | growth used or seen 7.1%, twice or more 0.5% | 10x+ 1 in 175 | 100x+ 1 in 250,000 | 1000x+ never | best 203 | winning drops when it wins 1.12, longest 6 | end size when seen: middle 2, 1 in 100 4
+ bonus: average 98.8 (error +-0.6) | middle 47.0 | under 25 25.7% | under 5 2.0% | beats 100 23.4% | 500+ 1 in 30 | 1000+ 1 in 330 | 10,000+ never | top win never | growth steps 3.3, end size middle 6, 1 in 100 7 | winning drops 6.3, most 20 | spread 1.6x its average
+ whole game at 96% back: bonus 1 in 260 | nothing 78.5% | 10x+ 1 in 108 | 100x+ 1 in 1,108 | 1000x+ 1 in 85,840
+
+wall  k=0.891 base=(0, 0.03) bonus=(5, 0.065)  (1,000,000 base spins, 60,000 bonuses, 82 s)
+ base: pays 53.8% alone (error +-0.4) | nothing 76.1% | above the bet 10.7% | growth used or seen 17.1%, twice or more 6.8% | 10x+ 1 in 122 | 100x+ 1 in 5,348 | 1000x+ never | best 742 | winning drops when it wins 1.32, longest 11 | end size when seen: middle 30, 1 in 100 56
+ bonus: average 99.8 (error +-0.6) | middle 53.9 | under 25 31.2% | under 5 7.7% | beats 100 32.8% | 500+ 1 in 60 | 1000+ 1 in 323 | 10,000+ never | top win never | growth steps 3.6, end size middle 48, 1 in 100 64 | winning drops 6.2, most 30 | spread 1.4x its average
+ whole game at 96% back: bonus 1 in 236 | nothing 75.8% | 10x+ 1 in 85 | 100x+ 1 in 634 | 1000x+ 1 in 76,247
+
+double  k=1.762 base=(0, 0.05) bonus=(0, 0.16)  (1,000,000 base spins, 60,000 bonuses, 159 s)
+ base: pays 69.6% alone (error +-0.2) | nothing 67.5% | above the bet 26.0% | growth used or seen 3.9%, twice or more 0.5% | 10x+ 1 in 430 | 100x+ 1 in 250,000 | 1000x+ never | best 160 | winning drops when it wins 1.18, longest 7 | end size when seen: middle 2, 1 in 100 4
+ bonus: average 95.8 (error +-0.7) | middle 50.2 | under 25 26.8% | under 5 1.1% | beats 100 26.8% | 500+ 1 in 49 | 1000+ 1 in 216 | 10,000+ 1 in 30,000 | top win never | growth steps 6.4, end size middle 8, 1 in 100 128 | winning drops 8.3, most 22 | spread 1.9x its average
+ whole game at 96% back: bonus 1 in 363 | nothing 67.3% | 10x+ 1 in 204 | 100x+ 1 in 1,341 | 1000x+ 1 in 78,240
+
+How fast the plain doubling type runs away: same paytable (scale 1), bonus of 10 spins, only the start and the clumping change. Top win cuts at 25,000.
+ all squares start at 0, clump 0.10: bonus worth 16 | top win 0.0% | winning drops 5.6, most 18 | highest square: middle x4, 1 in 10 x8, 1 in 100 x32
+ all squares start at 0, clump 0.16: bonus worth 54 | top win 0.0% | winning drops 8.3, most 22 | highest square: middle x8, 1 in 10 x32, 1 in 100 x128
+ all squares start at 0, clump 0.20: bonus worth 133 | top win 0.0% | winning drops 10.3, most 24 | highest square: middle x16, 1 in 10 x64, 1 in 100 x256
+ all squares start at 0, clump 0.25: bonus worth 462 | top win 0.0% | winning drops 13.2, most 31 | highest square: middle x32, 1 in 10 x128, 1 in 100 x1024
+ all squares start at 2, clump 0.10: bonus worth 140 | top win 0.0% | winning drops 5.6, most 18 | highest square: middle x16, 1 in 10 x32, 1 in 100 x128
+ all squares start at 2, clump 0.16: bonus worth 368 | top win 0.0% | winning drops 8.3, most 22 | highest square: middle x32, 1 in 10 x128, 1 in 100 x512
+ all squares start at 2, clump 0.20: bonus worth 750 | top win 0.0% | winning drops 10.3, most 24 | highest square: middle x64, 1 in 10 x256, 1 in 100 x1024
+ all squares start at 2, clump 0.25: bonus worth 2,075 | top win 0.3% | winning drops 13.2, most 30 | highest square: middle x128, 1 in 10 x512, 1 in 100 x1024
+ all squares start at 8, clump 0.20: bonus worth 2,903 | top win 0.4% | winning drops 10.3, most 24 | highest square: middle x256, 1 in 10 x1024, 1 in 100 x1024

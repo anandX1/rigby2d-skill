@@ -1,0 +1,331 @@
+{
+ "id": "mirror-image-gaming__drop-the-boss",
+ "name": "Drop The Boss",
+ "studio": "mirror-image-gaming",
+ "released": "2025-06-26",
+ "theme": "a politician falls from a plane",
+ "tone": "rude political joke",
+ "premise": "A boss falls out of a plane, collects hats and coins, and the landing place decides.",
+ "style": null,
+ "advantages": [
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Stake X post 7 Jul 2025 and a $1,000 leaderboard; small",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/Stake/status/1942083537274101864"
+  },
+  {
+   "type": "timing",
+   "status": "OPINION",
+   "detail": "US politics in the news",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "uses a real person",
+   "status": "SOURCE",
+   "detail": "Caricature of a real politician. We never do this.",
+   "source": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 10040,
+  "players_all": 316363,
+  "bets": 844188,
+  "turnover": 1740721,
+  "days_per_player_adj": 1.24,
+  "hold": 0.76,
+  "date": "2026-12-23",
+  "best_month": 71667,
+  "players_by_month": [
+   46951,
+   58602,
+   55591,
+   71667,
+   44993,
+   52626,
+   39691,
+   39199,
+   22391,
+   16138,
+   13512,
+   13435,
+   12108,
+   10505,
+   7788
+  ],
+  "note": "Best month 71,667; 10,505 in November 2026 (15%)."
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": "one falling body, no reels",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.96,
+   "max": 5148.0,
+   "guarantees": null,
+   "max_one_in": 11600000,
+   "above_price": 0.141
+  },
+  {
+   "name": "Ante bet",
+   "price": 5.0,
+   "rtp": 0.96,
+   "max": 5148.0,
+   "guarantees": "no accident at the start",
+   "max_one_in": 48900000,
+   "above_price": 0.186
+  },
+  {
+   "name": "Chaos",
+   "price": 100.0,
+   "rtp": 0.96,
+   "max": 5419.0,
+   "guarantees": "clouds become satellites",
+   "max_one_in": 525000,
+   "above_price": 0.373
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Pickups",
+   "rule": "A hat adds 0.2x, a coin 2x, each flip 0.1x."
+  },
+  {
+   "name": "Storm cloud",
+   "rule": "Halves the prize so far."
+  },
+  {
+   "name": "Engine and eagle",
+   "rule": "End the round at nothing."
+  },
+  {
+   "name": "Landing",
+   "rule": "Truck x5, tower x50, golden tee x100, second best friend squares the number, white house adds 5,000x."
+  },
+  {
+   "name": "K-Hole",
+   "rule": "A trip to Mars with a random x1 to x11."
+  }
+ ],
+ "act": {
+  "one_sentence": "A boss falls and the place he lands on decides.",
+  "trigger": "the bet",
+  "changes": "his path and his landing",
+  "number": "a pile of small adds that the landing multiplies",
+  "cap": "5,147.75x"
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.7,
+  "below_price": 0.159,
+  "above_price": 0.141,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 8.8
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "burst-study",
+   "what": "Our study of burst and instant games",
+   "path": "docs/research/sink-or-roll-maths/07-burst-instant.md",
+   "date": "2026-12-06",
+   "label": "SOURCE",
+   "fields": [
+    "specials",
+    "act",
+    "board",
+    "modes"
+   ]
+  },
+  {
+   "id": "burst-templates",
+   "what": "Measured ranges of the top burst games",
+   "path": "studio/library/maths/atlas/BURST-TEMPLATES.md",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "maths"
+   ]
+  },
+  {
+   "id": "audit",
+   "what": "Our audit of unfair help",
+   "path": "docs/research/dark-comedy/13-ADVANTAGE-AUDIT.md",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "stats"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Motion and sound not measured.",
+  "Motion, sound and timing not measured.",
+  "Built in Cocos Creator, about 4.7 MB to open (slot-2/10)."
+ ],
+ "set": "first",
+ "not_applicable": [
+  "board.cols",
+  "board.rows",
+  "board.lines",
+  "symbols",
+  "paytable",
+  "bonuses"
+ ],
+ "audit": {
+  "fairness": 2,
+  "reasons": "campaign; event timing",
+  "usable_for": "All lessons, with the noted caution",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ },
+ "notes": "It makes fun of a real politician, which we never do."
+}

@@ -1,0 +1,364 @@
+{
+ "id": "twist__51-apocalypse",
+ "name": "Apocalypse",
+ "studio": "twist",
+ "released": "2026-12-02",
+ "theme": "Aztec end of the world",
+ "tone": "grim, epic",
+ "premise": "A huge wild walks across the reels toward the end of days.",
+ "style": "flat cartoon",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Easygo's first in-house studio; part of the Juice spin-off since 9 Sep 2026",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #5 by turnover the month before release (best ever before: #3)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 43554,
+  "players_all": 43554,
+  "bets": 4179964,
+  "turnover": 5520740,
+  "days_per_player_adj": 1.18,
+  "hold": 0.23,
+  "date": "2026-12-23",
+  "best_month": 43554,
+  "players_by_month": [
+   43554
+  ]
+ },
+ "board": {
+  "cols": 6,
+  "rows": 4,
+  "win_type": "ways or lines; not saved exactly",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 2000000,
+   "no_win": 0.8849,
+   "above_price": 0.0805
+  },
+  {
+   "name": "ante",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 666667,
+   "no_win": 0.8746,
+   "above_price": 0.0458
+  },
+  {
+   "name": "max",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 21,
+   "no_win": 0.9516,
+   "above_price": 0.0483
+  },
+  {
+   "name": "bonus",
+   "price": 200,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 10000,
+   "no_win": 0.0,
+   "above_price": 0.3039
+  },
+  {
+   "name": "super-bonus",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 4000,
+   "no_win": 0.0,
+   "above_price": 0.3174
+  },
+  {
+   "name": "epic-bonus",
+   "price": 1500,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 1333,
+   "no_win": 0.0,
+   "above_price": 0.3562
+  },
+  {
+   "name": "mystery-bonus",
+   "price": 300,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 6667,
+   "no_win": 0.4997,
+   "above_price": 0.2243
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Marching wild",
+   "rule": "Covers all four rows, walks one reel left each spin and doubles when it helps a win, up to x1,024."
+  },
+  {
+   "name": "Base wild",
+   "rule": "Can cover up to 3 reels with x2 to x1,024."
+  },
+  {
+   "name": "Collected scatters",
+   "rule": "Every 3 give a re-spin with a wider wild: 2, 3, 4 or 5 reels."
+  }
+ ],
+ "act": {
+  "one_sentence": "A giant wild walks across the board and doubles with every win.",
+  "trigger": "a win through the wild",
+  "changes": "it moves one reel and its number doubles",
+  "number": "x1 to x1,024",
+  "cap": "x1,024"
+ },
+ "bonuses": [
+  {
+   "name": "Free spins",
+   "trigger": "3 scatters",
+   "spins": "at least 6",
+   "rule": "Ends when the wild has walked off the left edge.",
+   "retrigger": "scatters are collected for re-spins"
+  },
+  {
+   "name": "Super",
+   "trigger": "4 scatters",
+   "spins": null,
+   "rule": "Starts at x8.",
+   "retrigger": null
+  },
+  {
+   "name": "Epic",
+   "trigger": "5 scatters",
+   "spins": null,
+   "rule": "Starts at x8 with many more scatters.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.8849,
+  "below_price": 0.0346,
+  "above_price": 0.0805,
+  "median_win": null,
+  "odds": {
+   "2": 0.05706,
+   "5": 0.02053,
+   "10": 0.00719,
+   "50": 0.003,
+   "100": 0.002219,
+   "1000": 8.9e-06
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 193.4,
+  "bonus_median": null,
+  "sd": 21.3,
+  "median_win_band": [
+   1,
+   2
+  ],
+  "bonus_median_band": [
+   50,
+   100
+  ],
+  "bonus_measured_on": "bonus at 200x"
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": 1.1
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "rules",
+   "what": "The game's own rules text (saved)",
+   "path": "studio/library/ideas/data/rules/51-apocalypse.txt",
+   "date": "2026-12-17",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "act",
+    "modes"
+   ]
+  },
+  {
+   "id": "gullet-study",
+   "what": "Our study of dark painted games",
+   "path": "docs/research/gullet/STUDY.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "screen",
+    "symbols",
+    "board",
+    "specials"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Sound not measured."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "flat cartoon",
+  "big_face": "yes",
+  "cast": "one character",
+  "dominant_colour": "red",
+  "main_mechanic": "bigwild"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

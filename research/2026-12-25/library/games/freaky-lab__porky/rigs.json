@@ -1,0 +1,923 @@
+{
+ "game": "freaky-lab__porky",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "bonus-spines_creepySpins_creepySpins.json",
+   "bones": 20,
+   "pieces": 32,
+   "springs": 0,
+   "anims": [
+    [
+     "IN",
+     0.83,
+     20
+    ],
+    [
+     "LOOP",
+     1.67,
+     20
+    ],
+    [
+     "OUT",
+     0.87,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "bonus-spines_deepCut_deepCut.json",
+   "bones": 21,
+   "pieces": 28,
+   "springs": 0,
+   "anims": [
+    [
+     "IN",
+     0.83,
+     21
+    ],
+    [
+     "LOOP",
+     1.67,
+     20
+    ],
+    [
+     "OUT",
+     0.83,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "bonus-spines_degenChance_degenChance.json",
+   "bones": 26,
+   "pieces": 39,
+   "springs": 0,
+   "anims": [
+    [
+     "IN",
+     0.83,
+     26
+    ],
+    [
+     "LOOP",
+     1.67,
+     26
+    ],
+    [
+     "OUT",
+     0.87,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "bonus-spines_finalChop_finalChop.json",
+   "bones": 35,
+   "pieces": 44,
+   "springs": 0,
+   "anims": [
+    [
+     "IN",
+     0.83,
+     26
+    ],
+    [
+     "LOOP",
+     1.67,
+     30
+    ],
+    [
+     "OUT",
+     0.87,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "cooler-spines_A_A.json",
+   "bones": 3,
+   "pieces": 4,
+   "springs": 0,
+   "anims": [
+    [
+     "ACTIVE",
+     0.83,
+     1
+    ],
+    [
+     "LOOP",
+     1.67,
+     1
+    ],
+    [
+     "STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "cooler-spines_M_M.json",
+   "bones": 3,
+   "pieces": 4,
+   "springs": 0,
+   "anims": [
+    [
+     "ACTIVE",
+     0.83,
+     1
+    ],
+    [
+     "LOOP",
+     1.67,
+     1
+    ],
+    [
+     "STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "cooler-spines_T1_T1.json",
+   "bones": 12,
+   "pieces": 19,
+   "springs": 0,
+   "anims": [
+    [
+     "ACTIVE",
+     0.83,
+     10
+    ],
+    [
+     "STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "cooler-spines_T2_T2.json",
+   "bones": 3,
+   "pieces": 3,
+   "springs": 0,
+   "anims": [
+    [
+     "ACTIVE",
+     0.83,
+     2
+    ],
+    [
+     "STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "cooler-spines_T4_T4.json",
+   "bones": 3,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "ACTIVE",
+     0.83,
+     2
+    ],
+    [
+     "STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "cooler-spines_T5_T5.json",
+   "bones": 3,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "ACTIVE",
+     0.83,
+     2
+    ],
+    [
+     "STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "cooler-spines_X_X.json",
+   "bones": 3,
+   "pieces": 4,
+   "springs": 0,
+   "anims": [
+    [
+     "ACTIVE",
+     0.83,
+     1
+    ],
+    [
+     "LOOP",
+     1.67,
+     1
+    ],
+    [
+     "STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "cooler-spines_clap_clap.json",
+   "bones": 4,
+   "pieces": 3,
+   "springs": 0,
+   "anims": [
+    [
+     "CLOSED",
+     1,
+     1
+    ],
+    [
+     "LOOP",
+     1.67,
+     2
+    ],
+    [
+     "OPEN",
+     0.67,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "cooler-spines_front_front.json",
+   "bones": 3,
+   "pieces": 4,
+   "springs": 0,
+   "anims": [
+    [
+     "CLOSED",
+     1,
+     1
+    ],
+    [
+     "LOOP",
+     1.67,
+     1
+    ],
+    [
+     "OPEN",
+     0.67,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "scene-spines_anticipation_anticipation.skel",
+   "bones": 3,
+   "pieces": 4,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     0.83,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "scene-spines_bloodTransition_bloodTransition.skel",
+   "bones": 2,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "BLOOD TRANSITION",
+     2.83,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "scene-spines_boiler_boiler.skel",
+   "bones": 10,
+   "pieces": 26,
+   "springs": 0,
+   "anims": [
+    [
+     "BOILER EXPLOSION",
+     0.68,
+     9
+    ],
+    [
+     "BOILER EXPLOSION OUT",
+     0.67,
+     1
+    ],
+    [
+     "BOILER EXPLOSION STATIC",
+     0,
+     0
+    ],
+    [
+     "BOILER  IN",
+     0.67,
+     2
+    ],
+    [
+     "BOILER STAGE 0",
+     0,
+     1
+    ],
+    [
+     "BOILER STAGE 0-1",
+     0.5,
+     2
+    ],
+    [
+     "BOILER STAGE 1",
+     1.67,
+     1
+    ],
+    [
+     "BOILER STAGE 1-2",
+     0.5,
+     2
+    ],
+    [
+     "BOILER STAGE 2",
+     1.67,
+     1
+    ],
+    [
+     "BOILER STAGE 2-3",
+     0.5,
+     2
+    ],
+    [
+     "BOILER STAGE 3",
+     1.67,
+     1
+    ],
+    [
+     "BOILER STAGE 3-4",
+     0.5,
+     2
+    ],
+    [
+     "BOILER STAGE 4",
+     1.67,
+     1
+    ],
+    [
+     "BOILER STAGE 4-5",
+     0.5,
+     2
+    ],
+    [
+     "BOILER STAGE 5",
+     1.67,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "scene-spines_pig_pig.skel",
+   "bones": 54,
+   "pieces": 29,
+   "springs": 0,
+   "anims": [
+    [
+     "IDLE",
+     1.67,
+     18
+    ],
+    [
+     "IDLE BLOOD",
+     1.67,
+     18
+    ],
+    [
+     "IDLE WITHOUT KNIFE",
+     1.67,
+     19
+    ],
+    [
+     "JUMP",
+     0.5,
+     22
+    ],
+    [
+     "KNIFE THROW",
+     1.4,
+     13
+    ],
+    [
+     "SHOW CLEAVER",
+     1.67,
+     18
+    ],
+    [
+     "SHOW CLEAVER BLOOD",
+     1.67,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_G_G.skel",
+   "bones": 4,
+   "pieces": 9,
+   "springs": 0,
+   "anims": [
+    [
+     "GRINDER ACTIVE",
+     1,
+     3
+    ],
+    [
+     "GRINDER STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_H1_H1.skel",
+   "bones": 5,
+   "pieces": 7,
+   "springs": 0,
+   "anims": [
+    [
+     "TEETH ACTIVE",
+     1,
+     4
+    ],
+    [
+     "TEETH STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_H2_H2.skel",
+   "bones": 6,
+   "pieces": 4,
+   "springs": 0,
+   "anims": [
+    [
+     "EYE ACTIVE",
+     1,
+     5
+    ],
+    [
+     "EYE STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_H3_H3.skel",
+   "bones": 4,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "HEART ACTIVE",
+     1,
+     3
+    ],
+    [
+     "HEART STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_H4_H4.skel",
+   "bones": 4,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "BRAIN ACTIVE",
+     1,
+     3
+    ],
+    [
+     "BRAIN STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_H5_H5.skel",
+   "bones": 25,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "INTESTINE ACTIVE",
+     1,
+     24
+    ],
+    [
+     "INTESTINE STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_L1_L1.skel",
+   "bones": 3,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "CLEAVER ACTIVE",
+     1,
+     2
+    ],
+    [
+     "CLEAVER STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_L2_L2.skel",
+   "bones": 3,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "HOOK ACTIVE",
+     1,
+     2
+    ],
+    [
+     "HOOK STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_L3_L3.skel",
+   "bones": 6,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "CHAIN ACTIVE",
+     1,
+     5
+    ],
+    [
+     "CHAIN STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_L4_L4.skel",
+   "bones": 2,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "WOODBOARD ACTIVE",
+     1,
+     1
+    ],
+    [
+     "WOODBOARD STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_L5_L5.skel",
+   "bones": 5,
+   "pieces": 6,
+   "springs": 0,
+   "anims": [
+    [
+     "BUCKET ACTIVE",
+     1,
+     3
+    ],
+    [
+     "BUCKET STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_OG_OG.skel",
+   "bones": 8,
+   "pieces": 16,
+   "springs": 0,
+   "anims": [
+    [
+     "ORDERGOLD ACTIVE",
+     1,
+     7
+    ],
+    [
+     "ORDERGOLD STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_O_O.skel",
+   "bones": 4,
+   "pieces": 10,
+   "springs": 0,
+   "anims": [
+    [
+     "ORDER ACTIVE",
+     1,
+     3
+    ],
+    [
+     "ORDER STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_S_S.skel",
+   "bones": 6,
+   "pieces": 15,
+   "springs": 0,
+   "anims": [
+    [
+     "FREESPIN ACTIVE",
+     1,
+     2
+    ],
+    [
+     "FREESPIN ACTIVE GOLD",
+     1,
+     5
+    ],
+    [
+     "FREESPIN RED TO GOLD",
+     1,
+     5
+    ],
+    [
+     "FREESPIN STATIC",
+     0,
+     0
+    ],
+    [
+     "FREESPIN STATIC GOLD",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_W_W.skel",
+   "bones": 16,
+   "pieces": 14,
+   "springs": 0,
+   "anims": [
+    [
+     "ACTIVE",
+     0.83,
+     13
+    ],
+    [
+     "LOOP",
+     1.33,
+     13
+    ],
+    [
+     "STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_bloodStream_bloodStream.skel",
+   "bones": 2,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "BLOODSTREAM ACTIVE",
+     0.5,
+     1
+    ],
+    [
+     "BLOODSTREAM OUT",
+     0.17,
+     0
+    ],
+    [
+     "BLOODSTREAM STATIC",
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_pigKiller_pigKiller.skel",
+   "bones": 12,
+   "pieces": 21,
+   "springs": 0,
+   "anims": [
+    [
+     "ACTIVE GREEN",
+     0.83,
+     4
+    ],
+    [
+     "ACTIVE RED",
+     0.83,
+     4
+    ],
+    [
+     "IDLE",
+     2,
+     6
+    ],
+    [
+     "PICK GREEN",
+     2.5,
+     10
+    ],
+    [
+     "PICK RED",
+     2.5,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "symbol-spines_wildSticky_wildSticky.skel",
+   "bones": 16,
+   "pieces": 15,
+   "springs": 0,
+   "anims": [
+    [
+     "ACTIVE",
+     0.83,
+     13
+    ],
+    [
+     "LOOP",
+     1.33,
+     13
+    ],
+    [
+     "STATIC",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "win-spines_big_big.json",
+   "bones": 19,
+   "pieces": 26,
+   "springs": 0,
+   "anims": [
+    [
+     "IN",
+     0.83,
+     19
+    ],
+    [
+     "LOOP",
+     1.67,
+     19
+    ],
+    [
+     "OUT",
+     0.83,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "win-spines_epic_epic.json",
+   "bones": 31,
+   "pieces": 39,
+   "springs": 0,
+   "anims": [
+    [
+     "IN",
+     0.83,
+     31
+    ],
+    [
+     "LOOP",
+     1.67,
+     31
+    ],
+    [
+     "OUT",
+     0.83,
+     27
+    ]
+   ]
+  },
+  {
+   "name": "win-spines_huge_huge.json",
+   "bones": 29,
+   "pieces": 37,
+   "springs": 0,
+   "anims": [
+    [
+     "IN",
+     0.83,
+     29
+    ],
+    [
+     "LOOP",
+     1.67,
+     29
+    ],
+    [
+     "OUT",
+     0.83,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "win-spines_max_max.json",
+   "bones": 33,
+   "pieces": 41,
+   "springs": 0,
+   "anims": [
+    [
+     "IN",
+     1,
+     33
+    ],
+    [
+     "LOOP",
+     1.67,
+     31
+    ],
+    [
+     "OUT",
+     0.83,
+     26
+    ]
+   ]
+  },
+  {
+   "name": "win-spines_total_total.skel",
+   "bones": 12,
+   "pieces": 9,
+   "springs": 0,
+   "anims": [
+    [
+     "TOTAL WIN IN",
+     1.27,
+     8
+    ],
+    [
+     "TOTAL WIN OUT",
+     1,
+     1
+    ],
+    [
+     "TOTAL WIN STATIC",
+     1.67,
+     1
+    ]
+   ]
+  }
+ ]
+}

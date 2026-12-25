@@ -1,0 +1,4 @@
+id,title,author,year,url,type,access_date,quality,sample_size,supports
+CO1,Dark comedy from modern life,our own study,2026,docs/research/dark-comedy/3-COMEDY.md,repo report,2026-12-25,B,81 situations scored,comic engines and situations
+CO2,Census of dark comedy and modern-life games,our own study,2026,docs/research/dark-comedy/1-ENGINE-CENSUS.md,repo report,2026-12-25,A,351 described games,which joke types drew players
+CO3,"Mr. Chuckles, Bun and Glutton build notes in the acts study",our own study,2026,docs/research/dark-comedy/4-ACTS.md,repo report,2026-12-25,B,30 moves,which acts we can animate

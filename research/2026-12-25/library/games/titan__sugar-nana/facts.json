@@ -1,0 +1,491 @@
+{
+ "id": "titan__sugar-nana",
+ "name": "Sugar Nana",
+ "studio": "titan",
+ "released": "2026-11-25",
+ "theme": "strict grandmother in a candy shop",
+ "tone": "funny",
+ "premise": null,
+ "style": "glossy cartoon",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Stake's own page: founded 2024 out of a partnership with Twist Gaming; ownership not published",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake.com/casino/group/titan-gaming"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #5 by turnover the month before release (best ever before: #1)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 68855,
+  "players_all": 68855,
+  "bets": 6953992,
+  "turnover": 10710710,
+  "days_per_player_adj": 1.32,
+  "hold": 0.13,
+  "date": "2026-12-23",
+  "best_month": 49031,
+  "players_by_month": [
+   28894,
+   49031
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": "clusters on a grid with multipliers, winners fall away",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 6836468,
+   "no_win": 0.8649,
+   "above_price": 0.0616
+  },
+  {
+   "name": "ante",
+   "price": 2,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 2159576,
+   "no_win": 0.8591,
+   "above_price": 0.0453
+  },
+  {
+   "name": "ante2",
+   "price": 4,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 723784,
+   "no_win": 0.8588,
+   "above_price": 0.034
+  },
+  {
+   "name": "ante3",
+   "price": 12,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 143011,
+   "no_win": 0.8588,
+   "above_price": 0.0181
+  },
+  {
+   "name": "scatter_spin",
+   "price": 50,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 53707,
+   "no_win": 0.7269,
+   "above_price": 0.1514
+  },
+  {
+   "name": "special_spin",
+   "price": 750,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 3856,
+   "no_win": 0.1975,
+   "above_price": 0.1657
+  },
+  {
+   "name": "bonus1",
+   "price": 100,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 44961,
+   "no_win": 0.0,
+   "above_price": 0.1889
+  },
+  {
+   "name": "bonus2",
+   "price": 250,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 14567,
+   "no_win": 0.0,
+   "above_price": 0.2092
+  },
+  {
+   "name": "bonus3",
+   "price": 1000,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 1708,
+   "no_win": 0.0,
+   "above_price": 0.2193
+  },
+  {
+   "name": "bonus1Battle",
+   "price": 100,
+   "rtp": 0.9601,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 666667,
+   "no_win": 0.5,
+   "above_price": 0.2936
+  },
+  {
+   "name": "bonus2Battle",
+   "price": 250,
+   "rtp": 0.9601,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 266667,
+   "no_win": 0.5,
+   "above_price": 0.2676
+  },
+  {
+   "name": "bonus3Battle",
+   "price": 1000,
+   "rtp": 0.9601,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 66667,
+   "no_win": 0.5,
+   "above_price": 0.3174
+  },
+  {
+   "name": "bonus_mystery",
+   "price": 750,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 1946,
+   "no_win": 0.5,
+   "above_price": 0.1784
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Candy bombs",
+   "rule": "Three sizes; they explode and leave a multiplier on the square."
+  },
+  {
+   "name": "Grid multipliers",
+   "rule": "Count for every win that covers them."
+  },
+  {
+   "name": "Multiplier increase",
+   "rule": "A symbol that raises every multiplier on the board."
+  },
+  {
+   "name": "Collector",
+   "rule": "Pulls symbols in and turns into them."
+  },
+  {
+   "name": "Billy",
+   "rule": "A side bet duel of two boards: the larger total takes both."
+  }
+ ],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [
+  {
+   "name": "Sweet Rush",
+   "trigger": "3 Bonus symbols",
+   "spins": "10",
+   "rule": "At least 1 multiplier at the start.",
+   "retrigger": null
+  },
+  {
+   "name": "Sugar Boom",
+   "trigger": "4 Bonus symbols",
+   "spins": "10",
+   "rule": "At least 2 multipliers.",
+   "retrigger": null
+  },
+  {
+   "name": "Nana's Bonanza",
+   "trigger": "5 Bonus symbols",
+   "spins": "10",
+   "rule": "At least 2, one of them x10.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.8649,
+  "below_price": 0.0735,
+  "above_price": 0.0616,
+  "median_win": null,
+  "odds": {
+   "2": 0.04253,
+   "5": 0.02471,
+   "10": 0.01317,
+   "50": 0.00278,
+   "100": 0.001064,
+   "1000": 5.65e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 39.2,
+  "median_win_band": [
+   1,
+   2
+  ]
+ },
+ "wins": [
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 3.5,
+   "beats": "in 1 s, hold 2 s, out 0.5 s"
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 3.84,
+   "beats": "in 1.67 s, hold 1.67 s, out 0.5 s"
+  },
+  {
+   "tier": "epic",
+   "from_x": null,
+   "seconds": 3.16,
+   "beats": "in 1.33 s, hold 1.33 s, out 0.5 s"
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 2.83,
+   "beats": "in 1 s, hold 1.33 s, out 0.5 s"
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "grandmother, half body",
+  "pieces": 56,
+  "bones": 131,
+  "meshes": null,
+  "springs": 0,
+  "animations": [
+   {
+    "name": "activate1_1",
+    "seconds": 2,
+    "trigger": null
+   },
+   {
+    "name": "activate1_2",
+    "seconds": 1.5,
+    "trigger": null
+   },
+   {
+    "name": "activate1_3",
+    "seconds": 3.17,
+    "trigger": null
+   },
+   {
+    "name": "activate2_1",
+    "seconds": 2,
+    "trigger": null
+   },
+   {
+    "name": "activate2_2",
+    "seconds": 1.5,
+    "trigger": null
+   },
+   {
+    "name": "activate2_3",
+    "seconds": 3.17,
+    "trigger": null
+   },
+   {
+    "name": "idle1",
+    "seconds": 3.33,
+    "trigger": null
+   },
+   {
+    "name": "idle2",
+    "seconds": 3.33,
+    "trigger": null
+   }
+  ],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "rules",
+   "what": "The game's own rules text (saved)",
+   "path": "studio/library/ideas/data/rules/sugar-nana.txt",
+   "date": "2026-12-17",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "act",
+    "modes"
+   ]
+  },
+  {
+   "id": "spine-study",
+   "what": "Our Spine, lazy-mascot and pose studies",
+   "path": "studio/library/mascot/SPINE-STUDY.md",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "mascot"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Board size not saved.",
+  "Sound not measured, but the rules file lists what each sound is for."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "glossy cartoon",
+  "big_face": "yes",
+  "cast": "one character",
+  "dominant_colour": "pink",
+  "main_mechanic": "squares"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

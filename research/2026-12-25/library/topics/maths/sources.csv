@@ -1,0 +1,4 @@
+id,title,author,year,url,type,access_date,quality,sample_size,supports
+MA1,"What wins, from the numbers",our own study,2026,studio/library/maths/atlas/WHAT-WINS.md,repo report,2026-12-17,A,"796 games, 98 full payout tables","odds, menus and links with players"
+MA2,Burst templates,our own study,2026,studio/library/maths/atlas/BURST-TEMPLATES.md,repo report,2026-12-21,A,18 burst games,"payout shapes of drop, ride, throw and ball games"
+MA3,Math verification,Engine,2026,https://studio.engine.io/docs/approval-guidelines/math-verification,official rules,2026-12-25,A,,"return, spread and top-prize limits"

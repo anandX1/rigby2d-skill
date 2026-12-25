@@ -1,0 +1,339 @@
+{
+ "id": "paperclip__minedrop-2",
+ "name": "Minedrop 2",
+ "studio": "paperclip",
+ "released": "2026-07-27",
+ "theme": "blocky mining",
+ "tone": "cheerful",
+ "premise": null,
+ "style": "pixel/retro",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Listed under \"Easygo Games\" (Easygo runs Stake); ownership share not published",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Weekly raffles (own Engine profile)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/publishers/paperclip?range=30d"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #2 by turnover the month before release (best ever before: #1); sequel to Minedrop",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 34731,
+  "players_all": 233521,
+  "bets": 3851668,
+  "turnover": 10513245,
+  "days_per_player_adj": 1.26,
+  "hold": 0.81,
+  "date": "2026-12-23",
+  "best_month": 122646,
+  "players_by_month": [
+   31685,
+   122646,
+   48018,
+   48764,
+   43845,
+   26985
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 3,
+  "win_type": "pickaxes break blocks in five columns, six deep; broken blocks pay",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "BASE",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 4000000,
+   "no_win": 0.8076,
+   "above_price": 0.0574
+  },
+  {
+   "name": "ANTE",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 1798561,
+   "no_win": 0.8129,
+   "above_price": 0.0513
+  },
+  {
+   "name": "SUPERANTE",
+   "price": 6,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 599880,
+   "no_win": 0.8281,
+   "above_price": 0.0443
+  },
+  {
+   "name": "SPECIAL",
+   "price": 250,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 8000,
+   "no_win": 0.0,
+   "above_price": 0.2944
+  },
+  {
+   "name": "SPECIALX",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 450,
+   "no_win": 0.0,
+   "above_price": 0.2585
+  },
+  {
+   "name": "BONUS",
+   "price": 100,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 20000,
+   "no_win": 0.0,
+   "above_price": 0.231
+  },
+  {
+   "name": "SUPER",
+   "price": 300,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 12000,
+   "no_win": 0.0,
+   "above_price": 0.193
+  },
+  {
+   "name": "MYSTERY",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 990,
+   "no_win": 0.5,
+   "above_price": 0.1764
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Chest",
+   "rule": "Breaking a whole column opens its chest with a multiplier."
+  },
+  {
+   "name": "Tools",
+   "rule": "Wood, stone, iron and diamond pickaxes and TNT."
+  }
+ ],
+ "act": {
+  "one_sentence": "Pickaxes fall and break blocks until a chest is free.",
+  "trigger": "tools drop on the columns",
+  "changes": "blocks disappear",
+  "number": "chest multipliers",
+  "cap": "50,000x a round"
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.8076,
+  "below_price": 0.135,
+  "above_price": 0.0574,
+  "median_win": null,
+  "odds": {
+   "2": 0.03635,
+   "5": 0.01601,
+   "10": 0.00812,
+   "50": 0.00204,
+   "100": 0.001216,
+   "1000": 7.91e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 96.7,
+  "bonus_median": null,
+  "sd": 57.5,
+  "median_win_band": [
+   0.25,
+   0.5
+  ],
+  "bonus_median_band": [
+   25,
+   50
+  ],
+  "bonus_measured_on": "BONUS at 100x"
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "none known",
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "engine-top",
+   "what": "Our deep dive into the top Engine games",
+   "path": "docs/research/sink-or-roll-maths/06-stake-engine-top.md",
+   "date": "2026-12-06",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "act"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Motion, screen and sound not joined yet; a sound map exists in slot-2/11."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "pixel/retro",
+  "big_face": "no",
+  "cast": "no character",
+  "dominant_colour": "purple",
+  "main_mechanic": "instant"
+ },
+ "sequel_of": "Minedrop",
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

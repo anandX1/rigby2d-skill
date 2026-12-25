@@ -1,0 +1,8 @@
+id,claim,number,source_ids,label,confidence,limits
+COC1,"The four best engines for us: one more fits, a small slip gets worse, the shameless taker, calm in catastrophe.",,CO1,OPINION,medium,One person's scoring.
+COC2,A joke where somebody does something works better in games than a joke where something happens to them.,,CO1,OPINION,low,Hand-picked list on different platforms.
+COC3,An everyday theme alone brought few players on Engine; the big one has a physical act.,"316,363 players ever",CO1,MEASURED,medium,Drop the Boss also had a push by Stake.
+COC4,"A craze can collapse in about 15 months, so a yearly meme is a bad base for a game.",15 months,CO1,SOURCE,medium,"One clear case, blind-box toys."
+COC5,An old person as hero gives nothing extra by itself.,rank 55 of 100,CO2,MEASURED,medium,30 games with a granny or grandpa word.
+COC6,A joke keeps for 500 spins if the act stays short and the same while its target and the size of the answer change.,,CO1,OPINION,low,Not tested.
+COC7,"Leave alone: job themes, debt, diets, injections, funerals, forms and waiting rooms.",,CO1,OPINION,medium,"Job themes had 0 of 30 games over 10,000 players."

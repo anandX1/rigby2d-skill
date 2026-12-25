@@ -1,0 +1,962 @@
+{
+ "game": "titan__sugar-nana",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "common_spine_anticipation.skel",
+   "bones": 3,
+   "pieces": 7,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     0.77,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_background_0.skel",
+   "bones": 21,
+   "pieces": 19,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     134,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_background_1.skel",
+   "bones": 24,
+   "pieces": 22,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     132.33,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_background_sb.skel",
+   "bones": 21,
+   "pieces": 19,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     138.57,
+     13
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_billy.skel",
+   "bones": 95,
+   "pieces": 140,
+   "springs": 0,
+   "anims": [
+    [
+     "badge_angry",
+     2.13,
+     17
+    ],
+    [
+     "badge_idle",
+     2,
+     6
+    ],
+    [
+     "badge_laughing",
+     1.8,
+     14
+    ],
+    [
+     "idle_happy",
+     2,
+     19
+    ],
+    [
+     "idle_sad",
+     2,
+     47
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "in_happy",
+     1,
+     24
+    ],
+    [
+     "in_sad",
+     1,
+     31
+    ],
+    [
+     "lose_end",
+     0.83,
+     51
+    ],
+    [
+     "lose_loop",
+     2,
+     50
+    ],
+    [
+     "lose_start",
+     1.17,
+     57
+    ],
+    [
+     "out_in_badge_happy",
+     0.5,
+     11
+    ],
+    [
+     "out_in_badge_sad",
+     0.5,
+     18
+    ],
+    [
+     "win_end",
+     0.5,
+     24
+    ],
+    [
+     "win_loop",
+     1,
+     25
+    ],
+    [
+     "win_start",
+     0.5,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_character.skel",
+   "bones": 131,
+   "pieces": 56,
+   "springs": 0,
+   "anims": [
+    [
+     "activate1_1",
+     2,
+     66
+    ],
+    [
+     "activate1_2",
+     1.5,
+     78
+    ],
+    [
+     "activate1_3",
+     3.17,
+     76
+    ],
+    [
+     "activate2_1",
+     2,
+     66
+    ],
+    [
+     "activate2_2",
+     1.5,
+     78
+    ],
+    [
+     "activate2_3",
+     3.17,
+     76
+    ],
+    [
+     "idle1",
+     3.33,
+     54
+    ],
+    [
+     "idle2",
+     3.33,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_reel_frame.skel",
+   "bones": 4,
+   "pieces": 3,
+   "springs": 0,
+   "anims": [
+    [
+     "base_landscape",
+     0,
+     0
+    ],
+    [
+     "base_portret",
+     0,
+     0
+    ],
+    [
+     "battle_landscape",
+     0,
+     0
+    ],
+    [
+     "battle_portret",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-BS.skel",
+   "bones": 77,
+   "pieces": 207,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     1,
+     29
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0.5,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-C.skel",
+   "bones": 7,
+   "pieces": 7,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     1,
+     3
+    ],
+    [
+     "idle",
+     2,
+     2
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0.87,
+     2
+    ],
+    [
+     "transform",
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-CB1.skel",
+   "bones": 10,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     1.13,
+     8
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-CB2.skel",
+   "bones": 10,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     1.13,
+     8
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-CB3.skel",
+   "bones": 10,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     1.13,
+     8
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-CBH1.skel",
+   "bones": 6,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.77,
+     1
+    ],
+    [
+     "idleHighlight",
+     2,
+     3
+    ],
+    [
+     "init",
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-CBH2.skel",
+   "bones": 6,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.77,
+     1
+    ],
+    [
+     "idleHighlight",
+     2,
+     3
+    ],
+    [
+     "init",
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-CBH3.skel",
+   "bones": 6,
+   "pieces": 5,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.77,
+     1
+    ],
+    [
+     "idleHighlight",
+     2,
+     3
+    ],
+    [
+     "init",
+     0,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-H1.skel",
+   "bones": 34,
+   "pieces": 13,
+   "springs": 18,
+   "anims": [
+    [
+     "activate",
+     0.83,
+     6
+    ],
+    [
+     "destroy",
+     0.5,
+     9
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-H2.skel",
+   "bones": 27,
+   "pieces": 15,
+   "springs": 12,
+   "anims": [
+    [
+     "activate",
+     0.83,
+     10
+    ],
+    [
+     "destroy",
+     0.5,
+     8
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-H3.skel",
+   "bones": 29,
+   "pieces": 35,
+   "springs": 7,
+   "anims": [
+    [
+     "activate",
+     0.83,
+     12
+    ],
+    [
+     "destroy",
+     0.5,
+     8
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-H4.skel",
+   "bones": 40,
+   "pieces": 18,
+   "springs": 6,
+   "anims": [
+    [
+     "activate",
+     0.83,
+     28
+    ],
+    [
+     "destroy",
+     0.5,
+     9
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-L1.skel",
+   "bones": 9,
+   "pieces": 7,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.83,
+     1
+    ],
+    [
+     "destroy",
+     0.5,
+     4
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-L2.skel",
+   "bones": 9,
+   "pieces": 7,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.83,
+     1
+    ],
+    [
+     "destroy",
+     0.5,
+     4
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-L3.skel",
+   "bones": 9,
+   "pieces": 7,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.83,
+     1
+    ],
+    [
+     "destroy",
+     0.5,
+     4
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-L4.skel",
+   "bones": 9,
+   "pieces": 7,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.83,
+     1
+    ],
+    [
+     "destroy",
+     0.5,
+     4
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-L5.skel",
+   "bones": 9,
+   "pieces": 7,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.83,
+     1
+    ],
+    [
+     "destroy",
+     0.5,
+     4
+    ],
+    [
+     "idle",
+     0,
+     0
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-MI.skel",
+   "bones": 5,
+   "pieces": 6,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.93,
+     2
+    ],
+    [
+     "destroy",
+     0.67,
+     1
+    ],
+    [
+     "idle",
+     2,
+     2
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0.87,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_symbol-S.skel",
+   "bones": 78,
+   "pieces": 30,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     1,
+     51
+    ],
+    [
+     "idle",
+     3,
+     13
+    ],
+    [
+     "init",
+     0,
+     0
+    ],
+    [
+     "spin",
+     0,
+     0
+    ],
+    [
+     "spinEnd",
+     0.67,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_transition.skel",
+   "bones": 10,
+   "pieces": 9,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     2,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "common_spine_win_popups.skel",
+   "bones": 58,
+   "pieces": 60,
+   "springs": 0,
+   "anims": [
+    [
+     "big_in",
+     1,
+     46
+    ],
+    [
+     "big_loop",
+     2,
+     44
+    ],
+    [
+     "big_out",
+     0.5,
+     50
+    ],
+    [
+     "epic_in",
+     1.33,
+     52
+    ],
+    [
+     "epic_loop",
+     1.33,
+     47
+    ],
+    [
+     "epic_out",
+     0.5,
+     52
+    ],
+    [
+     "max_in",
+     1,
+     47
+    ],
+    [
+     "max_loop",
+     1.33,
+     44
+    ],
+    [
+     "max_out",
+     0.5,
+     49
+    ],
+    [
+     "mega_in",
+     1.67,
+     50
+    ],
+    [
+     "mega_loop",
+     1.67,
+     46
+    ],
+    [
+     "mega_out",
+     0.5,
+     50
+    ],
+    [
+     "tw_loop",
+     2,
+     46
+    ]
+   ]
+  }
+ ]
+}

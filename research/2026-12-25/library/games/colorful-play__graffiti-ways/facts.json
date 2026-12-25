@@ -1,0 +1,296 @@
+{
+ "id": "colorful-play__graffiti-ways",
+ "name": "Graffiti Ways",
+ "studio": "colorful-play",
+ "released": "2026-06-13",
+ "theme": "street graffiti and a cop",
+ "tone": "cheeky",
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Studio announced a partnership with Trainwreckstv, 16 May 2026",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/Colorful_Play/status/2055634893250441548"
+  },
+  {
+   "type": "unusual pattern",
+   "status": "MEASURED",
+   "detail": "few heavy bettors likely: avg bet $8.84; player jump 2026-12-11 x1.56, 2026-12-12 x1.64",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #4 by turnover the month before release (best ever before: #4)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 10741,
+  "players_all": 61848,
+  "bets": 2364831,
+  "turnover": 20912311,
+  "days_per_player_adj": 1.26,
+  "hold": 1.5,
+  "date": "2026-12-23",
+  "best_month": 25282,
+  "players_by_month": [
+   16774,
+   4530,
+   25282,
+   14001,
+   14486,
+   9090,
+   9447
+  ]
+ },
+ "board": {
+  "cols": 4,
+  "rows": 4,
+  "win_type": "ways, winners fall away",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.9611,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 2538063,
+   "no_win": 0.7513,
+   "above_price": 0.1077
+  },
+  {
+   "name": "extra_chance",
+   "price": 3,
+   "rtp": 0.9611,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 1534918,
+   "no_win": 0.7391,
+   "above_price": 0.073
+  },
+  {
+   "name": "feature_spin",
+   "price": 100,
+   "rtp": 0.9611,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 4626,
+   "no_win": 0.8347,
+   "above_price": 0.112
+  },
+  {
+   "name": "max_mode",
+   "price": 1000,
+   "rtp": 0.9611,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 26,
+   "no_win": 0.3959,
+   "above_price": 0.0384
+  },
+  {
+   "name": "regular_bonus",
+   "price": 100,
+   "rtp": 0.9611,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 8992,
+   "no_win": 0.0,
+   "above_price": 0.2714
+  },
+  {
+   "name": "super_bonus",
+   "price": 500,
+   "rtp": 0.9611,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 1991,
+   "no_win": 0.0,
+   "above_price": 0.2812
+  },
+  {
+   "name": "random_bonus",
+   "price": 500,
+   "rtp": 0.9612,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 614,
+   "no_win": 0.224,
+   "above_price": 0.17
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Wild W",
+   "rule": "Carries a multiplier; connections raise the number of ways."
+  }
+ ],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [
+  {
+   "name": "Three free-spin bonuses",
+   "trigger": "3 or 4 scatters",
+   "spins": null,
+   "rule": null,
+   "retrigger": null
+  },
+  {
+   "name": "Hidden bonus",
+   "trigger": "5 scatters",
+   "spins": null,
+   "rule": null,
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.7513,
+  "below_price": 0.141,
+  "above_price": 0.1077,
+  "median_win": null,
+  "odds": {
+   "2": 0.05097,
+   "5": 0.01756,
+   "10": 0.00682,
+   "50": 0.00283,
+   "100": 0.001304,
+   "1000": 2.84e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 33.1,
+  "median_win_band": [
+   0.5,
+   1
+  ]
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-card",
+   "what": "Our theme study card",
+   "path": "studio/library/slots/theme-study/cards/graffiti-ways.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "board",
+    "symbols",
+    "screen",
+    "mascot",
+    "wins",
+    "effects",
+    "sound",
+    "timing",
+    "specials",
+    "bonuses",
+    "paytable"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Only the opening screen was captured; the board and most symbols were not seen.",
+  "Motion and sound not measured."
+ ],
+ "set": "teardown",
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; unusual betting pattern; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

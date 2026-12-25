@@ -1,0 +1,90 @@
+id,claim,number,source_ids,label,confidence,limits
+C01,"Animation was marked down in all four failed reviews; sound once; reviewers gave tags, not reasons",animation 4 of 4; sound 1 of 4,S97,MEASURED,high,we cannot know which clip failed
+C02,A full slot art set takes 8-12 weeks at an outsourcing studio,8-12 wk; ~10 still symbols 2-3 wk; with idle and win 4-6 wk,S13;S14,SOURCE,low-medium,vendor sales pages
+C03,Animation takes about a third of art hours,30-40%,S13,SOURCE,low-medium,vendor; matches our earlier file
+C04,A small team can ship a slot in a month,"1 developer, 2 artists, 1 animator",S14,SOURCE,low,one vendor case
+C05,A simple idle or action costs 3-8 h; cut and rig 8 h,3-8 h; 8 h; five directions 20 h,S90,SOURCE,low,a few forum quotes; no public hours per slot symbol found
+C06,Slot audio takes 3-4 weeks,3-4 wk; shortest 1; longest 9+,S53,SOURCE,medium,one audio studio
+C07,A small bought slot sound pack holds few sounds,"60 s base loop, 30 s bonus loop, 5 interface, 5 symbol sounds, 30 s of win tunes; list price $2,997",S54,SOURCE,medium,one vendor
+C08,Studios fix the whole screen as a rough before any final art,3 studios,S15;S31;S28,SOURCE,medium-high,interviews
+C09,Animators join at concept,3 studios,S16;S31;S11,SOURCE,medium,interviews
+C10,Studios list every state before drawing,12 symbols x 4 states = 48 items,S17;S20,SOURCE,medium,guide and adverts
+C11,"Overlap on small parts, depth and curve cleaning is the last 10% that shows quality",last 10%,S21,SOURCE,medium,one senior animator
+C12,"Delays come from a vague brief, concept changes, no style guide and late optimisation",,S12;S13,SOURCE,medium,vendors
+C13,"Adverts ask for timing, visual feedback, phone performance, exact state names and a portfolio",,S19;S20,SOURCE,medium,"one advert read, others as extracts; no public test brief found"
+C14,Knowing the tool is not knowing animation,,S91;S24,SOURCE,medium,two professionals
+C15,A bigger move needs a longer wind-up; hold the strong pose after it,,S85;S66,SOURCE,high,taught widely
+C16,Pose quality limits the whole move: lock poses before motion,,S89;S24;S16,SOURCE,high,taught widely
+C17,"Beginners look cheap for five reasons: even stiff pose, no weight shift, linear keys, all parts at once, no follow-through",5 signs,S84;S90,SOURCE,high,school
+C18,"Start from the hips, then limbs, then head and face; idles use a small figure of eight at the hip, not up and down",,S84;S86;S90,SOURCE,medium-high,teaching and forum
+C19,Idles need changes over several loops,3-6 loops,S86,SOURCE,medium,school; made for 3D games
+C20,Hand-keyed demo rigs ease most moving intervals,"median 86% eased, key every 0.23 s",S03,MEASURED,medium,14 of 20 games; the other 6 are exported with dense linear keys
+C21,"Our rigs now key like theirs, so the old finding that ours are exported frame by frame is out of date","Bun 71%, Chuckles 90%, GULLET 97% eased; key every 0.13-0.17 s",S04;S03,MEASURED,medium,easing share says nothing about posing
+C22,Dense linear keys do not doom a game,6 of 20 demo games are under 40% eased,S03,MEASURED,medium,spacing is then stored in the keys
+C23,"Blink: 3-5 frames down, short hold, 2-4 up; lid shut at least 2 frames; upper lid does 80%",at 24 fps,S87;S88,SOURCE,medium,"one page read, one as extract"
+C24,Brows start an expression; the mouth follows,,S88,SOURCE,medium,search extract
+C25,"Joints betray a cut-out: hide with round overlaps, drawn covered parts, and outline fixes",,S80;S82,SOURCE,high,tool maker and developer
+C26,"A tiny team got good results from one angle, one drawing warped to a sketch, and big poses",,S81,SOURCE,medium,one team
+C27,Pros draw a new part when a pose needs it,,S83,SOURCE,medium,talk summary; whole-drawing swaps stay banned here
+C28,Characters should react to big wins,,S36,SOURCE,medium,one art director
+C29,Symbol landing clip,"median 0.60 s, middle half 0.50-0.67, 90% under 0.83",S01,MEASURED,high,"422 clips, 42 games; free demos"
+C30,Symbol win clip,"median 1.00 s, middle half 0.83-1.33, 90% under 1.50",S01,MEASURED,high,"563 clips, 38 games"
+C31,Symbol idle clip,"median 2.0 s, middle half 1.0-3.0",S01,MEASURED,high,"253 clips, 32 games"
+C32,Symbol removal clip,median 0.50 s,S01,MEASURED,medium,"87 clips, 11 games"
+C33,"Tier shows in how much moves, not in length","win about 1.0 s in every tier; moving bones low 7.5, high 16, special 19.5",S01,MEASURED,medium,11-12 games with named tiers; three exceptions
+C34,Most games give specials a landing and an idle clip; under half do so for highs or lows,"landing: specials 14 of 18, highs 5 of 13, lows 6 of 13; idle: specials 14 of 18, highs 4 of 13, lows 4 of 13",S01,MEASURED,medium,file names only; code may move the rest
+C35,Only special symbols should have a landing animation,,S21,SOURCE,medium,one senior animator; backed by our own count in the row above
+C36,Landing squash is small in the field,"largest part 1.10 up, 0.89 down, peak at 0.16 s",S03,MEASURED,medium,"111 clips, 14 games; effect parts filtered by name only"
+C37,Win scale in the field,"largest part 1.21 up, 0.84 down, peak at 0.40 s",S03,MEASURED,medium,"290 clips, 15 games"
+C38,GULLET symbol wins are longer than 90% of the field,1.6-1.73 s in every symbol; field 90% under 1.50,S04;S01,MEASURED,high,"file length, not checked for speed-up in the game; longer is not proven worse"
+C39,Lows that feel richer than highs are a common failure,,S21,SOURCE,medium,one person
+C40,Resting symbols are one still picture; the rig runs only when needed,15-25 can move at once,S10,SOURCE,medium,one vendor
+C41,"The rest pose must equal the still picture, or the symbol jumps",,S10;S18,SOURCE,high,two technical sources
+C42,The scatter must outweigh the background; polish the top icons first and judge at phone size,,S22;S26,SOURCE,medium-high,two professionals
+C43,"An effect has three parts: warning, peak, fade; the peak comes early",peak in first 25% of its life,S60;S61,SOURCE,high,effects school on Riot guide
+C44,"Good hits have a freeze, sound that matches, and a planned camera",16 games compared,S68,SOURCE,medium,comments in Chinese; link not cause; fighting games
+C45,Both no effects and extreme effects lower enjoyment,"3,018 players",S69;S68,SOURCE,medium,read second hand; not slots
+C46,Freeze grows with force and has a cap,"about 8-15 frames at 60 fps for a solid hit, cap 20-30",S65;S92,SOURCE,medium,frame counts from fan wiki extract
+C47,Stylised effect sheets rarely pass 16 frames,"16 frames; 512 px small, 1024 px large",S62;S63,SOURCE,medium-high,school
+C48,Baking particles into a sheet cuts the count,30 to 2 for one impact,S64,SOURCE,medium,one studio
+C49,Doubling an effect size costs four times the pixels,4x,S64;S71,SOURCE,high,arithmetic
+C50,"PixiJS: masks and filters are dear, blend changes break batches",16 textures per batch,S72;S10;S21,SOURCE,high,documentation
+C51,Clipping and path constraints are the dearest Spine features; hide unused parts,"about 2,000 bones on one old test phone",S71,SOURCE,medium-high,"tool maker, old test device"
+C52,A slot engine tells animators to avoid physics and split effects from the symbol,skin reuse took one file from 745 KB to 171 KB,S18,SOURCE,medium,one engine
+C53,Screen flashes must stay at or under three a second,3 per second,S70,SOURCE,high,web standard
+C54,"Size of effect follows importance, simple big shapes read best",,S67;S61,SOURCE,medium-high,two studios
+C55,Use freeze sparingly; one smear frame is enough,1 frame,S66,SOURCE,medium,pixel art tutorial
+C56,Avoid image sequences for whole symbols; stage a changing symbol in parts,12-15 stages in one case,S25;S37,SOURCE,medium,two animators
+C57,"Physics runs at a set rate; set bone length first, then damping",30-60 fps,S73,SOURCE,high,tool documentation
+C58,"Win screens: in, loop, out","1.0 s, 2.0 s, 0.5 s (medians)",S02,MEASURED,medium-high,15 games
+C59,Most games keep the entry the same length at every tier,8 of 14,S02,MEASURED,medium,"file clips, not the full on-screen time"
+C60,Tiers grow by adding pieces,"Fenrir 29, 33, 54, 71 bones; Waylanders 49, 80, 115, 158",S02,MEASURED,medium,"two clear cases, not every game is in order"
+C61,A short pause before the blow makes it feel bigger,,S23;S34,SOURCE,medium-high,animation and sound directors agree
+C62,"Count shortly after the hit, not at the same moment",,S28,SOURCE,medium,one art director; no number given
+C63,Too much moving tires the player,,S23;S28;S29;S69,SOURCE,high,three professionals and one study
+C64,"No sound or show for a return at or below the bet [CORRECTED 25 Dec 2026, partly: UK rule bans win-style effects but allows showing the amount, winning lines and a brief sound. Say: 'no win celebration', not 'no sound or show'. Our own rule is stricter.]",,S52;S34;S36,SOURCE,high,UK rule since January 2025; already our rule
+C65,Sound makes players overrate how often they won,"24% with sound, 15% without",S51,SOURCE,high,"96 gamblers; a limit on us, not a tool"
+C66,"Slots need about 50-60 effects [CORRECTED 25 Dec 2026, partly: The speaker says slots use NO MORE THAN 50-60 effects: a ceiling, not a need.]",50-60,S34,SOURCE,medium,"one studio, 250+ slots; demos measured hold 9-92 files"
+C67,"Order of work: music, then free sounds, then sounds tied to animation, judged in the game",,S34;S40,SOURCE,medium-high,two studios
+C68,"Big sounds are stacked, jokes are not",10-20 snippets per effect; one clean source for a joke,S40;S45,SOURCE,medium-high,different genres
+C69,"A slot win or impact stack: weight, whoosh, chime, theme note",4 layers,S33;S55,SOURCE,medium,"one designer, one article"
+C70,Silence just before a feature starts,a fraction of a second,S34,SOURCE,medium,matches our earlier file
+C71,Test by looping the game,15 minutes,S33;S35;S41,SOURCE,medium,three designers
+C72,Mobile loudness target,"-18 LUFS (or -16), peak at or under -1 dBTP",S46;S47,SOURCE,medium,two sources differ; both read as extracts
+C73,Everyday to biggest sound gap in live games,13-25 dB,S05,MEASURED,medium,our file of 24 December
+C74,People notice sound that is off,"45 ms early, 125 ms late",S50,SOURCE,high,"broadcast test, not games"
+C75,Our sounds came late live,7-15 s,S06,MEASURED,high,24 December; check on the live build after every upload
+C76,Browser sound output delay on Android,12.5-150 ms,S49,SOURCE,medium,device range
+C77,Unpacked sound is large,4 bytes per sample per channel: 1 minute stereo at 44.1 kHz = 21 MB,S49;S05,SOURCE,high,arithmetic
+C78,"Play short sounds from memory, stream long music, load before use",,S48,SOURCE,high,browser documentation
+C79,A win tune must fit the theme,,S53,SOURCE,medium,one audio studio
+C80,Rising notes hold interest,26 notes over 7 phrases,S44,SOURCE,medium,"Peggle 2, not a slot"
+C81,Effects are tuned to the key of the music,,S43;S44,SOURCE,medium,two studios
+C82,Comic body sounds are tucked under the main sound,,S42,SOURCE,low-medium,one studio
+C83,"Five tells of AI pictures: bent outlines, nonsense text, repeats, odd placing, parts that do not match",5 signs,S95,SOURCE,medium,one artist
+C84,"AI drift: face, colour, gear and height change between pictures",,S96,SOURCE,low-medium,article selling a tool
+C85,"Art directors fear a pretty picture with no hierarchy, and one shared AI look",,S28;S32;S27,SOURCE,medium,three artists
+C86,Studios repaint AI output by hand,,S15;S30;S28,SOURCE,medium,three studios
+C87,Mixed rendering styles in one game is a named mistake,,S28,SOURCE,medium,one art director
+C88,No public statement was found from a slot reviewer saying what looks AI-made,0 found,S97,MEASURED,medium,searches in English only
+C89,"Fixing contact, sound timing and tier order will lift our score more than more effects",,S68;S69;S97,OPINION,medium,"reasoned, not tested on reviewers"

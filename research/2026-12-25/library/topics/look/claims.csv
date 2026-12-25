@@ -1,0 +1,10 @@
+id,claim,number,source_ids,label,confidence,limits
+LKC1,Thirteen of sixteen top games use one or two main hues.,13 of 16,LK1,MEASURED,high,Screenshots of 16 games.
+LKC2,In 10 of 13 games the board has its own dark backing while the room stays lighter.,10 of 13,LK1,MEASURED,high,Measured brightness.
+LKC3,In 8 of 12 games the room is brightest behind the board.,8 of 12,LK1,MEASURED,high,Measured brightness.
+LKC4,Vivid colour covers only about 3% of the room in the middle game.,3%,LK1,MEASURED,high,16 games; two games are far above it.
+LKC5,A board frame is thin: 1.1 to 4% of the screen width.,1.1-4%,LK1,MEASURED,high,Top games in the study.
+LKC6,The room moves slowly in one loop of 4 to 20 seconds; big hits shake for 0.2 to 0.33 seconds.,4-20 s and 0.2-0.33 s,LK1,MEASURED,medium,A few games timed.
+LKC7,A slot has 8 to 10 paying symbols: 4 to 6 high and 4 or 5 low.,8-10,LK2,MEASURED,high,Six games.
+LKC8,Special symbols carry a word or a letter in five of six games.,5 of 6,LK2,MEASURED,medium,Six games.
+LKC9,"Each high symbol pays about 1.3 to 2 times the one below it, while the lows pay nearly the same.",1.3-2x,LK2,MEASURED,high,Six games.

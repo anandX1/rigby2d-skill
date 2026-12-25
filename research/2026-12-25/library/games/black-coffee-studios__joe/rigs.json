@@ -1,0 +1,481 @@
+{
+ "game": "black-coffee-studios__joe",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "joe_rigs4_bg.json",
+   "bones": 55,
+   "pieces": 46,
+   "springs": 35,
+   "anims": [
+    [
+     "idle",
+     4,
+     38
+    ],
+    [
+     "shake",
+     0.2,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "joe_rigs4_board.json",
+   "bones": 77,
+   "pieces": 87,
+   "springs": 34,
+   "anims": [
+    [
+     "1_idle",
+     2,
+     3
+    ],
+    [
+     "2_shake",
+     0.2,
+     1
+    ],
+    [
+     "board_idle",
+     2,
+     4
+    ],
+    [
+     "board_win",
+     1.33,
+     5
+    ],
+    [
+     "multiple_hit_1",
+     0.73,
+     22
+    ],
+    [
+     "multiple_hit_2",
+     0.73,
+     23
+    ],
+    [
+     "multiple_hit_3",
+     0.73,
+     23
+    ],
+    [
+     "multiple_idle",
+     2,
+     16
+    ],
+    [
+     "multiple_number_hit",
+     1,
+     16
+    ],
+    [
+     "multiple_win",
+     1.07,
+     21
+    ]
+   ]
+  },
+  {
+   "name": "joe_rigs4_board_seats.json",
+   "bones": 14,
+   "pieces": 8,
+   "springs": 0,
+   "anims": [
+    [
+     "bar_idle",
+     1.33,
+     1
+    ],
+    [
+     "bar_slot_1_fill",
+     0.33,
+     0
+    ],
+    [
+     "bar_slot_1_empty",
+     0.33,
+     0
+    ],
+    [
+     "bar_slot_2_fill",
+     0.33,
+     0
+    ],
+    [
+     "bar_slot_2_empty",
+     0.33,
+     0
+    ],
+    [
+     "bar_slot_3_fill",
+     0.33,
+     0
+    ],
+    [
+     "bar_slot_3_empty",
+     0.33,
+     0
+    ],
+    [
+     "bar_full",
+     1,
+     0
+    ],
+    [
+     "premium_swap",
+     0.67,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "joe_rigs4_transition.json",
+   "bones": 302,
+   "pieces": 300,
+   "springs": 0,
+   "anims": [
+    [
+     "transition",
+     1,
+     301
+    ]
+   ]
+  },
+  {
+   "name": "joe_rigs5_popup.json",
+   "bones": 91,
+   "pieces": 143,
+   "springs": 49,
+   "anims": [
+    [
+     "bigwin_intro",
+     1.33,
+     10
+    ],
+    [
+     "bigwin_loop",
+     2,
+     11
+    ],
+    [
+     "bigwin_outro",
+     0.67,
+     8
+    ],
+    [
+     "bonus_intro",
+     1.33,
+     8
+    ],
+    [
+     "bonus_loop",
+     2,
+     8
+    ],
+    [
+     "bonus_outro",
+     0.67,
+     6
+    ],
+    [
+     "maxwin_intro",
+     1.33,
+     8
+    ],
+    [
+     "maxwin_loop",
+     2,
+     8
+    ],
+    [
+     "maxwin_outro",
+     0.67,
+     6
+    ],
+    [
+     "megawin_intro",
+     1.33,
+     12
+    ],
+    [
+     "megawin_loop",
+     2,
+     13
+    ],
+    [
+     "megawin_outro",
+     0.67,
+     10
+    ],
+    [
+     "power_intro",
+     1.33,
+     20
+    ],
+    [
+     "power_loop",
+     2,
+     22
+    ],
+    [
+     "power_outro",
+     0.67,
+     18
+    ],
+    [
+     "senwin_intro",
+     1.33,
+     8
+    ],
+    [
+     "senwin_loop",
+     2,
+     10
+    ],
+    [
+     "senwin_outro",
+     0.67,
+     6
+    ],
+    [
+     "supwin_intro",
+     1.33,
+     10
+    ],
+    [
+     "supwin_loop",
+     2,
+     12
+    ],
+    [
+     "supwin_outro",
+     0.67,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "joe_rigs5_popup_seats.json",
+   "bones": 10,
+   "pieces": 22,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "joe_rigs6_char.json",
+   "bones": 79,
+   "pieces": 45,
+   "springs": 16,
+   "anims": [
+    [
+     "drink coffee",
+     2,
+     33
+    ],
+    [
+     "idle_1",
+     4,
+     28
+    ],
+    [
+     "idle_2",
+     4,
+     29
+    ],
+    [
+     "idle_sad",
+     1.67,
+     28
+    ],
+    [
+     "sad",
+     4,
+     28
+    ],
+    [
+     "sad_idle",
+     1.67,
+     28
+    ],
+    [
+     "win",
+     2,
+     32
+    ]
+   ]
+  },
+  {
+   "name": "joe_rigs7_symbols.json",
+   "bones": 47,
+   "pieces": 78,
+   "springs": 14,
+   "anims": [
+    [
+     "bean_idle",
+     2,
+     3
+    ],
+    [
+     "bean_land",
+     0.5,
+     4
+    ],
+    [
+     "bean_win",
+     1.33,
+     4
+    ],
+    [
+     "h1_land",
+     0.5,
+     3
+    ],
+    [
+     "h1_win",
+     1.33,
+     4
+    ],
+    [
+     "h2_land",
+     0.5,
+     3
+    ],
+    [
+     "h2_win",
+     1.33,
+     4
+    ],
+    [
+     "h3_land",
+     0.5,
+     3
+    ],
+    [
+     "h3_win",
+     1.33,
+     4
+    ],
+    [
+     "h4_land",
+     0.5,
+     3
+    ],
+    [
+     "h4_win",
+     1.33,
+     4
+    ],
+    [
+     "l1_land",
+     0.5,
+     3
+    ],
+    [
+     "l1_tranfer",
+     1.33,
+     5
+    ],
+    [
+     "l1_win",
+     1.33,
+     4
+    ],
+    [
+     "l2_land",
+     0.5,
+     3
+    ],
+    [
+     "l2_tranfer",
+     1.33,
+     5
+    ],
+    [
+     "l2_win",
+     1.33,
+     4
+    ],
+    [
+     "l3_land",
+     0.5,
+     3
+    ],
+    [
+     "l3_tranfer",
+     1.33,
+     5
+    ],
+    [
+     "l3_win",
+     1.33,
+     4
+    ],
+    [
+     "l4_land",
+     0.5,
+     3
+    ],
+    [
+     "l4_tranfer",
+     1.33,
+     5
+    ],
+    [
+     "l4_win",
+     1.33,
+     4
+    ],
+    [
+     "l5_land",
+     0.5,
+     3
+    ],
+    [
+     "l5_tranfer",
+     1.33,
+     5
+    ],
+    [
+     "l5_win",
+     1.33,
+     4
+    ],
+    [
+     "scatter_land",
+     0.5,
+     4
+    ],
+    [
+     "scatter_ready",
+     1.33,
+     3
+    ],
+    [
+     "scatter_trigger",
+     1.33,
+     9
+    ],
+    [
+     "wild_jump",
+     1.33,
+     2
+    ],
+    [
+     "wild_land",
+     0.5,
+     4
+    ],
+    [
+     "wild_win",
+     1.33,
+     5
+    ]
+   ]
+  }
+ ]
+}

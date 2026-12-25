@@ -1,0 +1,477 @@
+{
+ "id": "valkyrie__santa-paws",
+ "name": "Santa Paws",
+ "studio": "valkyrie",
+ "released": "2026-12-15",
+ "theme": "dog dressed as Santa",
+ "tone": "cute",
+ "premise": null,
+ "style": "semi-real painted",
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv is co-owner, announced by the studio 24 Mar 2026; site also links streamer ProdigyDDK",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/ValkyrieXStudio/status/2036566454170997152"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Battle pass, weekly raffles and challenges (own site)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://valkyriestudio.gg/"
+  },
+  {
+   "type": "unusual pattern",
+   "status": "MEASURED",
+   "detail": "grind: 834 bets/player/day at $0.17",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #1 by turnover the month before release (best ever before: #1)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "timing",
+   "status": "OPINION",
+   "detail": "Christmas",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 26818,
+  "players_all": 26818,
+  "bets": 60295653,
+  "turnover": 10274360,
+  "days_per_player_adj": null,
+  "hold": null,
+  "date": "2026-12-23",
+  "best_month": 26818,
+  "players_by_month": [
+   26818
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 5992043,
+   "no_win": 0.8953,
+   "above_price": 0.0079
+  },
+  {
+   "name": "ante",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 1949934,
+   "no_win": 0.8758,
+   "above_price": 0.0228
+  },
+  {
+   "name": "superante",
+   "price": 6,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 372869,
+   "no_win": 0.9654,
+   "above_price": 0.0243
+  },
+  {
+   "name": "bonus",
+   "price": 100,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 28892,
+   "no_win": 0.0,
+   "above_price": 0.3476
+  },
+  {
+   "name": "superbonus",
+   "price": 200,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 13175,
+   "no_win": 0.0,
+   "above_price": 0.1716
+  },
+  {
+   "name": "legendarybonus",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 1757,
+   "no_win": 0.0,
+   "above_price": 0.1548
+  },
+  {
+   "name": "mysteryspin",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 4947,
+   "no_win": 0.6674,
+   "above_price": 0.1343
+  },
+  {
+   "name": "tricksterspin",
+   "price": 75,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 24264,
+   "no_win": 0.9075,
+   "above_price": 0.0879
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "highs_angel",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1
+  },
+  {
+   "name": "highs_coffee",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1
+  },
+  {
+   "name": "highs_dog",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1
+  },
+  {
+   "name": "highs_premium_1",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1
+  },
+  {
+   "name": "highs_premium_2",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1
+  },
+  {
+   "name": "lows_low_blue_toy",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1
+  },
+  {
+   "name": "lows_low_green_toy",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1
+  },
+  {
+   "name": "lows_low_mushroom",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1
+  },
+  {
+   "name": "specials_scatter",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1
+  },
+  {
+   "name": "specials_wild",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1
+  }
+ ],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.8953,
+  "below_price": 0.0969,
+  "above_price": 0.0079,
+  "median_win": null,
+  "odds": {
+   "2": 0.00763,
+   "5": 0.00684,
+   "10": 0.00548,
+   "50": 0.00367,
+   "100": 0.00257,
+   "1000": 0.0001209
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 96.7,
+  "bonus_median": null,
+  "sd": 47.1,
+  "median_win_band": [
+   0,
+   0.25
+  ],
+  "bonus_median_band": [
+   25,
+   50
+  ],
+  "bonus_measured_on": "bonus at 100x"
+ },
+ "wins": [
+  {
+   "tier": "nice",
+   "from_x": null,
+   "seconds": 3.99,
+   "beats": "in 1.33 s, hold 1.33 s, out 1.33 s"
+  },
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 3.99,
+   "beats": "in 1.33 s, hold 1.33 s, out 1.33 s"
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 3.33,
+   "beats": "in 1.33 s, hold 1.33 s, out 0.67 s"
+  },
+  {
+   "tier": "insane",
+   "from_x": null,
+   "seconds": 3.99,
+   "beats": "in 1.33 s, hold 1.33 s, out 1.33 s"
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 3.99,
+   "beats": "in 1.33 s, hold 1.33 s, out 1.33 s"
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "whole dog",
+  "pieces": 77,
+  "bones": 63,
+  "meshes": null,
+  "springs": 0,
+  "animations": [
+   {
+    "name": "action",
+    "seconds": 1,
+    "trigger": null
+   },
+   {
+    "name": "idle",
+    "seconds": 3,
+    "trigger": null
+   }
+  ],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "spine-study",
+   "what": "Our Spine, lazy-mascot and pose studies",
+   "path": "studio/library/mascot/SPINE-STUDY.md",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "mascot"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Rules, board and act not saved.",
+  "Sound not measured."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "semi-real painted",
+  "big_face": "yes",
+  "cast": "one character",
+  "dominant_colour": "orange",
+  "main_mechanic": "unknown"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; unusual betting pattern; fame carried in; event timing",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

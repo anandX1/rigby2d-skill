@@ -1,0 +1,176 @@
+﻿game,date,kind,what happened,"players (that day, that month, or all-time for related games)",times above own recent level after removing platform swings,bets per player,average bet USD,share of studio players,cause,label,source
+donut-gaming/ganja-snail,2026-07,month,players in the month,11194,,511,0.62,0.18,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/ganja-snail
+donut-gaming/ganja-snail,2026-07-28,promo,"$1,000 bonus from Stake Challenges for first max win (Donut X post, launch day)",,,,,,paid challenge,SOURCE,https://x.com/donut_slot/status/2082093139943100720
+donut-gaming/ganja-snail,2026-07-28,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/ganja-snail
+donut-gaming/ganja-snail,2026-08,month,players in the month,146030,,412,1.69,0.95,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/ganja-snail
+donut-gaming/ganja-snail,2026-08-06,promo,"Stake X posts Drake max win, reported as $12.68M",,,,,,"celebrity post; no daily data exists for August, so its lift cannot be measured",SOURCE,https://x.com/Stake/status/2085201000273727915/photo/1
+donut-gaming/ganja-snail,2026-08-29,promo,"C$4,713.75 max-win bounty by the studio",,,,,,paid challenge,SOURCE,https://x.com/donut_slot/status/2093695536964485149
+donut-gaming/ganja-snail,2026-09,month,players in the month,206534,,500,1.26,0.88,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/ganja-snail
+donut-gaming/ganja-snail,2026-09-29,promo,Stake X post: $0.42 turned into over $21K,23483,1.02,,1.1,,casino account post; no lift seen,SOURCE,https://x.com/Stake/status/2105080720893088136
+donut-gaming/ganja-snail,2026-09-30,promo,Stake X post with Drake,24155,1.02,,1.94,,celebrity post; no lift seen,SOURCE,https://x.com/Stake/status/2105164486139396274
+donut-gaming/ganja-snail,2026-10,month,players in the month,202640,,503,1.19,0.81,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/ganja-snail
+donut-gaming/ganja-snail,2026-11,month,players in the month,188812,,540,1.09,0.76,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/ganja-snail
+donut-gaming/ganja-snail,2026-12,month,players in the month (to 23-24 December),151851,,442,1.21,0.62,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/ganja-snail
+donut-gaming/ganja-snail,2026-12-16,related game,donut-gaming/ganja-snail-xmas-matchwin (sequel); best month 2026-12 41693,41693,,,,,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/ganja-snail-xmas-matchwin
+twist/40-tongue-game,2026-06-05,related game,"twist/39-fish (earlier collect game, same studio); best month 2026-06 159262",299393,,,,,,MEASURED,https://stake-engine.com/api/insights/games/twist/39-fish
+twist/40-tongue-game,2026-09,month,players in the month,37008,,447,0.58,0.25,,MEASURED,https://stake-engine.com/api/insights/games/twist/40-tongue-game
+twist/40-tongue-game,2026-09-22,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/twist/40-tongue-game
+twist/40-tongue-game,2026-09-25,peak,first Friday jump,7370,,,1.63,,New Releases placement (fits the Friday rule; placement itself not seen),LIKELY,"category-dec25 B report: New Releases row starts Friday, one game per studio"
+twist/40-tongue-game,2026-10,month,players in the month,126356,,330,1.56,0.64,,MEASURED,https://stake-engine.com/api/insights/games/twist/40-tongue-game
+twist/40-tongue-game,2026-10-03,peak,"highest day, x2.3 above platform trend, 1 to 5 October",17055,2.28,,1.43,,unexplained,unexplained,
+twist/40-tongue-game,2026-11,month,players in the month,46750,,437,1.7,0.37,,MEASURED,https://stake-engine.com/api/insights/games/twist/40-tongue-game
+twist/40-tongue-game,2026-11-02,turnover spike,"$6.23M at $7.30 a bet, few extra players",5257,,,7.3,,a few big bettors (from average bet),LIKELY,https://stake-engine.com/api/insights/games/twist/40-tongue-game
+twist/40-tongue-game,2026-11-19,related game,"twist/55-chop (later game, same studio); best month 2026-11 37020",49457,,,,,,MEASURED,https://stake-engine.com/api/insights/games/twist/55-chop
+twist/40-tongue-game,2026-12,month,players in the month (to 23-24 December),33108,,395,1.84,0.25,,MEASURED,https://stake-engine.com/api/insights/games/twist/40-tongue-game
+paperclip/lazy-vampire,2026-01-26,related game,paperclip/lazy-viking (first of series); best month 2026-02 44478,76164,,,,,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/lazy-viking
+paperclip/lazy-vampire,2026-03-23,related game,paperclip/lazy-pirate (series); best month 2026-04 22562,51282,,,,,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/lazy-pirate
+paperclip/lazy-vampire,2026-05-04,related game,paperclip/lazy-knight (series); best month 2026-05 61871,70889,,,,,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/lazy-knight
+paperclip/lazy-vampire,2026-08-03,related game,paperclip/lazy-thief (series); best month 2026-08 45510,52316,,,,,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/lazy-thief
+paperclip/lazy-vampire,2026-10,month,players in the month,95611,,402,0.89,0.43,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/lazy-vampire
+paperclip/lazy-vampire,2026-10-18,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/lazy-vampire
+paperclip/lazy-vampire,2026-10-20,promo,Stake Halloween post names the game,3720,1.04,,0.6,,casino account post,SOURCE,https://outposts.io/project/stake-5511/article/stake-debuts-lazy-vampire-by-playpaperclip-cmvg5j3z200ws06l509jcnvkr
+paperclip/lazy-vampire,2026-10-24,peak,"second day after its first Friday, x5.2",20449,5.23,,0.47,,New Releases placement + Halloween week,LIKELY,"category-dec25 B report: New Releases row starts Friday, one game per studio"
+paperclip/lazy-vampire,2026-11,month,players in the month,56527,,336,1.41,0.19,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/lazy-vampire
+paperclip/lazy-vampire,2026-11-01,drop,"20k a day falls to 10k, then 4k by mid November",10038,0.64,,1.18,,two weeks of New Releases over + Halloween over; cannot be separated,LIKELY,"category-dec25 B report: New Releases row starts Friday, one game per studio"
+paperclip/lazy-vampire,2026-12,month,players in the month (to 23-24 December),16754,,376,1.1,0.06,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/lazy-vampire
+paperclip/lazy-vampire,2026-12-17,related game,paperclip/lazy-santa (sequel); best month 2026-12 75191,75191,,,,,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/lazy-santa
+twist/48-bank-basher-2,2025-12-28,related game,twist/31_97 (first game); best month 2026-01 131045,230130,,,,,,MEASURED,https://stake-engine.com/api/insights/games/twist/31_97
+twist/48-bank-basher-2,2026-10,month,players in the month,46618,,616,1.38,0.24,,MEASURED,https://stake-engine.com/api/insights/games/twist/48-bank-basher-2
+twist/48-bank-basher-2,2026-10-14,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/twist/48-bank-basher-2
+twist/48-bank-basher-2,2026-10-16,peak,first Friday jump,7549,3.62,,2.2,,New Releases placement,LIKELY,"category-dec25 B report: New Releases row starts Friday, one game per studio"
+twist/48-bank-basher-2,2026-10-19,promo,"Stake.us challenge, first to 500x (week of 19 October)",5053,0.87,,2.33,,casino-paid challenge (search extract),SOURCE,https://rg.org/news/gambling-industry/stake-us-challenges-57390-sc-five-fangs-only-on-stake
+twist/48-bank-basher-2,2026-10-23,promo,Stake blog calls it most played new release that week,3389,0.64,,5.37,,casino blog (search extract),SOURCE,https://stake.com/blog/new-casino-releases-2026-10-23
+twist/48-bank-basher-2,2026-10-28,peak,x2.1 for one day,8112,2.11,,0.56,,post-monthly bonus day on the whole platform; the extra jump of this game is unexplained,PARTLY,https://dropsiren.com/stake-bonuses
+twist/48-bank-basher-2,2026-11,month,players in the month,20365,,758,2.89,0.16,,MEASURED,https://stake-engine.com/api/insights/games/twist/48-bank-basher-2
+twist/48-bank-basher-2,2026-12,month,players in the month (to 23-24 December),12630,,477,4.04,0.1,,MEASURED,https://stake-engine.com/api/insights/games/twist/48-bank-basher-2
+twist/48-bank-basher-2,2026-12-01,turnover spike,$4.27M at $11.28 a bet,1954,,,11.28,,a few big bettors,LIKELY,https://stake-engine.com/api/insights/games/twist/48-bank-basher-2
+valkyrie/odins-vault,2025-11-27,related game,valkyrie/the-lokis-vault (first game (98% RTP)); best month 2025-12 32716,80947,,,,,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/the-lokis-vault
+valkyrie/odins-vault,2026-08,month,players in the month,125947,,1193,1.18,0.6,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/odins-vault
+valkyrie/odins-vault,2026-08-15,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/odins-vault
+valkyrie/odins-vault,2026-08-21,promo,"Stake: most played new release of the week, later most-played new slot of August",,,,,,casino blog (search extract),SOURCE,https://stake.com/blog/august-casino-sports-betting-highlights-stats
+valkyrie/odins-vault,2026-08-27,promo,"article: xQc wins $213,964 on it",,,,,,streamer,SOURCE,https://win.gg/xqc-hits-200000-dream-board-on-odins-vault/
+valkyrie/odins-vault,2026-09,month,players in the month,130264,,1159,1.81,0.55,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/odins-vault
+valkyrie/odins-vault,2026-10,month,players in the month,82975,,912,2.01,0.44,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/odins-vault
+valkyrie/odins-vault,2026-11,month,players in the month,73383,,648,2.3,0.33,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/odins-vault
+valkyrie/odins-vault,2026-11-13,peak,x1.18 above trend,8494,1.18,,2.28,,"platform peak day, probably the monthly bonus",LIKELY,https://dropsiren.com/stake-bonuses
+valkyrie/odins-vault,2026-11-28,peak,lift 24 to 28 November,9152,1.23,,2.27,,Stake promotion on Engine games from 23 November (announced; other unrelated games rose too),LIKELY,https://igamingfuture.com/stake/slots/
+valkyrie/odins-vault,2026-12,month,players in the month (to 23-24 December),57697,,589,3.04,0.3,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/odins-vault
+valkyrie/odins-vault,2026-12-10,turnover spike,$8.83M at $7.25 a bet,5781,,,7.25,,a few big bettors,LIKELY,https://stake-engine.com/api/insights/games/valkyrie/odins-vault
+valkyrie/odins-vault,2026-12-17,promo,Drake max win of $10.66M on a Kick stream (16-17 December),5154,0.94,,1.68,,celebrity stream; no player lift seen,SOURCE,https://www.ibtimes.co.uk/drake-reported-gambling-payouts-stake-livestream-1839574
+evoslot/haunted_duels,2025-12-28,related game,evoslot/deadly-duels (first game); best month 2026-01 16720,29261,,,,,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/deadly-duels
+evoslot/haunted_duels,2026-09,month,players in the month,68733,,271,0.96,0.81,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/haunted_duels
+evoslot/haunted_duels,2026-09-07,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/haunted_duels
+evoslot/haunted_duels,2026-10,month,players in the month,52881,,269,1.39,0.65,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/haunted_duels
+evoslot/haunted_duels,2026-11,month,players in the month,24098,,205,1.69,0.37,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/haunted_duels
+evoslot/haunted_duels,2026-11-25,peak,"lift 23 to 27 November, x1.7",2442,1.72,,2.94,,Stake promotion on Engine games from 23 November; other Evoslot games also jumped on 22-23 November,LIKELY,https://igamingfuture.com/stake/slots/
+evoslot/haunted_duels,2026-12,month,players in the month (to 23-24 December),19932,,163,1.77,0.32,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/haunted_duels
+evoslot/haunted_duels,2026-12-19,related game,evoslot/xmas-duels (sequel); best month 2026-12 4576,4576,,,,,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/xmas-duels
+coreffect-interactive/candy-swipe,2026-10,month,players in the month,171688,,402,0.9,0.95,,MEASURED,https://stake-engine.com/api/insights/games/coreffect-interactive/candy-swipe
+coreffect-interactive/candy-swipe,2026-10-14,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/coreffect-interactive/candy-swipe
+coreffect-interactive/candy-swipe,2026-10-15,promo,"Stake.us challenges, 2,121 SC",28592,,,1.31,,casino-paid challenge,SOURCE,https://sweepscash.com/deals/stake-us/candy-swipe-matchwin-2100-sc-challenges/
+coreffect-interactive/candy-swipe,2026-10-26,promo,"Candy Swipe Mania starts: $50,000, 500 prizes of $100, minimum bet $0.20",10866,0.65,,0.98,,casino-paid draw,SOURCE,https://www.130.bet/en/stake/promotions/stake-candy-swipe-mania-20261027-0001/
+coreffect-interactive/candy-swipe,2026-11,month,players in the month,188309,,452,0.71,0.94,,MEASURED,https://stake-engine.com/api/insights/games/coreffect-interactive/candy-swipe
+coreffect-interactive/candy-swipe,2026-11-05,peak,"6k to 34.5k players in a day, x4.2; lifted the whole platform",34500,4.15,,0.64,,"inside the $50,000 draw; exact trigger unexplained",PARTLY,https://www.hugestakes.com/en/promotions/casino/50000-usd-stake-candy-swipe-mania-20261104-0047/
+coreffect-interactive/candy-swipe,2026-11-17,peak,x1.8,19797,1.8,,0.65,,"inside the $50,000 draw; exact trigger unexplained",PARTLY,https://www.hugestakes.com/en/promotions/casino/50000-usd-stake-candy-swipe-mania-20261104-0047/
+coreffect-interactive/candy-swipe,2026-11-19,related game,"paperclip/dragonspire-matchwin (same swipe system, other studio); best month 2026-11 56140",65876,,,,,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/dragonspire-matchwin
+coreffect-interactive/candy-swipe,2026-11-27,drop,"draw ends; about 5k a day, then 2.5-3k by late December",5894,0.69,,0.67,,end of paid draw + age,LIKELY,https://www.instantwithdrawals.io/en/crypto-casinos/candy-swipe-mania-at-stake-20261026-0001/
+coreffect-interactive/candy-swipe,2026-12,month,players in the month (to 23-24 December),40407,,655,0.84,0.79,,MEASURED,https://stake-engine.com/api/insights/games/coreffect-interactive/candy-swipe
+paperclip/midas-squares,2026-11,month,players in the month,57001,,208,1.77,0.19,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/midas-squares
+paperclip/midas-squares,2026-11-02,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/midas-squares
+paperclip/midas-squares,2026-11-14,drop,5-7k a day falls to 1.5k in days,3727,0.58,,1.99,,two weeks of New Releases over,LIKELY,"category-dec25 B report: New Releases row starts Friday, one game per studio"
+paperclip/midas-squares,2026-12,month,players in the month (to 23-24 December),17406,,142,4.13,0.07,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/midas-squares
+paperclip/midas-squares,2026-12-06,turnover spike,$4.09M at $35.37 a bet,1358,,,35.37,,one or a few very big bettors,LIKELY,https://stake-engine.com/api/insights/games/paperclip/midas-squares
+donut-gaming/rack-city-baddies,2026-05-21,related game,donut-gaming/rack-city-riches (first game); best month 2026-05 33638,76022,,,,,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/rack-city-riches
+donut-gaming/rack-city-baddies,2026-10,month,players in the month,66739,,332,1.13,0.27,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/rack-city-baddies
+donut-gaming/rack-city-baddies,2026-10-03,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/rack-city-baddies
+donut-gaming/rack-city-baddies,2026-10-09,peak,first Friday after launch,4727,2.12,,1.28,,New Releases placement,LIKELY,"category-dec25 B report: New Releases row starts Friday, one game per studio"
+donut-gaming/rack-city-baddies,2026-10-13,peak,x1.9 above trend on a platform peak day (x3.1 the day before),9977,1.89,,1.02,,partly platform bonus day; 12 October unexplained,PARTLY,https://dropsiren.com/stake-bonuses
+donut-gaming/rack-city-baddies,2026-11,month,players in the month,21656,,256,0.99,0.09,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/rack-city-baddies
+donut-gaming/rack-city-baddies,2026-12,month,players in the month (to 23-24 December),12813,,229,1.42,0.05,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/rack-city-baddies
+mirror-image-gaming/drop-the-boss-2-maralago,2025-06-26,related game,mirror-image-gaming/drop-the-boss (first game); best month 2026-01 71667,316363,,,,,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-boss
+mirror-image-gaming/drop-the-boss-2-maralago,2026-06,month,players in the month,119944,,105,1.63,0.79,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-boss-2-maralago
+mirror-image-gaming/drop-the-boss-2-maralago,2026-06-11,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-boss-2-maralago
+mirror-image-gaming/drop-the-boss-2-maralago,2026-07,month,players in the month,51442,,117,2.02,0.76,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-boss-2-maralago
+mirror-image-gaming/drop-the-boss-2-maralago,2026-08,month,players in the month,12152,,185,2.47,0.45,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-boss-2-maralago
+mirror-image-gaming/drop-the-boss-2-maralago,2026-09,month,players in the month,7994,,168,2.03,0.36,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-boss-2-maralago
+mirror-image-gaming/drop-the-boss-2-maralago,2026-10,month,players in the month,5920,,179,1.86,0.32,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-boss-2-maralago
+mirror-image-gaming/drop-the-boss-2-maralago,2026-11,month,players in the month,4427,,178,2.15,0.25,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-boss-2-maralago
+mirror-image-gaming/drop-the-boss-2-maralago,2026-12,month,players in the month (to 23-24 December),2743,,133,2.06,0.24,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-boss-2-maralago
+donut-gaming/cattle-clash,2026-06,month,players in the month,13503,,485,0.51,0.18,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/cattle-clash
+donut-gaming/cattle-clash,2026-06-19,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/cattle-clash
+donut-gaming/cattle-clash,2026-07,month,players in the month,8554,,278,3.7,0.14,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/cattle-clash
+donut-gaming/cattle-clash,2026-08,month,players in the month,5077,,270,1.12,0.03,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/cattle-clash
+donut-gaming/cattle-clash,2026-09,month,players in the month,4060,,402,1.1,0.02,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/cattle-clash
+donut-gaming/cattle-clash,2026-10,month,players in the month,3225,,300,1.07,0.01,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/cattle-clash
+donut-gaming/cattle-clash,2026-11,month,players in the month,8735,,180,2.03,0.04,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/cattle-clash
+donut-gaming/cattle-clash,2026-12,month,players in the month (to 23-24 December),5935,,208,2.02,0.02,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/cattle-clash
+donut-gaming/gym-rat,2026-05,month,players in the month,11844,,137,2.73,0.18,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gym-rat
+donut-gaming/gym-rat,2026-05-28,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gym-rat
+donut-gaming/gym-rat,2026-06,month,players in the month,20801,,143,2.87,0.27,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gym-rat
+donut-gaming/gym-rat,2026-07,month,players in the month,5942,,134,4.23,0.1,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gym-rat
+donut-gaming/gym-rat,2026-08,month,players in the month,6115,,111,3.06,0.04,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gym-rat
+donut-gaming/gym-rat,2026-09,month,players in the month,5014,,149,2.45,0.02,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gym-rat
+donut-gaming/gym-rat,2026-10,month,players in the month,5015,,124,4.0,0.02,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gym-rat
+donut-gaming/gym-rat,2026-11,month,players in the month,3826,,92,3.23,0.02,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gym-rat
+donut-gaming/gym-rat,2026-12,month,players in the month (to 23-24 December),3014,,97,4.37,0.01,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gym-rat
+twist/46-clock,2026-10,month,players in the month,14162,,102,0.89,0.07,,MEASURED,https://stake-engine.com/api/insights/games/twist/46-clock
+twist/46-clock,2026-10-28,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/twist/46-clock
+twist/46-clock,2026-10-30,peak,first Friday jump,6800,6.18,,1.44,,New Releases placement,LIKELY,"category-dec25 B report: New Releases row starts Friday, one game per studio"
+twist/46-clock,2026-11,month,players in the month,29365,,91,1.17,0.23,,MEASURED,https://stake-engine.com/api/insights/games/twist/46-clock
+twist/46-clock,2026-11-08,drop,collapse to about 100 a day,1706,0.45,,0.92,,placement over; players did not come back,LIKELY,"category-dec25 B report: New Releases row starts Friday, one game per studio"
+twist/46-clock,2026-12,month,players in the month (to 23-24 December),2164,,171,0.93,0.02,,MEASURED,https://stake-engine.com/api/insights/games/twist/46-clock
+paperclip/toon-biker,2026-06,month,players in the month,28998,,151,2.07,0.15,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/toon-biker
+paperclip/toon-biker,2026-06-22,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/toon-biker
+paperclip/toon-biker,2026-07,month,players in the month,26543,,182,2.02,0.13,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/toon-biker
+paperclip/toon-biker,2026-08,month,players in the month,8226,,208,2.15,0.03,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/toon-biker
+paperclip/toon-biker,2026-09,month,players in the month,5070,,183,2.42,0.03,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/toon-biker
+paperclip/toon-biker,2026-10,month,players in the month,4026,,185,2.55,0.02,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/toon-biker
+paperclip/toon-biker,2026-11,month,players in the month,3123,,186,1.76,0.01,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/toon-biker
+paperclip/toon-biker,2026-12,month,players in the month (to 23-24 December),2358,,128,1.97,0.01,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/toon-biker
+twist/58-samurai-dogs-2,2026-08,month,players in the month,37043,,153,1.48,0.19,,MEASURED,https://stake-engine.com/api/insights/games/twist/58-samurai-dogs-2
+twist/58-samurai-dogs-2,2026-08-10,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/twist/58-samurai-dogs-2
+twist/58-samurai-dogs-2,2026-09,month,players in the month,2378,,1275,0.95,0.02,,MEASURED,https://stake-engine.com/api/insights/games/twist/58-samurai-dogs-2
+twist/58-samurai-dogs-2,2026-10,month,players in the month,1814,,2854,0.63,0.01,,MEASURED,https://stake-engine.com/api/insights/games/twist/58-samurai-dogs-2
+twist/58-samurai-dogs-2,2026-11,month,players in the month,1332,,1782,0.83,0.01,,MEASURED,https://stake-engine.com/api/insights/games/twist/58-samurai-dogs-2
+twist/58-samurai-dogs-2,2026-12,month,players in the month (to 23-24 December),964,,182,2.85,0.01,,MEASURED,https://stake-engine.com/api/insights/games/twist/58-samurai-dogs-2
+valkyrie/tiki-wiki-wild,2026-07,month,players in the month,11452,,570,0.23,0.07,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/tiki-wiki-wild
+valkyrie/tiki-wiki-wild,2026-07-28,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/tiki-wiki-wild
+valkyrie/tiki-wiki-wild,2026-08,month,players in the month,22422,,278,0.37,0.11,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/tiki-wiki-wild
+valkyrie/tiki-wiki-wild,2026-09,month,players in the month,2648,,197,1.4,0.01,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/tiki-wiki-wild
+valkyrie/tiki-wiki-wild,2026-10,month,players in the month,1928,,244,0.53,0.01,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/tiki-wiki-wild
+valkyrie/tiki-wiki-wild,2026-11,month,players in the month,4718,,366,0.44,0.02,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/tiki-wiki-wild
+valkyrie/tiki-wiki-wild,2026-11-06,peak,"x2 to x3 for four days, same days as Lazy Viking x14",337,2.52,,0.35,,unexplained,unexplained,
+valkyrie/tiki-wiki-wild,2026-12,month,players in the month (to 23-24 December),2728,,387,0.28,0.01,,MEASURED,https://stake-engine.com/api/insights/games/valkyrie/tiki-wiki-wild
+evoslot/pumpoween,2026-10,month,players in the month,7514,,220,0.71,0.09,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/pumpoween
+evoslot/pumpoween,2026-10-26,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/pumpoween
+evoslot/pumpoween,2026-11,month,players in the month,5336,,172,1.04,0.08,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/pumpoween
+evoslot/pumpoween,2026-11-22,peak,"x3.6, same days as Deadly Duels x7.9",241,3.63,,2.49,,"studio-wide event, not found",unexplained,
+evoslot/pumpoween,2026-12,month,players in the month (to 23-24 December),1102,,187,2.01,0.02,,MEASURED,https://stake-engine.com/api/insights/games/evoslot/pumpoween
+coreffect-interactive/bouncy-skelly,2026-10,month,players in the month,2459,,44,3.42,0.01,,MEASURED,https://stake-engine.com/api/insights/games/coreffect-interactive/bouncy-skelly
+coreffect-interactive/bouncy-skelly,2026-10-29,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/coreffect-interactive/bouncy-skelly
+coreffect-interactive/bouncy-skelly,2026-11,month,players in the month,10238,,62,1.48,0.05,,MEASURED,https://stake-engine.com/api/insights/games/coreffect-interactive/bouncy-skelly
+coreffect-interactive/bouncy-skelly,2026-12,month,players in the month (to 23-24 December),3042,,66,2.44,0.06,,MEASURED,https://stake-engine.com/api/insights/games/coreffect-interactive/bouncy-skelly
+paperclip/zephyrs-blessing,2026-08,month,players in the month,4469,,98,1.47,0.02,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/zephyrs-blessing
+paperclip/zephyrs-blessing,2026-08-31,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/zephyrs-blessing
+paperclip/zephyrs-blessing,2026-09,month,players in the month,39396,,176,2.45,0.2,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/zephyrs-blessing
+paperclip/zephyrs-blessing,2026-10,month,players in the month,3612,,178,0.89,0.02,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/zephyrs-blessing
+paperclip/zephyrs-blessing,2026-11,month,players in the month,2717,,170,1.06,0.01,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/zephyrs-blessing
+paperclip/zephyrs-blessing,2026-12,month,players in the month (to 23-24 December),1873,,126,2.04,0.01,,MEASURED,https://stake-engine.com/api/insights/games/paperclip/zephyrs-blessing
+donut-gaming/gates-of-love,2026-05,month,players in the month,18759,,127,4.14,0.29,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gates-of-love
+donut-gaming/gates-of-love,2026-05-14,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gates-of-love
+donut-gaming/gates-of-love,2026-06,month,players in the month,16071,,133,6.07,0.21,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gates-of-love
+donut-gaming/gates-of-love,2026-07,month,players in the month,3109,,164,5.42,0.05,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gates-of-love
+donut-gaming/gates-of-love,2026-08,month,players in the month,3349,,168,2.8,0.02,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gates-of-love
+donut-gaming/gates-of-love,2026-09,month,players in the month,2908,,194,2.68,0.01,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gates-of-love
+donut-gaming/gates-of-love,2026-10,month,players in the month,2610,,151,3.45,0.01,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gates-of-love
+donut-gaming/gates-of-love,2026-11,month,players in the month,9553,,101,3.86,0.04,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gates-of-love
+donut-gaming/gates-of-love,2026-12,month,players in the month (to 23-24 December),5527,,105,5.33,0.02,,MEASURED,https://stake-engine.com/api/insights/games/donut-gaming/gates-of-love
+mirror-image-gaming/drop-the-neta,2026-05,month,players in the month,16215,,31,1.34,0.32,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-neta
+mirror-image-gaming/drop-the-neta,2026-05-28,release,released,,,,,,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-neta
+mirror-image-gaming/drop-the-neta,2026-06,month,players in the month,30297,,52,1.26,0.2,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-neta
+mirror-image-gaming/drop-the-neta,2026-07,month,players in the month,7768,,60,0.98,0.11,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-neta
+mirror-image-gaming/drop-the-neta,2026-08,month,players in the month,5558,,61,1.04,0.2,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-neta
+mirror-image-gaming/drop-the-neta,2026-09,month,players in the month,3268,,62,1.29,0.15,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-neta
+mirror-image-gaming/drop-the-neta,2026-10,month,players in the month,2502,,66,0.82,0.14,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-neta
+mirror-image-gaming/drop-the-neta,2026-11,month,players in the month,2395,,72,0.79,0.13,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-neta
+mirror-image-gaming/drop-the-neta,2026-12,month,players in the month (to 23-24 December),1546,,67,0.73,0.13,,MEASURED,https://stake-engine.com/api/insights/games/mirror-image-gaming/drop-the-neta

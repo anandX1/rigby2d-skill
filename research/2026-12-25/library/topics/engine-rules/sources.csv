@@ -1,0 +1,7 @@
+id,title,author,year,url,type,access_date,quality,sample_size,supports
+ER1,How games are reviewed,Engine,2026,https://studio.engine.io/docs/approval-guidelines/game-quality-rankings,official rules,2026-12-25,A,,"score, reasons for failing"
+ER2,Math verification,Engine,2026,https://studio.engine.io/docs/approval-guidelines/math-verification,official rules,2026-12-25,A,,maths limits
+ER3,General requirements,Engine,2026,https://studio.engine.io/docs/approval-guidelines,official rules,2026-12-25,A,,content and banned designs
+ER4,FAQ,Engine,2026,https://studio.engine.io/docs/faq,official rules,2026-12-25,A,,"waiting times, number of games"
+ER5,Stake operator page,Engine,2026,https://studio.engine.io/docs/operators/stake,official rules,2026-12-25,A,,release batches and New Releases
+ER6,Payments,Engine,2026,https://studio.engine.io/docs/payments,official rules,2026-12-25,A,,how a studio is paid

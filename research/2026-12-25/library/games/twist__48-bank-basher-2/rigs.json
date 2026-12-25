@@ -1,0 +1,932 @@
+{
+ "game": "twist__48-bank-basher-2",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "components-pixi-package_twistLoader_twistLoader.json",
+   "bones": 3,
+   "pieces": 8,
+   "springs": 0,
+   "anims": [
+    [
+     "loader_full",
+     0,
+     0
+    ],
+    [
+     "loader_idle",
+     0,
+     0
+    ],
+    [
+     "loader_outro",
+     1.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "spines_background_bg.json",
+   "bones": 37,
+   "pieces": 40,
+   "springs": 9,
+   "anims": [
+    [
+     "base_idle",
+     0,
+     1
+    ],
+    [
+     "base_intro",
+     1.67,
+     1
+    ],
+    [
+     "base_title",
+     0,
+     1
+    ],
+    [
+     "bg_shake",
+     0.33,
+     15
+    ],
+    [
+     "bg_zoom_idle",
+     0.13,
+     1
+    ],
+    [
+     "bg_zoom_in",
+     2,
+     1
+    ],
+    [
+     "bg_zoom_out",
+     0.5,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "spines_bigWins_Big_Wins.json",
+   "bones": 71,
+   "pieces": 31,
+   "springs": 0,
+   "anims": [
+    [
+     "a_big_idle",
+     1,
+     10
+    ],
+    [
+     "a_big_intro",
+     1,
+     10
+    ],
+    [
+     "b_super_idle",
+     1,
+     12
+    ],
+    [
+     "b_super_intro",
+     1,
+     23
+    ],
+    [
+     "c_mega_idle",
+     1,
+     10
+    ],
+    [
+     "c_mega_intro",
+     1,
+     24
+    ],
+    [
+     "d_epic_idle",
+     1,
+     10
+    ],
+    [
+     "d_epic_intro",
+     1,
+     20
+    ],
+    [
+     "e_max_idle",
+     1,
+     11
+    ],
+    [
+     "e_max_intro",
+     1,
+     19
+    ],
+    [
+     "f_bigwins_loop",
+     1,
+     3
+    ],
+    [
+     "f_bigwins_outro",
+     0.5,
+     5
+    ],
+    [
+     "f_counter_scale",
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "spines_boxer_boxer.skel",
+   "bones": 17,
+   "pieces": 15,
+   "springs": 7,
+   "anims": [
+    [
+     "idle",
+     2,
+     2
+    ],
+    [
+     "land",
+     0.5,
+     5
+    ],
+    [
+     "punch",
+     0.33,
+     6
+    ],
+    [
+     "punch2",
+     0.33,
+     7
+    ],
+    [
+     "punch_miss",
+     0.5,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "spines_coinFountain_coinfountain.json",
+   "bones": 147,
+   "pieces": 117,
+   "springs": 0,
+   "anims": [
+    [
+     "coin_floor",
+     3.67,
+     10
+    ],
+    [
+     "coin_floor_x",
+     3.67,
+     10
+    ],
+    [
+     "coin_floor_y",
+     3.67,
+     6
+    ],
+    [
+     "coin_fountain_1",
+     1,
+     8
+    ],
+    [
+     "coin_fountain_2",
+     1.33,
+     8
+    ],
+    [
+     "coin_fountain_3",
+     1.67,
+     8
+    ],
+    [
+     "coin_shower_loop",
+     1.23,
+     20
+    ],
+    [
+     "note_shower_loop",
+     4,
+     10
+    ],
+    [
+     "note_shower_special",
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "spines_fsIntro_fs_intro.json",
+   "bones": 7,
+   "pieces": 3,
+   "springs": 0,
+   "anims": [
+    [
+     "fs_idle",
+     0,
+     1
+    ],
+    [
+     "fs_intro",
+     0,
+     1
+    ],
+    [
+     "fs_outro",
+     0.73,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "spines_fsOutro_fs_outro.json",
+   "bones": 27,
+   "pieces": 14,
+   "springs": 0,
+   "anims": [
+    [
+     "tw_idle",
+     2,
+     21
+    ],
+    [
+     "tw_intro",
+     1,
+     21
+    ],
+    [
+     "tw_outro",
+     0.5,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "spines_loader_loader.json",
+   "bones": 13,
+   "pieces": 16,
+   "springs": 0,
+   "anims": [
+    [
+     "loader_full",
+     0,
+     1
+    ],
+    [
+     "loader_idle",
+     2,
+     7
+    ],
+    [
+     "loader_outro",
+     2,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "spines_reelhouse_rh.json",
+   "bones": 209,
+   "pieces": 340,
+   "springs": 0,
+   "anims": [
+    [
+     "antic_idle",
+     1,
+     26
+    ],
+    [
+     "antic_intro",
+     0.67,
+     23
+    ],
+    [
+     "antic_outro",
+     0.47,
+     25
+    ],
+    [
+     "collector_idle",
+     0,
+     0
+    ],
+    [
+     "collector_intro",
+     0.67,
+     3
+    ],
+    [
+     "collector_outro",
+     0.47,
+     3
+    ],
+    [
+     "config_portrait",
+     0,
+     1
+    ],
+    [
+     "hns_frame",
+     0,
+     0
+    ],
+    [
+     "rh_base",
+     4,
+     0
+    ],
+    [
+     "rh_bonus",
+     4,
+     0
+    ],
+    [
+     "rh_prize_collect",
+     1,
+     44
+    ],
+    [
+     "rh_punch",
+     0,
+     0
+    ],
+    [
+     "rh_shake",
+     0.47,
+     5
+    ],
+    [
+     "rh_zoom_idle",
+     0.13,
+     2
+    ],
+    [
+     "rh_zoom_in",
+     2,
+     2
+    ],
+    [
+     "rh_zoom_out",
+     0.5,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "spines_symbolsNew_h1_static.skel",
+   "bones": 14,
+   "pieces": 6,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "spines_symbolsNew_h2_static.skel",
+   "bones": 24,
+   "pieces": 15,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "spines_symbolsNew_h3_static.skel",
+   "bones": 20,
+   "pieces": 14,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "spines_symbolsNew_h4_static.skel",
+   "bones": 27,
+   "pieces": 17,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "spines_symbolsNew_l1_static.skel",
+   "bones": 5,
+   "pieces": 4,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "spines_symbolsNew_l2_static.skel",
+   "bones": 5,
+   "pieces": 3,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "spines_symbolsNew_l3_static.skel",
+   "bones": 5,
+   "pieces": 3,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "spines_symbolsNew_l4_static.skel",
+   "bones": 5,
+   "pieces": 3,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "spines_symbolsNew_null_static.json",
+   "bones": 4,
+   "pieces": 3,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "spines_symbolsNew_prize_static.skel",
+   "bones": 25,
+   "pieces": 27,
+   "springs": 0,
+   "anims": []
+  },
+  {
+   "name": "spines_symbolsNew_symbols.skel",
+   "bones": 149,
+   "pieces": 130,
+   "springs": 1,
+   "anims": [
+    [
+     "dissolve",
+     0,
+     0
+    ],
+    [
+     "dynamite_active",
+     1.6,
+     18
+    ],
+    [
+     "h1_punched",
+     0.33,
+     8
+    ],
+    [
+     "h1_static",
+     0,
+     0
+    ],
+    [
+     "h1_win",
+     2,
+     14
+    ],
+    [
+     "h2_punched",
+     0.33,
+     12
+    ],
+    [
+     "h2_static",
+     0,
+     0
+    ],
+    [
+     "h2_win",
+     2,
+     15
+    ],
+    [
+     "h3_punched",
+     0.33,
+     9
+    ],
+    [
+     "h3_static",
+     0,
+     0
+    ],
+    [
+     "h3_win",
+     2,
+     13
+    ],
+    [
+     "h4_punched",
+     0.33,
+     11
+    ],
+    [
+     "h4_static",
+     0,
+     0
+    ],
+    [
+     "h4_win",
+     2,
+     12
+    ],
+    [
+     "l1_punched",
+     0.33,
+     1
+    ],
+    [
+     "l1_static",
+     0,
+     0
+    ],
+    [
+     "l1_win",
+     2,
+     2
+    ],
+    [
+     "l2_punched",
+     0.33,
+     1
+    ],
+    [
+     "l2_static",
+     0,
+     0
+    ],
+    [
+     "l2_win",
+     2,
+     2
+    ],
+    [
+     "l3_punched",
+     0.33,
+     1
+    ],
+    [
+     "l3_static",
+     0,
+     0
+    ],
+    [
+     "l3_win",
+     2,
+     2
+    ],
+    [
+     "l4_punched",
+     0.33,
+     1
+    ],
+    [
+     "l4_static",
+     0,
+     0
+    ],
+    [
+     "l4_win",
+     2,
+     2
+    ],
+    [
+     "magnet_active",
+     1,
+     2
+    ],
+    [
+     "multiplier_idle",
+     1,
+     0
+    ],
+    [
+     "multiplier_up",
+     0.27,
+     1
+    ],
+    [
+     "null_dodge",
+     0.37,
+     1
+    ],
+    [
+     "null_static",
+     0,
+     0
+    ],
+    [
+     "prize_broken",
+     0,
+     15
+    ],
+    [
+     "prize_collection",
+     0.87,
+     5
+    ],
+    [
+     "prize_dissolve",
+     1,
+     3
+    ],
+    [
+     "prize_empty",
+     0,
+     0
+    ],
+    [
+     "prize_idle",
+     0.27,
+     0
+    ],
+    [
+     "prize_land",
+     0.53,
+     2
+    ],
+    [
+     "prize_multiplied",
+     0.53,
+     13
+    ],
+    [
+     "prize_punched",
+     0.33,
+     15
+    ],
+    [
+     "prize_static",
+     0,
+     0
+    ],
+    [
+     "prize_sticky_idle",
+     0,
+     0
+    ],
+    [
+     "prize_win",
+     2,
+     3
+    ],
+    [
+     "spotlight",
+     0,
+     0
+    ],
+    [
+     "archive/h1_punched_old",
+     0.63,
+     7
+    ],
+    [
+     "archive/h2_punched_old",
+     0.47,
+     11
+    ],
+    [
+     "archive/h3_punched_old",
+     0.47,
+     8
+    ],
+    [
+     "archive/h4_punched_old",
+     0.5,
+     10
+    ],
+    [
+     "archive/magnet_loop",
+     2,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "spines_title_title.json",
+   "bones": 28,
+   "pieces": 31,
+   "springs": 0,
+   "anims": [
+    [
+     "splash_idle",
+     0,
+     1
+    ],
+    [
+     "splash_idle_portrait",
+     12.63,
+     4
+    ],
+    [
+     "splash_intro",
+     1.4,
+     4
+    ],
+    [
+     "splash_intro_portrait",
+     1.07,
+     3
+    ],
+    [
+     "splash_outro",
+     1.03,
+     4
+    ],
+    [
+     "splash_outro_portrait",
+     0.67,
+     4
+    ],
+    [
+     "title_idle",
+     2,
+     0
+    ],
+    [
+     "title_intro",
+     1.33,
+     5
+    ],
+    [
+     "title_rh_idle",
+     4,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "spines_ui_counter_ui_counters.json",
+   "bones": 40,
+   "pieces": 59,
+   "springs": 2,
+   "anims": [
+    [
+     "coin1_empty",
+     0.17,
+     1
+    ],
+    [
+     "coin1_full",
+     0.63,
+     2
+    ],
+    [
+     "coin2_empty",
+     0.17,
+     1
+    ],
+    [
+     "coin2_full",
+     0.63,
+     2
+    ],
+    [
+     "coin3_empty",
+     0.17,
+     1
+    ],
+    [
+     "coin3_full",
+     0.63,
+     2
+    ],
+    [
+     "coin_reset_1",
+     0.63,
+     2
+    ],
+    [
+     "coin_reset_2",
+     0.63,
+     2
+    ],
+    [
+     "coin_reset_3",
+     0.63,
+     2
+    ],
+    [
+     "holdspin_idle",
+     3.33,
+     0
+    ],
+    [
+     "holdspin_intro",
+     0.53,
+     2
+    ],
+    [
+     "holdspin_outro",
+     0.47,
+     3
+    ],
+    [
+     "holdspin_portrait",
+     0,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "ui-slots_buyButton_buybutton.json",
+   "bones": 15,
+   "pieces": 22,
+   "springs": 0,
+   "anims": [
+    [
+     "buy_button_active_click",
+     0.5,
+     3
+    ],
+    [
+     "buy_button_active_disabled",
+     0,
+     0
+    ],
+    [
+     "buy_button_active_hover",
+     1,
+     2
+    ],
+    [
+     "buy_button_active_idle",
+     5.33,
+     1
+    ],
+    [
+     "buy_button_active_intro",
+     0.67,
+     1
+    ],
+    [
+     "buy_button_active_outro",
+     0.67,
+     1
+    ],
+    [
+     "buy_button_click",
+     0.5,
+     3
+    ],
+    [
+     "buy_button_disabled",
+     0,
+     0
+    ],
+    [
+     "buy_button_hover",
+     1,
+     2
+    ],
+    [
+     "buy_button_idle",
+     5.33,
+     2
+    ],
+    [
+     "buy_button_intro",
+     0.6,
+     2
+    ],
+    [
+     "buy_button_play_active_intro",
+     0.67,
+     1
+    ],
+    [
+     "buy_button_play_active_outro",
+     0.67,
+     1
+    ],
+    [
+     "buy_button_play_click",
+     0.5,
+     3
+    ],
+    [
+     "buy_button_play_disabled",
+     0,
+     0
+    ],
+    [
+     "buy_button_play_hover",
+     1,
+     2
+    ],
+    [
+     "buy_button_play_idle",
+     5.33,
+     2
+    ],
+    [
+     "buy_button_play_intro",
+     0.6,
+     2
+    ]
+   ]
+  }
+ ]
+}

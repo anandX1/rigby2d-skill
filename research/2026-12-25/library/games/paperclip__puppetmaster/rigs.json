@@ -1,0 +1,415 @@
+{
+ "game": "paperclip__puppetmaster",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "v9_assets_pm_backgrounds.skel",
+   "bones": 211,
+   "pieces": 75,
+   "springs": 53,
+   "anims": [
+    [
+     "0_base_enter",
+     1.17,
+     129
+    ],
+    [
+     "0_base_idle",
+     20,
+     19
+    ],
+    [
+     "0_bonus_enter",
+     1.23,
+     131
+    ],
+    [
+     "0_bonus_idle",
+     20,
+     108
+    ],
+    [
+     "1_zoom_in",
+     1.67,
+     1
+    ],
+    [
+     "1_zoom_out",
+     1.67,
+     1
+    ],
+    [
+     "2_fade",
+     0,
+     0
+    ],
+    [
+     "3_shake",
+     0.33,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "v9_assets_pm_character.skel",
+   "bones": 135,
+   "pieces": 45,
+   "springs": 66,
+   "anims": [
+    [
+     "idle",
+     2,
+     12
+    ],
+    [
+     "win",
+     3.33,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "v9_assets_pm_reelhouse.skel",
+   "bones": 150,
+   "pieces": 185,
+   "springs": 15,
+   "anims": [
+    [
+     "0_mobile",
+     0,
+     2
+    ],
+    [
+     "1_idle",
+     3.57,
+     6
+    ],
+    [
+     "2_enter",
+     1,
+     6
+    ],
+    [
+     "2_exit",
+     0.67,
+     4
+    ],
+    [
+     "2_splash_idle",
+     2.33,
+     33
+    ],
+    [
+     "2_splash_intro",
+     1.57,
+     7
+    ],
+    [
+     "2_splash_outro",
+     0.87,
+     7
+    ],
+    [
+     "3_push",
+     0.33,
+     3
+    ],
+    [
+     "3_shake",
+     0.33,
+     4
+    ],
+    [
+     "3_skip",
+     0.33,
+     0
+    ],
+    [
+     "3_spin_start",
+     0.33,
+     3
+    ],
+    [
+     "4_title_idle",
+     8,
+     18
+    ],
+    [
+     "4_title_win",
+     1,
+     18
+    ],
+    [
+     "5_apply_mult",
+     2.2,
+     16
+    ],
+    [
+     "5_splash_mobile_modifier",
+     0,
+     2
+    ],
+    [
+     "6_glow",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "v9_assets_pm_screens.skel",
+   "bones": 354,
+   "pieces": 260,
+   "springs": 108,
+   "anims": [
+    [
+     "addfs",
+     2.77,
+     54
+    ],
+    [
+     "bigwin",
+     1.53,
+     37
+    ],
+    [
+     "bonus_intro",
+     1.33,
+     35
+    ],
+    [
+     "bonus_outro",
+     0.8,
+     36
+    ],
+    [
+     "epicwin",
+     7.83,
+     73
+    ],
+    [
+     "epic_intro",
+     1.23,
+     38
+    ],
+    [
+     "epic_outro",
+     0.8,
+     38
+    ],
+    [
+     "maxwin",
+     10.83,
+     120
+    ],
+    [
+     "megawin",
+     5.23,
+     61
+    ],
+    [
+     "smallwin",
+     1.53,
+     35
+    ],
+    [
+     "superwin",
+     3.23,
+     48
+    ],
+    [
+     "super_intro",
+     1.27,
+     37
+    ],
+    [
+     "super_outro",
+     0.8,
+     37
+    ],
+    [
+     "total_win_end",
+     0.83,
+     28
+    ],
+    [
+     "total_win_idle",
+     2,
+     52
+    ],
+    [
+     "total_win_start",
+     1,
+     34
+    ]
+   ]
+  },
+  {
+   "name": "v9_assets_pm_symbols_bonus.skel",
+   "bones": 80,
+   "pieces": 45,
+   "springs": 37,
+   "anims": [
+    [
+     "bonus_land",
+     0.67,
+     75
+    ],
+    [
+     "bonus_static",
+     2,
+     75
+    ],
+    [
+     "bonus_win",
+     1.33,
+     75
+    ]
+   ]
+  },
+  {
+   "name": "v9_assets_pm_symbols_dissolve.skel",
+   "bones": 17,
+   "pieces": 15,
+   "springs": 0,
+   "anims": [
+    [
+     "dissolve",
+     0.5,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "v9_assets_pm_symbols_highs.skel",
+   "bones": 129,
+   "pieces": 139,
+   "springs": 12,
+   "anims": [
+    [
+     "h1_static",
+     1,
+     8
+    ],
+    [
+     "h1_win",
+     0.67,
+     21
+    ],
+    [
+     "h2_static",
+     0,
+     19
+    ],
+    [
+     "h2_win",
+     0.67,
+     20
+    ],
+    [
+     "h3_static",
+     0,
+     25
+    ],
+    [
+     "h3_win",
+     0.67,
+     27
+    ],
+    [
+     "h4_static",
+     0,
+     12
+    ],
+    [
+     "h4_win",
+     0.67,
+     15
+    ]
+   ]
+  },
+  {
+   "name": "v9_assets_pm_symbols_lows.skel",
+   "bones": 120,
+   "pieces": 99,
+   "springs": 57,
+   "anims": [
+    [
+     "l1_static",
+     0,
+     6
+    ],
+    [
+     "l1_win",
+     1,
+     16
+    ],
+    [
+     "l2_static",
+     0,
+     6
+    ],
+    [
+     "l2_win",
+     1,
+     16
+    ],
+    [
+     "l3_static",
+     0,
+     6
+    ],
+    [
+     "l3_win",
+     1,
+     16
+    ],
+    [
+     "l4_static",
+     0,
+     6
+    ],
+    [
+     "l4_win",
+     1,
+     16
+    ],
+    [
+     "l5_static",
+     0,
+     7
+    ],
+    [
+     "l5_win",
+     1,
+     19
+    ]
+   ]
+  },
+  {
+   "name": "v9_assets_pm_symbols_trigger.skel",
+   "bones": 112,
+   "pieces": 81,
+   "springs": 27,
+   "anims": [
+    [
+     "trigger_land",
+     0.67,
+     72
+    ],
+    [
+     "trigger_static",
+     2,
+     72
+    ],
+    [
+     "trigger_win",
+     2,
+     88
+    ]
+   ]
+  }
+ ]
+}

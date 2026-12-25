@@ -1,0 +1,344 @@
+{
+ "id": "donut-gaming__dr-cheddar",
+ "name": "Dr Cheddar",
+ "studio": "donut-gaming",
+ "released": "2026-12-07",
+ "theme": "mad rat scientist",
+ "tone": "funny, a little evil",
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv named co-owner by the studio, 10 May 2026; Yassuo joined in an unspecified role (tie of the studio; this game itself was not audited)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://win.gg/donut-gaming-trainwreckstv-co-owner/"
+  }
+ ],
+ "stats": {
+  "players_30d": 8438,
+  "players_all": 8438,
+  "bets": 1533838,
+  "turnover": 7078554,
+  "days_per_player_adj": null,
+  "hold": null,
+  "date": "2026-12-23",
+  "best_month": 8438,
+  "players_by_month": [
+   8438
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 51700000,
+   "above_price": 0.115
+  },
+  {
+   "name": "Bonus Chance",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 29800000,
+   "above_price": 0.076
+  },
+  {
+   "name": "Improved Bonus Chance",
+   "price": 25.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 250000,
+   "above_price": 0.03
+  },
+  {
+   "name": "Bonus buy",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 5000000,
+   "above_price": 0.31
+  },
+  {
+   "name": "Super bonus",
+   "price": 300.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 3700000,
+   "above_price": 0.294
+  },
+  {
+   "name": "God Spin",
+   "price": 500.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 1000,
+   "above_price": 0.159
+  },
+  {
+   "name": "Cheatcode Box",
+   "price": 1000.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 2500,
+   "above_price": 0.16
+  },
+  {
+   "name": "Max Or Nothing",
+   "price": 1000.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 52,
+   "above_price": 0.019
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.828,
+  "below_price": 0.057,
+  "above_price": 0.115,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 17.1
+ },
+ "wins": [
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 6.5,
+   "beats": "hold 6 s, out 0.5 s"
+  },
+  {
+   "tier": "super",
+   "from_x": null,
+   "seconds": 6.5,
+   "beats": "hold 6 s, out 0.5 s"
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 6.5,
+   "beats": "hold 6 s, out 0.5 s"
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 6.5,
+   "beats": "hold 6 s, out 0.5 s"
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "rat with gold gloves and chain, whole body",
+  "pieces": 74,
+  "bones": 559,
+  "meshes": null,
+  "springs": 0,
+  "animations": [
+   {
+    "name": "enter",
+    "seconds": 1.47,
+    "trigger": null
+   },
+   {
+    "name": "idle",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "idle2",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "action",
+    "seconds": 5,
+    "trigger": null
+   },
+   {
+    "name": "win",
+    "seconds": 2.8,
+    "trigger": null
+   },
+   {
+    "name": "fx_claw_idle",
+    "seconds": 2,
+    "trigger": null
+   },
+   {
+    "name": "fx_claw_scan",
+    "seconds": 1.2,
+    "trigger": null
+   },
+   {
+    "name": "fx_claw_flash",
+    "seconds": 0.6,
+    "trigger": null
+   },
+   {
+    "name": "fx_syringe_squirt",
+    "seconds": 0.6,
+    "trigger": null
+   }
+  ],
+  "expressions": [
+   "idle",
+   "excited"
+  ]
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "spine-study",
+   "what": "Our Spine, lazy-mascot and pose studies",
+   "path": "studio/library/mascot/SPINE-STUDY.md",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "mascot"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Rules, board and act not saved.",
+  "Sound not measured."
+ ],
+ "set": "teardown",
+ "audit": {
+  "fairness": null,
+  "reasons": "studio tie only",
+  "usable_for": "Craft, maths, return play. Not reach, not theme demand",
+  "search_depth": "studio only",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

@@ -1,0 +1,7 @@
+id,claim,number,source_ids,label,confidence,limits
+ACC1,A short act runs 1 to 2 seconds and touches the board 0.3 to 0.8 seconds after it starts.,"1-2 s, 0.3-0.8 s",AC1,MEASURED,medium,"Contact is marked in the files of 7 games, 6 of them inside this range."
+ACC2,"In 13 of 21 acts more than 80% of the visible pieces move, not only an arm.",13 of 21,AC1,MEASURED,high,Read from the animation files.
+ACC3,Only 4 of 33 character rigs have a clear losing clip; most keep idling.,4 of 33,AC1,MEASURED,medium,Judged from clip names.
+ACC4,"A big win runs longer than a small one, and the win screen grows from about 2 seconds to 10 or 11 at the maximum.",2 s to 10-11 s,AC1,MEASURED,high,Local animation files.
+ACC5,"Our hard puppet needed 2.7 versions a move, our soft giant 2.4, our glove-handed rabbit 7.8.",2.4 to 7.8 versions,AC1,MEASURED,medium,30 moves of our own on four characters.
+ACC6,A game with one idle and one win act is enough if they are done well.,,AC1,OPINION,medium,The Lazy games have no act on the board at all.

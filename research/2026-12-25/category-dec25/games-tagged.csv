@@ -1,0 +1,795 @@
+﻿id,key,name,studio,released,cat,conf,basis,in_random,top200_rank,players_all,players_30d,nov,peak,missing
+0,savage-gaming/circus-wreck,CIRCUS WRECK,savage-gaming,2026-07-09,other,low,name only,1,,4375,21,44,4045,0
+1,monolith/tome-of-anubis,Tome of Anubis,monolith,2026-12-03,mythology/fantasy,medium,name only,0,117,12160,12160,0,12160,0
+2,badapple/anubis-awakens,Anubis Awakens,badapple,2026-11-07,mythology/fantasy,medium,name only,1,,487,127,414,414,0
+3,humuslot/lunar-loot, LUNAR LOOT,humuslot,2026-12-07,sci-fi,low,name only,1,,184,184,0,184,0
+4,veniline/mailbox-mayhem,MAILBOX MAYHEM,veniline,2026-12-06,job/roleplay,high,name+description,1,,187,187,0,187,0
+5,twist/18_97,Krakens Curse,twist,2025-06-12,mythology/fantasy,medium,name only,1,,25770,1514,1267,8565,0
+6,noctra-games/golden-continental,Golden continental,noctra-games,2026-10-28,money/luxury,low,name only,1,,168,2,117,117,0
+7,meta-gaming/raid-bound,Raid Bound,meta-gaming,2026-10-24,horror/dark fantasy,high,name+description,1,,34316,4073,18847,20271,0
+8,monk-games/launch,Launch,monk-games,2025-09-23,sci-fi,low,name only,1,,891,2,4,505,0
+9,overkill-gaming/yeti-smash,Yeti Smash,overkill-gaming,2026-12-04,sports,high,name+description,1,,172,172,0,172,0
+10,vice-gaming/beat-blaster,Beat Blaster,vice-gaming,2026-11-20,other,low,name only,1,,124,71,99,99,0
+11,0xedge/rotten-plague,Rotten Plague,0xedge,2026-12-18,horror/dark fantasy,medium,name only,1,,1077,1077,0,1077,0
+12,spinify/gummy-outlaws,Gummy Outlaws,spinify,2026-11-20,food/candy/fruit,medium,name only,0,94,20716,13962,15769,15769,0
+13,acb-games/seventh-heaven,Seventh Heaven,acb-games,2026-10-02,classic/retro/table,medium,name only,1,,537,16,16,514,0
+14,titan/dojo-duel-2,Dojo Duel 2,titan,2026-07-21,versus/duel,high,name+description,1,,94571,4664,5415,60059,0
+15,fart-labs/rudolphs-hangover,Rudolph's Hangover,fart-labs,2026-12-21,seasonal/holiday,medium,name only,1,,265,265,0,265,0
+16,twist/65-super-aces,Super Aces,twist,2026-11-25,classic/retro/table,medium,name only,0,43,25162,25162,8381,18478,0
+17,titan/underworld-2,Underworld 2,titan,2026-12-02,horror/dark fantasy,low,name only,0,17,42614,42614,0,42614,0
+18,cake/pinata-rumble,Piñata Rumble,cake,2026-10-22,food/candy/fruit,low,name only,1,,911,56,80,796,0
+19,clover-labs/slay-bells,Slay Bells,clover-labs,2026-12-20,seasonal/holiday,medium,name only,1,,591,591,0,591,0
+20,donut-gaming/hakuna-banana,Hakuna Banana,donut-gaming,2026-12-10,animals,medium,name only,0,74,16178,16178,0,16178,0
+21,gcr-gaming/snail-hunt,Snail Hunt,gcr-gaming,2026-11-12,animals,medium,name only,1,,160,43,152,152,0
+22,zelikman/space-trading-extreme,space trading extreme,zelikman,2026-03-26,sci-fi,medium,name only,1,,1004,15,12,672,0
+23,lovejoy-studios/eddie-vs-crane,Eddie Vs Crane,lovejoy-studios,2026-10-10,versus/duel,medium,name only,1,,514,9,48,464,0
+24,donut-gaming/solar-girl,Solar Girl,donut-gaming,2026-04-21,sci-fi,low,name only,0,197,50711,7383,9631,20463,0
+25,lk7/blackjack-5000,Blackjack 5000,lk7,2026-09-18,classic/retro/table,medium,name only,0,191,27226,7606,8257,12265,0
+26,surgeplay/dead-shot,Dead Shot,surgeplay,2026-09-13,western,low,name only,1,,2233,33,48,2109,0
+27,jackpot-labs/spore-score,Spore,jackpot-labs,2026-08-19,horror/dark fantasy,low,name only,1,,1163,6,8,921,0
+28,reel-rush-gaming/ocean-friends,OCEAN FRIENDS,reel-rush-gaming,2026-04-08,animals,medium,name only,1,,3193,19,12,3043,0
+29,coreffect-interactive/candy-swipe,Candy Swipe MatchWin™,coreffect-interactive,2026-10-14,food/candy/fruit,high,name+description,0,11,319855,59564,188309,188309,0
+30,pocket-play/eggs-cubed,Eggs Cubed,pocket-play,2026-12-01,food/candy/fruit,low,name only,0,66,17364,17364,0,17363,0
+31,forge3/mystery-gnomes,Mystery Gnomes,forge3,2026-11-27,mythology/fantasy,high,name+description,1,,252,252,138,138,0
+32,lyubanity/pitman,PITMAN,lyubanity,2026-09-18,job/roleplay,low,name only,1,,1066,7,9,923,0
+33,btb/crypto-degens,Crypto Degens,btb,2026-03-27,meme/satire/dark humour,medium,name only,1,,2385,4,3,1360,0
+34,paperclip/deal-with-the-devil,Deal with the Devil,paperclip,2026-10-26,horror/dark fantasy,high,name+description,0,174,93674,8318,68507,68507,0
+35,meta-gaming/christmas-presents,Christmas Presents,meta-gaming,2026-12-16,seasonal/holiday,medium,name only,0,61,18590,18590,0,18590,0
+36,knave/spell-streak,Spell Streak,knave,2026-11-30,mythology/fantasy,medium,name only,1,,307,307,139,170,0
+37,polymath-games/manticore-unleashed,Manticore Unleashed,polymath-games,2026-11-27,mythology/fantasy,medium,name only,1,,283,283,168,168,0
+38,twisted-soul-studios/chocolate-drop,Chocolate Drop,twisted-soul-studios,2026-12-16,food/candy/fruit,medium,name only,1,,957,957,0,957,0
+39,doone-games/paw-street-payday,Paw Street Payday,doone-games,2026-10-03,animals,medium,name only,1,,275,1,2,274,0
+40,eternal-slots/rubberhose-extreme-ways,Rubberhose Extreme Ways,eternal-slots,2026-11-14,mythology/fantasy,high,name+description,1,,250,89,221,221,0
+41,uppercut/last-legend,Last Legend,uppercut,2026-04-28,unclear from name,low,name only,1,,27503,514,520,21127,0
+42,twisted-soul-studios/feeding-hour-2,Feeding Hour 2,twisted-soul-studios,2026-12-09,animals,low,name only,1,,737,737,0,737,0
+43,dodep-club/ganja-granny,Ganja Granny,dodep-club,2026-11-18,meme/satire/dark humour,high,name+description,1,,303,168,236,236,0
+44,993games/menelaos,Menelaos,993games,2026-07-27,mythology/fantasy,medium,name only,1,,1067,2,4,905,0
+45,fivemount-studio/gator-king,Gator King,fivemount-studio,2026-12-18,animals,high,name+description,1,,68,68,0,68,0
+46,bubi-games/thunderhold,THUNDERHOLD,bubi-games,2026-11-12,mythology/fantasy,high,name+description,1,,229,64,218,218,0
+47,pocket-play/candy-cannon,Candy Cannon,pocket-play,2026-11-18,food/candy/fruit,medium,name only,0,125,21368,11614,19405,19405,0
+48,ms-studio/frostcrown-fury,FROSTCROWN FURY,ms-studio,2026-12-21,mythology/fantasy,medium,name only,1,,106,106,0,106,0
+49,knockout-labs/frozen-treasure,Frozen Treasure,knockout-labs,2026-12-01,other,medium,name only,0,198,7381,7381,0,7381,0
+50,passq/moon-ink,Moon Ink,passq,2026-12-04,unclear from name,low,name only,1,,206,206,0,206,0
+51,project-bbc/xmas,Xmas Dream,project-bbc,2026-12-21,seasonal/holiday,high,name+description,1,,64,64,0,64,0
+52,alpha-male-gaming/burnout-boulevard,Burnout Boulevard,alpha-male-gaming,2026-10-12,sports,low,name only,1,,3027,28,92,2953,0
+53,tofu/rinse-the-books,Rinse The Books,tofu,2026-12-18,crime/gangster,medium,name only,1,,90,90,0,90,0
+54,raconstudios/ottoman-shadows-karagoz-vs-hacivat,Ottoman Shadows: Karagoz vs Hacıvat,raconstudios,2026-11-25,versus/duel,medium,name only,1,,116,116,53,65,0
+55,pocket-play/dragon-keeper,Dragon Keeper,pocket-play,2026-06-11,mythology/fantasy,medium,name only,1,,22002,532,541,19063,0
+56,paperclip/lazy-viking,Lazy Viking,paperclip,2026-01-26,mythology/fantasy,low,name only,0,180,76164,8058,9797,44478,0
+57,ign/ignite-turkey,IGNITE TURKEY,ign,2026-10-27,seasonal/holiday,low,name only,0,150,14989,9564,13457,13457,0
+58,helio-labs/bury-the-hatchet,BURY THE HATCHET,helio-labs,2026-12-23,unclear from name,low,name only,1,,103,103,0,103,0
+59,massive/41_doubleflux,Double Flux,massive,2026-07-16,classic/retro/table,high,name+description,1,,115115,1754,1994,84784,0
+60,cc-studios/fruit-slash, Fruit Blade,cc-studios,2026-11-11,food/candy/fruit,high,name+description,1,,254,62,242,242,0
+61,darkbyte/scrolls-of-the-realm,Scrolls of the Realm,darkbyte,2026-08-03,mythology/fantasy,medium,name only,1,,1427,3,3,1403,0
+62,gaming-vault/lantern-lord,Lantern Lord,gaming-vault,2026-11-11,horror/dark fantasy,low,name only,1,,144,43,141,141,0
+63,spin-4-fun/beaches-and-babes,Beaches and Babes,spin-4-fun,2026-07-28,adult/flirty,medium,name only,1,,1681,20,16,1355,0
+64,maverick-studios/soul-collector,Soul Collector,maverick-studios,2026-11-23,horror/dark fantasy,medium,name only,0,59,21344,20081,7194,16148,0
+65,lk7/plinko-100000,Plinko 100000,lk7,2026-05-16,other,high,name+description,0,121,89012,11763,8074,42011,0
+66,7elevenlabs/robot-snail,ROBOT SNAIL,7elevenlabs,2026-12-21,sci-fi,medium,name only,1,,76,76,0,76,0
+67,uprise-studios/the-last-act,The Last Act,uprise-studios,2026-10-26,unclear from name,low,name only,1,,241,21,126,126,0
+68,blazeogames/recto,Recto,blazeogames,2026-01-12,unclear from name,low,name only,1,,128,0,2,56,0
+69,one-more-studios/dungeon-delicacies,Dungeon Delicacies,one-more-studios,2026-09-27,food/candy/fruit,medium,name only,1,,5703,378,550,3005,0
+70,catville-games/capsule-pop,Capsule Pop,catville-games,2026-12-10,other,low,name only,1,,199,199,0,199,0
+71,pixo-gaming/black-ledger,Black Ledger,pixo-gaming,2026-11-25,crime/gangster,low,name only,1,,496,496,373,373,0
+72,creative-city/princess-98,Princess 98,creative-city,2026-06-06,other,low,name only,1,,7313,187,264,5519,0
+73,rubygaming/cookie-claus,Cookie Claus,rubygaming,2026-12-21,seasonal/holiday,medium,name only,1,,236,236,0,236,0
+74,good-times/sea-smoke,Sea Smoke,good-times,2026-07-21,other,low,name only,1,,1667,23,38,1330,0
+75,cotton-balls/arcade-club,Arcade Club,cotton-balls,2026-10-03,classic/retro/table,low,name only,1,,1879,42,30,1841,0
+76,reactorgames/bixian-100k,Bixian 100K,reactorgames,2026-10-06,Asian luck,medium,name only,1,,4238,54,88,4164,0
+77,kanteplay/quincy-rich,Quincy Rich,kanteplay,2026-11-21,money/luxury,low,name only,1,,116,76,79,79,0
+78,maxrng/stuntman-dan,Stuntman Dan,maxrng,2025-08-14,job/roleplay,medium,name only,1,,873,9,12,210,0
+79,butter/gingy-house,Gingy House,butter,2026-12-11,seasonal/holiday,medium,name only,0,100,13148,13148,0,13148,0
+80,valkyrie/altar-of-souls,Altar of Souls,valkyrie,2026-10-19,horror/dark fantasy,high,name+description,0,183,37333,7999,12993,22551,0
+81,valkyrie/high-elf,High Elf,valkyrie,2026-08-26,mythology/fantasy,high,name+description,0,166,67488,8678,9561,39313,0
+82,golos-games/island-bonanza,Island Bonanza,golos-games,2026-03-12,other,low,name only,1,,3714,47,27,2548,0
+83,dopamine-studios/lucky-benny,Lucky Benny,dopamine-studios,2026-01-01,other,low,name only,1,,9858,8,4,9485,0
+84,slothgames/spinferno,Spinferno,slothgames,2026-11-03,horror/dark fantasy,low,name only,1,,2338,38,2322,2322,0
+85,iciq/vlad-morgana,Vlad & Morgana,iciq,2026-08-22,horror/dark fantasy,medium,name only,1,,1729,17,15,1385,0
+86,mad-gain/great-tits,Great Tits,mad-gain,2026-12-13,adult/flirty,low,name only,1,,1129,1129,0,1129,0
+87,titan/sugar-nana,Sugar Nana,titan,2026-11-25,adult/flirty,low,name only,1,8,68855,68855,28894,49031,0
+88,playboy/bordello,BORDELLO,playboy,2026-12-14,adult/flirty,medium,name only,1,,169,169,0,169,0
+89,uppercut/rudolph-s-revenge,Rudolph's Revenge,uppercut,2026-12-15,seasonal/holiday,medium,name only,0,111,12669,12669,0,12669,0
+90,creative-city/gargoyles,Gargoyles,creative-city,2026-12-18,horror/dark fantasy,medium,name only,0,154,9352,9352,0,9352,0
+91,twist/31_97,Bank Basher,twist,2025-12-28,crime/gangster,high,name+description,0,92,230130,14203,11280,131045,0
+92,dropx/baba-yaga,Baba Yaga: Night Flight,dropx,2026-11-06,horror/dark fantasy,medium,name only,1,,255,27,242,242,0
+93,bolly-studios/view-bot,ViewBot,bolly-studios,2026-09-12,meme/satire/dark humour,medium,name only,1,,1503,79,165,1269,0
+94,girlpower/blade-bandit,Blade Bandit,girlpower,2026-12-13,other,low,name only,1,,115,115,0,115,0
+95,hypr-studios/cannon-volley,Cannon Volley,hypr-studios,2026-09-15,other,low,name only,1,,1428,16,28,1337,0
+96,torqet-studios/pigsmas-markets,Pigsmas Markets,torqet-studios,2026-12-04,seasonal/holiday,medium,name only,1,,214,214,0,214,0
+97,whynot/hockey-bratva,Over The Puck,whynot,2026-08-31,sports,medium,name only,1,,1461,12,17,996,0
+98,netherplay/purgatory,Purgatory,netherplay,2026-11-17,horror/dark fantasy,medium,name only,1,,251,129,193,193,0
+99,ovryx-gaming/star-fruits,Star Fruits,ovryx-gaming,2026-12-21,classic/retro/table,medium,name only,1,,682,682,0,682,0
+100,lotors/mineforge,MineForge,lotors,2026-08-19,job/roleplay,medium,name only,1,,1273,22,48,710,0
+101,donut-gaming/day-zero-outbreak,Day Zero Outbreak,donut-gaming,2026-09-23,horror/dark fantasy,high,name+description,0,55,50704,21140,11824,19833,0
+102,compay-studios/suplex-sundays,Suplex sundays,compay-studios,2026-11-03,sports,medium,name only,1,,181,8,175,175,0
+103,odd-theory/oracle-of-odds,Oracle of Odds,odd-theory,2026-12-10,mythology/fantasy,low,name only,1,,96,96,0,96,0
+104,one-tick-gaming/oni-drop,Oni Drop,one-tick-gaming,2026-12-13,Asian luck,medium,name only,0,110,12720,12720,0,12720,0
+105,unique-gaming/unique-clocked-out,CLOCKED OUT,unique-gaming,2026-08-25,job/roleplay,medium,name only,1,,1267,8,12,980,0
+106,olimp/grand-wish,Grand Wish,olimp,2026-09-13,other,low,name only,1,,1160,15,31,1070,0
+107,vice-gaming/lost-luggage,LOST LUGGAGE,vice-gaming,2026-12-16,job/roleplay,low,name only,1,,252,252,0,252,0
+108,empire-of-wilds/queen-of-the-sandstorm,QUEEN OF THE SANDSTORM,empire-of-wilds,2026-11-28,mythology/fantasy,low,name only,1,,376,376,228,228,0
+109,astera-works/boogie-bolt,Boogie Bolt,astera-works,2026-11-24,unclear from name,low,name only,1,,140,140,82,82,0
+110,freaky-lab/gate-of-zeus,Titan Storm,freaky-lab,2026-10-21,mythology/fantasy,low,name only,1,,8318,1116,1777,6256,0
+111,lunora-games/portal-panic,Rift Garage,lunora-games,2026-10-13,job/roleplay,high,name+description,1,,273,1,20,253,0
+112,twist/48-bank-basher-2,Bank Basher 2 Vegas,twist,2026-10-14,crime/gangster,high,name+description,0,70,62471,16517,20365,46618,0
+113,ticket-machine/2048,2048,ticket-machine,2026-04-13,other,medium,name only,1,,1065,14,19,866,0
+114,knockout-labs/roid-rage,Roid Rage,knockout-labs,2026-10-05,sports,high,name+description,1,,20623,1539,2037,18511,0
+115,zeros-and-ones/moonfox,Moonfox,zeros-and-ones,2026-11-14,Asian luck,high,name+description,1,,220,75,209,209,0
+116,butter/coasters,Coasters,butter,2026-09-17,other,high,name+description,0,185,30715,7966,7164,15891,0
+117,valkyrie/waylanders-forge,Waylanders Forge,valkyrie,2026-02-26,mythology/fantasy,high,name+description,0,3,358705,130224,113627,113627,0
+118,vantixgames/crow-ronin,Crow Ronin,vantixgames,2026-12-16,Asian luck,high,name+description,1,,130,130,0,130,0
+119,colhis/lunthorn,LUNTHORN,colhis,2026-11-09,unclear from name,low,name only,1,,240,78,193,193,0
+120,kraken-games/cupidus,Cupidus,kraken-games,2026-06-08,mythology/fantasy,medium,name only,1,,3185,20,25,3051,0
+121,toofast/american-psycho,American Psycho,toofast,2026-12-17,horror/dark fantasy,low,name only,1,,120,120,0,120,0
+122,venos-studio/worm-hole,Worm Hole,venos-studio,2026-12-22,unclear from name,low,name only,1,,130,130,0,130,0
+123,xposed-studios/ronalds-revenge,Ronalds Revenge,xposed-studios,2026-12-01,meme/satire/dark humour,low,name only,0,147,9709,9709,0,9709,0
+124,valkyrie/waylanders-cup,Waylanders Cup,valkyrie,2026-06-17,sports,high,name+description,0,145,83000,10036,9935,41903,0
+125,tonistrike/kappa-caper,KAPPA CAPER,tonistrike,2026-11-16,Asian luck,medium,name only,1,,130,51,120,120,0
+126,twist/37-boom,Boom,twist,2026-04-14,horror/dark fantasy,high,name+description,0,178,166820,8102,9574,103936,0
+127,9x16/super-liga,SUPER LIGA,9x16,2026-10-06,sports,medium,name only,1,,329,3,21,310,0
+128,chatty-games/vampire-survivor,Bloody Lady,chatty-games,2026-10-06,horror/dark fantasy,medium,name only,1,,2861,51,128,2741,0
+129,vertigo-gaming/snakes-on-a-plane,Snakes On A Plane,vertigo-gaming,2026-10-25,animals,medium,name only,1,,2269,42,323,1963,0
+130,dng-slots/bomb-the-wall,BOMB THE WALL,dng-slots,2026-12-14,crime/gangster,low,name only,1,,500,500,0,500,0
+131,grindhouse/snake-escape,SNAKE ESCAPE,grindhouse,2026-11-13,animals,medium,name only,1,,100,36,96,96,0
+132,dristos-prod/destroy-god,DESTROY GOD,dristos-prod,2026-12-20,mythology/fantasy,medium,name only,1,,88,88,0,88,0
+133,contraband/mossbound,Mossbound,contraband,2026-12-08,horror/dark fantasy,high,name+description,1,,528,528,0,528,0
+134,terminal-games/rivals,Rivals,terminal-games,2026-11-26,versus/duel,medium,name only,0,15,48056,48056,26921,29304,0
+135,chatty-games/spooky-bat,Spooky Bat,chatty-games,2026-11-18,horror/dark fantasy,medium,name only,1,,2204,455,2135,2135,0
+136,yeti-games/bloody-wild,Bloody Wild,yeti-games,2026-10-16,horror/dark fantasy,low,name only,1,,1960,34,107,1882,0
+137,wayward-atlas/pharaohs-reign,Pharaoh's Reign,wayward-atlas,2026-12-06,mythology/fantasy,medium,name only,1,,131,131,0,131,0
+138,hio-games/spikes,Spikes,hio-games,2026-08-19,unclear from name,low,name only,1,,756,19,18,551,0
+139,valdrune/valhalla-feast,Valhalla Feast,valdrune,2026-11-24,mythology/fantasy,medium,name only,1,,162,162,94,94,0
+140,lucky-bastards-studio/stoners,Stoners,lucky-bastards-studio,2026-12-07,meme/satire/dark humour,medium,name only,1,,1530,1530,0,1530,0
+141,maximus-gaming/dexters-lair,Dexters Lair,maximus-gaming,2026-04-02,other,low,name only,1,,2429,4,3,2342,0
+142,gainz-games/eye-of-osiris,Eye of Osiris,gainz-games,2026-05-29,mythology/fantasy,medium,name only,1,,2374,8,9,1649,0
+143,terminal-games/the-regent,The Regent,terminal-games,2026-12-03,unclear from name,low,name only,0,28,32388,32388,0,32388,0
+144,tarchini-games/midnight-manor-100k,MIDNIGHT MANOR 50K,tarchini-games,2026-10-23,horror/dark fantasy,medium,name only,1,,475,13,167,319,0
+145,hustlehouse/prvate,PR!VATE,hustlehouse,2026-12-06,adult/flirty,low,name only,1,,1090,1090,0,1090,0
+146,hit-studios/cap,CAP,hit-studios,2026-12-09,unclear from name,low,name only,1,,1794,1794,0,1794,0
+147,one-tick-gaming/viking-dash,Viking Dash,one-tick-gaming,2026-12-07,mythology/fantasy,medium,name only,0,84,15245,15245,0,15245,0
+148,wild-play/wild-dynasty-2,Wild Dynasty 2,wild-play,2026-06-25,Asian luck,medium,name only,1,,2923,15,16,2623,0
+149,catville-games/turbo-turtles,Turbo Turtles,catville-games,2026-11-19,animals,medium,name only,1,,117,71,84,84,0
+150,colis-games/splash-page-heroes,Splash Page Heroes,colis-games,2026-12-16,other,high,name+description,1,,101,101,0,101,0
+151,playboy/blindfold,BLINDFOLD,playboy,2026-12-19,unclear from name,low,name only,1,,191,191,0,191,0
+152,infinity-labs/wild-jester-2,Wild Jester 2,infinity-labs,2026-12-04,other,high,name+description,0,38,26352,26352,0,26352,0
+153,valkyrie/ravens-revenge,Ravens Revenge,valkyrie,2026-09-30,horror/dark fantasy,high,name+description,0,52,76181,22070,24729,41953,0
+154,wkg/bad-milk,BAD MILK,wkg,2026-12-22,meme/satire/dark humour,low,name+description,1,,59,59,0,59,0
+155,wincap-gaming/dead-coin,Dead Coin,wincap-gaming,2026-08-12,horror/dark fantasy,low,name only,1,,2141,15,17,1899,0
+156,valkyrie/tome-of-hades,Tome Of Hades,valkyrie,2026-05-01,mythology/fantasy,high,name+description,0,112,112385,12575,13247,80134,0
+157,tovix-studio/lucky-pool,Lucky Pool,tovix-studio,2026-08-04,other,low,name only,1,,1132,0,0,1074,0
+158,sidequest/clover-respin,Clover Respin,sidequest,2026-05-13,classic/retro/table,medium,name only,1,,24483,267,268,21029,0
+159,baba/blind-viking,Blind Viking,baba,2026-07-14,mythology/fantasy,low,name only,1,,6124,29,32,3580,0
+160,tp2-studio/offshore-account,Offshore Account,tp2-studio,2026-11-20,crime/gangster,medium,name only,1,,155,97,115,115,0
+161,panic-button-play/erlking,Erlking,panic-button-play,2026-12-18,horror/dark fantasy,medium,name only,1,,57,57,0,57,0
+162,valhallaslots/ballast-break,Ballast Break,valhallaslots,2026-11-27,unclear from name,low,name only,1,,415,415,322,322,0
+163,xposed-studios/christmas-king,Christmas King,xposed-studios,2026-11-24,seasonal/holiday,medium,name only,0,105,12867,12867,7486,7486,0
+164,shiftup-studio/crimson-dawn,Crimson Dawn,shiftup-studio,2026-09-23,horror/dark fantasy,low,name only,1,,1621,51,75,1121,0
+165,nyan-nyan-studios/nekocups,NekoCups,nyan-nyan-studios,2026-03-20,animals,medium,name only,1,,889,0,0,781,0
+166,mercy-labs/lab-lockdown,Lab Lockdown,mercy-labs,2026-10-20,horror/dark fantasy,low,name only,1,,2250,497,942,1142,0
+167,valkyrie/santa-paws,Santa Paws,valkyrie,2026-12-15,seasonal/holiday,medium,name only,0,36,26818,26818,0,26818,0
+168,tp2-studio/weird-wonders,Weird Wonders,tp2-studio,2026-12-08,unclear from name,low,name only,1,,128,128,0,128,0
+169,robog/dive-deep,Dive Deep,robog,2026-10-20,animals,low,name only,1,,263,3,53,210,0
+170,royale-gaming/gnomebody-behaves,Gnomebody Behaves,royale-gaming,2026-12-09,mythology/fantasy,medium,name only,1,,401,401,0,401,0
+171,memory-lane/frosty-multi,Frosty Multi,memory-lane,2026-12-14,seasonal/holiday,medium,name only,0,190,7704,7704,0,7704,0
+172,aviorix/devilhorse,Devil Horse,aviorix,2026-11-26,horror/dark fantasy,medium,name only,1,,211,211,130,130,0
+173,hyper-play/ante,Ante,hyper-play,2026-12-08,unclear from name,low,name only,1,,6580,6580,0,6580,0
+174,purelabs/rose-ruin,Rose & Ruin,purelabs,2026-12-05,horror/dark fantasy,low,name only,1,,330,330,0,330,0
+175,sspilot/tachyon,TACHYON,sspilot,2026-08-10,sci-fi,medium,name only,1,,2156,8,10,2046,0
+176,uppercut/king-s-tribute-2,King's Tribute 2,uppercut,2026-12-10,mythology/fantasy,medium,name only,0,37,26810,26810,0,26810,0
+177,sidequest/thor-loser,Thor Loser,sidequest,2026-12-15,meme/satire/dark humour,medium,name only,0,149,9586,9586,0,9586,0
+178,spin-slaughter/super-massive,Super Massive,spin-slaughter,2026-08-13,sci-fi,low,name only,1,,1769,4,6,1587,0
+179,big-bart-company/customs-chaos,Customs Chaos,big-bart-company,2026-11-26,job/roleplay,medium,name only,1,,503,503,384,384,0
+180,peach-studios/crowd-surge,Crowd Surge,peach-studios,2026-12-05,other,low,name only,1,,119,119,0,119,0
+181,knockout-labs/taco-cartel,Taco Cartel,knockout-labs,2026-09-20,crime/gangster,medium,name only,1,,11532,1122,1357,8102,0
+182,paperclip/kraken-slayer,Kraken Slayer,paperclip,2026-11-09,mythology/fantasy,medium,name only,0,122,50780,11754,48911,48911,0
+183,chopchop-studios/scraps-vs-bonehead,Scraps vs Bonehead,chopchop-studios,2026-12-20,versus/duel,medium,name only,1,,207,207,0,207,0
+184,lunora-games/glimbrik-forge,Glimbrik Forge,lunora-games,2026-12-22,mythology/fantasy,high,name+description,1,,103,103,0,103,0
+185,laser-pvp/outlaw-coast,OUTLAW COAST,laser-pvp,2026-11-23,western,medium,name only,0,131,11328,10902,5841,6133,0
+186,brainrot-interactive/hands-of-havoc,Hands of Havoc,brainrot-interactive,2026-11-22,unclear from name,low,name only,1,,1808,486,1630,1630,0
+187,reckless/crime-wave-miami,Crime Wave: Miami,reckless,2026-11-26,crime/gangster,high,name+description,1,,2227,2227,406,1844,0
+188,banger-labs/taxman-2,Taxman 2,banger-labs,2026-09-27,meme/satire/dark humour,medium,name only,1,,1408,10,9,980,0
+189,hc-prod/tomorika,Tomorika,hc-prod,2026-11-15,Asian luck,low,name only,1,,270,118,240,240,0
+190,phantom-interactive/rise-of-the-werewolf,Rise of the Werewolf,phantom-interactive,2026-12-14,horror/dark fantasy,medium,name only,0,160,8857,8857,0,8857,0
+191,lucky-labs/five-stars,Five Stars,lucky-labs,2026-11-30,unclear from name,low,name only,0,157,9278,9278,516,8845,0
+192,ign/sweets-girl-expand,Sweets Girl Expand,ign,2026-07-17,adult/flirty,medium,name only,1,,4532,77,66,3871,0
+193,evoslot/rainbow-rivers,Rainbow Rivers,evoslot,2026-12-03,other,low,name only,0,26,34121,34121,0,34121,0
+194,ornate-square/chrono-dimension,Chrono Dimension,ornate-square,2026-09-23,sci-fi,medium,name only,1,,2933,8,18,2403,0
+195,tinex-games/hell-of-a-show,Hell Of A Show,tinex-games,2026-10-15,horror/dark fantasy,low,name only,1,,2147,22,127,2046,0
+196,the-game-valley/mike-perry-platinum,Mike Perry PLATINUM,the-game-valley,2026-07-13,sports,medium,name only,1,,4456,24,15,3943,0
+197,jackpot-junkies/rage-reef,RAGE REEF,jackpot-junkies,2026-12-02,animals,medium,name only,1,,874,874,0,874,0
+198,onespin/circuit-breaker,Circuit Breaker,onespin,2026-12-22,job/roleplay,high,name+description,1,,42,42,0,42,0
+199,smokestack/horsey,Horsey,smokestack,2026-05-04,animals,medium,name only,1,,2358,28,28,2070,0
+200,valkyrie/book-of-death,Book of Death,valkyrie,2026-11-06,horror/dark fantasy,low,name only,0,106,41117,12803,34769,34769,0
+201,spi/toon-force,Toon Force,spi,2026-08-11,other,medium,name only,1,,3573,11,18,3394,0
+202,tx-studios/late-night-stream,Late Night Stream,tx-studios,2026-11-23,meme/satire/dark humour,medium,name only,1,,188,186,106,106,0
+203,lucky-bastards-studio/sherlock-and-the-door,Sherlock and the Door,lucky-bastards-studio,2026-11-20,job/roleplay,high,name+description,1,,899,134,846,846,0
+204,knockout-labs/curse-of-anubis,Curse of Anubis,knockout-labs,2026-07-18,mythology/fantasy,medium,name only,1,,6637,110,184,5534,0
+205,18gaming/wall-street-honey-stakes,Wall street Honey Stakes,18gaming,2025-08-12,money/luxury,medium,name only,1,,4060,34,45,877,0
+206,blockr/sweet-hive,Sweet Hive,blockr,2026-11-17,food/candy/fruit,high,name+description,1,,177,93,153,153,0
+207,kontrolleur/blitz-dice,BLITZ DICE,kontrolleur,2026-11-05,other,high,name+description,1,,150,21,139,139,0
+208,hypr-studios/old-country,Old Country,hypr-studios,2026-09-13,western,low,name only,1,,1214,20,16,1125,0
+209,crazybrew/hellcats,HellCats,crazybrew,2026-07-04,unclear from name,low,name only,1,,3093,4,5,3014,0
+210,uppercut/juicy-1000,Juicy 1000,uppercut,2026-11-23,food/candy/fruit,medium,name only,0,50,22708,22496,13542,13542,0
+211,rifer-labs/orbit-express,Orbit Express,rifer-labs,2026-10-06,sci-fi,medium,name only,1,,1091,15,52,1040,0
+212,glab/jelly-mines,JELLY MINES,glab,2026-12-08,food/candy/fruit,medium,name only,1,,136,136,0,136,0
+213,ground-studio/strata,Paste & Peel Stick No Bills,ground-studio,2026-11-24,other,high,name+description,1,,146,146,79,79,0
+214,titan/chonk,Chonk,titan,2026-11-17,animals,low,name only,0,45,44258,24939,39211,39211,0
+215,spinova/condiment-chaos,Condiment Chaos,spinova,2026-05-13,food/candy/fruit,medium,name only,1,,3448,9,6,3232,0
+216,monolith/mythic-king,Mythic King,monolith,2026-07-31,mythology/fantasy,medium,name only,1,,31574,2170,2585,24401,0
+217,backroom-studios/break-time,Break Time,backroom-studios,2026-09-23,job/roleplay,low,name only,1,,1374,19,19,1133,0
+218,glass-cannon/mimic-mayhem,Mimic Mayhem,glass-cannon,2026-11-10,mythology/fantasy,medium,name only,0,165,26733,8691,24051,24051,0
+219,pig-gaming/pineapple-express,Pineapple Express,pig-gaming,2026-10-09,meme/satire/dark humour,low,name only,1,,10478,880,2351,8751,0
+220,donut-gaming/submission,Submission,donut-gaming,2026-12-05,sports,low,name only,0,48,22789,22789,0,22789,0
+221,crypt-games/vampy-bites,Vampy Bites,crypt-games,2026-11-25,horror/dark fantasy,medium,name only,1,,110,110,60,60,0
+222,nullreel/void-cubes,VOID CUBES,nullreel,2026-08-28,sci-fi,low,name only,1,,922,3,4,461,0
+223,0ddspin/crystal-100000,CRYSTAL 100000,0ddspin,2026-12-08,other,high,name+description,1,,313,313,0,313,0
+224,auravex/dead-noon,DEAD NOON,auravex,2026-10-06,western,high,name+description,1,,6044,163,251,5845,0
+225,psychogaming/last-lift,Last Lift,psychogaming,2026-11-03,unclear from name,low,name only,1,,125,1,125,125,0
+226,5-gaming/dealers-den,Dealer’s Den,5-gaming,2026-10-14,crime/gangster,low,name only,1,,1807,87,205,1621,0
+227,talore-labs/divine-touch,Divine Touch,talore-labs,2026-08-05,mythology/fantasy,medium,name only,1,,946,16,9,826,0
+228,joly-gaming/candy-factory,Candy Factory,joly-gaming,2026-08-04,food/candy/fruit,medium,name only,1,,1904,7,11,1849,0
+229,avents/block-burst,Block Burst,avents,2026-11-04,other,medium,name only,1,,282,37,269,269,0
+230,daedalus/achilles,Achilles,daedalus,2026-12-09,mythology/fantasy,medium,name only,0,140,10335,10335,0,10335,0
+231,terminal-games/bearclaw,Bearclaw,terminal-games,2026-11-12,animals,medium,name only,0,79,54302,15694,51553,51553,0
+232,white-out/hexed-wilds,Hexed Wilds,white-out,2026-11-03,horror/dark fantasy,medium,name only,1,,168,19,156,156,0
+233,pocket-play/battle-beetle,Battle Beetle,pocket-play,2026-11-04,animals,medium,name only,1,,19573,1082,19188,19188,0
+234,maverick-studios/massacre,Massacre,maverick-studios,2026-12-06,horror/dark fantasy,low,name only,0,113,12523,12523,0,12523,0
+235,playboy/gspot,GSPOT,playboy,2026-12-12,adult/flirty,medium,name only,1,,911,911,0,911,0
+236,royale-arcade/max-win,Max Win,royale-arcade,2026-08-07,other,low,name only,1,,2042,156,193,1180,0
+237,black-coffee-studios/beeserk,Beeserk,black-coffee-studios,2026-11-28,animals,medium,name only,0,153,9401,9401,4558,6353,0
+238,stardust/spice-king,Spice King,stardust,2026-12-23,food/candy/fruit,medium,name only,1,,43,43,0,43,0
+239,donut-gaming/arch-angel,Arch Angel,donut-gaming,2026-09-07,mythology/fantasy,high,name+description,0,116,46115,12164,12180,24634,0
+240,bluebetarena/wheel-of-chaos,Wheel of Chaos,bluebetarena,2026-12-23,unclear from name,low,name only,1,,816,816,0,816,0
+241,valkyrie/hooked,Hooked,valkyrie,2026-11-26,animals,low,name only,0,19,41214,41214,20825,25470,0
+242,mw/dragon-dynasty,Dragon Dynasty,mw,2026-05-24,Asian luck,medium,name only,1,,2541,7,5,1960,0
+243,frost-gaming/magic-toybox,Magic Toybox,frost-gaming,2026-09-19,other,medium,name only,1,,812,4,6,727,0
+244,thugger/fried-chicken,Fried Chicken,thugger,2026-09-15,food/candy/fruit,medium,name only,1,,1833,20,27,1676,0
+245,kiwii/jukebox-jolt,Jukebox Jolt,kiwii,2026-12-22,other,medium,name only,1,,37,37,0,37,0
+246,maverick-studios/farm-51,Farm 51,maverick-studios,2026-09-29,sci-fi,high,name+description,0,107,58118,12773,10683,46291,0
+247,good-luck-gaming/paper-route,Paper Route,good-luck-gaming,2026-12-21,job/roleplay,high,name+description,1,,128,128,0,128,0
+248,catville-games/vinyl-diner,Vinyl Diner,catville-games,2026-12-18,food/candy/fruit,low,name only,1,,177,177,0,177,0
+249,monolith/invaded,Invaded,monolith,2026-11-26,sci-fi,medium,name only,0,189,7753,7753,4262,4262,0
+250,pocket-play/pumpkin-panic,Pumpkin Panic,pocket-play,2026-10-21,seasonal/holiday,high,name+description,1,,59885,1869,23467,43288,0
+251,uppercut/fallen-king,Fallen King,uppercut,2026-08-11,mythology/fantasy,low,name only,1,,20947,542,513,19498,0
+252,romish-gaming/tiki-toco,Tiki Toco,romish-gaming,2026-12-08,other,medium,name only,1,,120,120,0,120,0
+253,solar-game/hellway-hunters,Hellway Hunters,solar-game,2026-12-15,horror/dark fantasy,medium,name only,1,,179,179,0,179,0
+254,wakebake-studios/legends-of-the-rift,Legends Of The Rift,wakebake-studios,2026-10-29,mythology/fantasy,medium,name only,1,,1719,14,635,1138,0
+255,shadduction/shadduction-lionheart-reign,Lionheart Reign,shadduction,2026-12-01,mythology/fantasy,medium,name only,1,,1489,1489,0,1489,0
+256,glass-cannon/book-of-pacts,Book of Pacts,glass-cannon,2026-12-02,horror/dark fantasy,medium,name only,0,87,14851,14851,0,14851,0
+257,ultera-gaming/granny-vs-ufo,Granny vs UFO,ultera-gaming,2026-12-08,sci-fi,medium,name only,1,,186,186,0,186,0
+258,voryntis-games/bauble-blitz,Bauble Blitz,voryntis-games,2026-11-19,seasonal/holiday,high,name+description,1,,311,211,213,213,0
+259,jk-studios/temple-twist,Temple Twist,jk-studios,2026-11-18,mythology/fantasy,high,name+description,1,,137,69,105,105,0
+260,paperclip/private-jet,Private Jet,paperclip,2026-11-05,money/luxury,medium,name only,0,30,165386,31218,161261,161261,0
+261,a-chicken-roaster/groove-press,Groove Press,a-chicken-roaster,2026-11-11,other,medium,name only,1,,156,30,151,151,0
+262,stacys-cookies/messy-office,Messy Office,stacys-cookies,2026-06-29,job/roleplay,medium,name only,1,,3246,20,17,2360,0
+263,zylquix/wild-slime,Wild Slime,zylquix,2026-12-22,horror/dark fantasy,low,name only,1,,11,11,0,11,0
+264,donut-gaming/black-out,Black Out,donut-gaming,2026-10-29,unclear from name,low,name only,0,162,51015,8753,39619,39619,0
+265,venture-studios/grave-shift,Grave Shift,venture-studios,2026-10-11,horror/dark fantasy,medium,name only,1,,1099,13,32,1065,0
+266,bubi-studios/hex-and-jokers,Hex And Jokers,bubi-studios,2026-10-29,horror/dark fantasy,medium,name only,1,,259,15,191,191,0
+267,playboy/twats-up,TWATS UP,playboy,2026-12-11,adult/flirty,low,name only,0,171,8548,8548,0,8548,0
+268,red-cube/ussr-2077,USSR 2077,red-cube,2026-12-20,sci-fi,medium,name only,1,,62,62,0,62,0
+269,cotton-balls/one-more-bite,One More Bite,cotton-balls,2026-11-05,food/candy/fruit,high,name+description,1,,200,9,194,194,0
+270,velora-labs/gloop-town,Gloop Town,velora-labs,2026-11-17,other,low,name only,1,,213,106,181,181,0
+271,mrs-games/big-squeeze,Big Squeeze,mrs-games,2026-09-01,unclear from name,low,name only,1,,1188,3,6,1160,0
+272,creative-city/candy-clumps,Candy Clumps,creative-city,2026-12-01,food/candy/fruit,medium,name only,0,195,7489,7489,0,7489,0
+273,creative-synergy/god-mode-ascension,God Mode: Ascension,creative-synergy,2026-05-10,mythology/fantasy,low,name only,1,,5266,6,8,5089,0
+274,maskon/mummy-issues,Mummy Issues,maskon,2026-11-16,horror/dark fantasy,low,name only,0,104,15420,12869,4036,12220,0
+275,nexus-slots/icy-gems,Icy Gems,nexus-slots,2026-10-09,other,low,name only,1,,513,20,49,462,0
+276,alpha-play/sweet-factory,SWEET FACTORY,alpha-play,2026-07-29,food/candy/fruit,medium,name only,1,,1483,6,16,1161,0
+277,colorful-play/gator-bites,Gator Bites,colorful-play,2026-11-28,animals,medium,name only,0,83,15252,15252,5527,11484,0
+278,lk7/video-poker-100000,Video Poker 100000,lk7,2026-07-06,classic/retro/table,medium,name only,1,,5487,509,680,2469,0
+279,bigdogstudios/grim,Grimlord,bigdogstudios,2026-12-16,horror/dark fantasy,medium,name only,1,,316,316,0,316,0
+280,pocket-play/crown-swap,Crown Swap,pocket-play,2026-05-07,other,low,name only,1,,24664,606,676,21025,0
+281,vantixgames/scoop-queen,Scoop Queen,vantixgames,2026-12-20,adult/flirty,high,name+description,1,,167,167,0,167,0
+282,aetherfall-studios/hammer-strike,Hammer Strike,aetherfall-studios,2026-11-28,other,low,name only,1,,292,292,162,162,0
+283,kek-studios/toy-rush,Toy Rush,kek-studios,2026-09-19,other,low,name only,1,,1080,5,9,953,0
+284,olimp/royal-buzz,Royal Buzz,olimp,2026-09-13,animals,low,name only,1,,1067,14,25,977,0
+285,major-play/rust-and-ruin,Rust & Ruin,major-play,2026-11-25,sci-fi,high,name+description,1,,712,712,537,537,0
+286,lega/tarot-november,TAROT NOVEMBER,lega,2026-11-15,horror/dark fantasy,low,name only,1,,318,137,261,261,0
+287,terminal-games/motherclucker,Motherclucker,terminal-games,2026-05-15,animals,high,name+description,0,179,226035,8075,8454,139556,0
+288,0ddspin/jacks-inferno-50k,JACK'S INFERNO 50K,0ddspin,2026-11-08,horror/dark fantasy,low,name only,1,,257,30,251,251,0
+289,rainfall-gaming/viking-harbor,Viking Harbor,rainfall-gaming,2026-11-08,mythology/fantasy,low,name only,1,,2211,66,2189,2189,0
+290,tovix-studio/deadrise,Deadrise,tovix-studio,2026-08-01,horror/dark fantasy,medium,name only,1,,2252,2,2,2244,0
+291,knucklehead/12_drunkpunks,Drunk Punks,knucklehead,2026-08-06,meme/satire/dark humour,medium,name only,1,,27719,1331,1138,24793,0
+292,auravex/night-bloom,NIGHT BLOOM,auravex,2026-11-06,unclear from name,low,name only,0,188,10578,7854,9906,9906,0
+293,chatty-devil/void-knight,Void Knight,chatty-devil,2026-10-31,sci-fi,low,name only,1,,1673,14,657,1069,0
+294,bad-decision/final-impact,Final Impact,bad-decision,2026-11-14,unclear from name,low,name only,0,167,14281,8666,9686,9686,0
+295,colorful-play/frosty-wilds,Frosty Wilds,colorful-play,2026-12-12,animals,low,name only,0,101,13034,13034,0,13034,0
+296,jackpotsmith/lumipop,Lumipop,jackpotsmith,2026-07-04,other,low,name only,1,,2172,11,5,2103,0
+297,1000-lakes-studios/moles-gone-wild,Moles Gone Wild,1000-lakes-studios,2026-05-18,animals,medium,name only,1,,15230,53,61,6745,0
+298,colorful-play/slain,SLAIN,colorful-play,2026-11-21,horror/dark fantasy,low,name only,0,98,17920,13533,13513,13513,0
+299,the-tilt-room/crimson-countess,Crimson Countess,the-tilt-room,2026-07-08,horror/dark fantasy,medium,name only,1,,1545,15,9,1319,0
+300,fireduckplay/sweet-supreme,Sweet Supreme,fireduckplay,2026-08-29,food/candy/fruit,medium,name only,1,,2342,61,62,1393,0
+301,noname-gaming/fisher-capy,Fisher Capy,noname-gaming,2026-08-31,job/roleplay,medium,name only,1,,707,5,9,385,0
+302,titan/airstrike-3,Airstrike 3,titan,2026-07-06,sci-fi,low,name only,1,,46918,1578,1971,39353,0
+303,compay-studios/grabby-aliens,Grabby Aliens,compay-studios,2026-11-11,sci-fi,medium,name only,1,,227,45,222,222,0
+304,balarex-studio/crazy-christmas,Crazy Christmas,balarex-studio,2026-12-23,seasonal/holiday,high,name+description,1,,167,167,0,167,0
+305,death-punch/gunslinger,Gunslinger,death-punch,2026-10-07,western,medium,name only,1,,873,89,103,747,0
+306,trifecta/gates-of-sin,Gates of Sin,trifecta,2026-11-26,horror/dark fantasy,medium,name only,0,164,8704,8704,5801,5801,0
+307,i-dont-care-studios/sadness,sadness,i-dont-care-studios,2026-12-14,meme/satire/dark humour,low,name only,1,,244,244,0,244,0
+308,uppercut/mole-in-one,Mole in One,uppercut,2026-11-26,sports,low,name only,1,,4369,4369,2501,2501,0
+309,high-noon-studios/rotten-fruits-juiced,Rotten Fruits Juiced,high-noon-studios,2026-06-14,food/candy/fruit,medium,name only,1,,6043,259,837,4318,0
+310,no-internet/goblin-pub-dart,Goblin pub dart ,no-internet,2026-12-10,sports,low,name only,1,,155,155,0,155,0
+311,evoslot/plushy-power,Plushy Power,evoslot,2026-11-26,other,low,name only,0,132,10884,10884,6788,6788,0
+312,vanta-gaming/eureka-1000,Eureka 1000,vanta-gaming,2026-03-26,money/luxury,low,name only,1,,9899,8,12,6421,0
+313,filveli/deepwake,HADALVEIN,filveli,2026-11-26,horror/dark fantasy,high,name+description,1,,176,176,102,102,0
+314,offline-studios/fender-bender,Fender Bender,offline-studios,2026-12-22,job/roleplay,low,name+description,1,,14,14,0,14,0
+315,colorful-play/sugar-rift-matchwin,Sugar Rift MatchWin™,colorful-play,2026-12-07,food/candy/fruit,low,name only,0,34,29041,29041,0,29041,0
+316,wilson-studios/street-hacker,Street Hacker,wilson-studios,2026-11-23,crime/gangster,low,name only,1,,228,219,114,114,0
+317,addictive-gaming/skin-deep,Skin Deep,addictive-gaming,2026-10-26,unclear from name,low,name only,1,,147,3,68,78,0
+318,colorful-play/vice-cash,Vice Cash,colorful-play,2026-11-07,crime/gangster,medium,name only,0,196,29407,7474,27780,27780,0
+319,colorful-play/graffiti-ways,Graffiti Ways,colorful-play,2026-06-13,other,high,name+description,0,134,61848,10741,9090,25282,0
+320,pixelpanic/outlaws-rose,Outlaws Rose,pixelpanic,2026-06-06,western,medium,name only,1,,5811,58,45,4580,0
+321,sojubang/hellsmith,Hellsmith,sojubang,2026-11-27,horror/dark fantasy,medium,name only,1,,301,301,175,175,0
+322,chatty-labs/basement-blob,Basement blob,chatty-labs,2026-11-21,meme/satire/dark humour,low,name only,1,,1780,407,1628,1628,0
+323,binevi-corporation/fruit-furnace,Fruit Furnace,binevi-corporation,2026-11-04,classic/retro/table,high,name+description,1,,479,88,420,420,0
+324,meta-gaming/dawn-bringer,Dawn Bringer,meta-gaming,2026-09-07,mythology/fantasy,high,name+description,0,199,36078,7302,9734,20201,0
+325,memory-lane/santa-vs-kramp,Santa Vs Kramp,memory-lane,2026-11-29,versus/duel,medium,name only,0,49,22522,22522,6604,18305,0
+326,crashmaker/cosmic-zombie,Cosmic Zombie,crashmaker,2026-10-26,sci-fi,medium,name only,1,,336,6,172,172,0
+327,sand-casino/cyber-lock,Cyber Lock,sand-casino,2026-04-13,sci-fi,medium,name only,1,,1006,1,3,893,0
+328,paperclip/candy-rush,Candy Dash,paperclip,2025-10-13,food/candy/fruit,high,name+description,0,143,368471,10104,9088,126989,0
+329,degen-lab/keno-xtreme,Keno Xtreme,degen-lab,2026-01-01,classic/retro/table,high,name+description,0,24,208694,35004,25869,44552,0
+330,elevation/hellborn,Hellborn,elevation,2026-10-23,horror/dark fantasy,medium,name only,0,129,23508,11104,14535,14535,0
+331,pocket-play/elf-made,Elf Made,pocket-play,2026-12-17,seasonal/holiday,medium,name only,0,120,11859,11859,0,11859,0
+332,valkyrie/midas-multiplier,Midas Multiplier,valkyrie,2026-07-03,mythology/fantasy,high,name+description,0,85,121188,15226,21738,86235,0
+333,twist/55-chop,chop,twist,2026-11-19,other,low,name only,0,23,49457,35331,37020,37020,0
+334,hyper-play/bull-run,Bull Run,hyper-play,2026-12-08,money/luxury,low,name only,1,,1939,1939,0,1939,0
+335,royalspins/hex-tonic,Hex & Tonic,royalspins,2026-11-13,horror/dark fantasy,low,name only,1,,4841,1432,4358,4358,0
+336,npc-studio/just-a-grump,JUST A GRUMP,npc-studio,2026-12-22,seasonal/holiday,high,name+description,1,,232,232,0,232,0
+337,luckin-monkey/mysterious-magician,Mysterious Magician,luckin-monkey,2026-12-08,mythology/fantasy,low,name only,1,,290,290,0,290,0
+338,victrix/vampire-hall,Vampire Hall,victrix,2026-11-28,horror/dark fantasy,medium,name only,1,,329,329,201,201,0
+339,daedalus/cerberus,Cerberus,daedalus,2026-11-26,mythology/fantasy,medium,name only,0,73,16189,16189,8384,9454,0
+340,plunger-studio/frostknight,FROSTKNIGHT,plunger-studio,2026-12-13,mythology/fantasy,medium,name only,1,,111,111,0,111,0
+341,butter/racing-snail,Racing Snail,butter,2026-11-13,animals,medium,name only,1,,19159,7262,16137,16137,0
+342,paperclip/dragonspire-frostfall,Dragonspire Frostfall,paperclip,2026-06-01,mythology/fantasy,high,name+description,0,32,181053,29457,27732,100476,0
+343,dipiri/marble-run,Marble Run,dipiri,2026-10-28,other,medium,name only,1,,1235,31,452,808,0
+344,evoslot/haunted_duels,Haunted Duels,evoslot,2026-09-07,versus/duel,high,name+description,0,42,114573,25218,24098,68733,0
+345,happypills/snowballin,snowballin,happypills,2026-12-06,seasonal/holiday,low,name only,0,177,8209,8209,0,8209,0
+346,footgaming/tide-vault,Tide Vault,footgaming,2026-09-15,other,low,name only,1,,1307,4,1,1205,0
+347,popi/sugar-free,Sugar Free,popi,2026-12-16,food/candy/fruit,low,name only,0,93,14171,14171,0,14171,0
+348,chatty-duck/the-goat,THE GOAT ,chatty-duck,2026-11-29,unclear from name,low,name only,1,,236,236,115,123,0
+349,lk7/baccarat-100,Baccarat 100,lk7,2026-06-01,classic/retro/table,medium,name only,1,,6418,462,421,4055,0
+350,useful-gaming/pinky-swear,Pinky Swear,useful-gaming,2026-11-17,meme/satire/dark humour,high,name+description,1,,242,129,199,199,0
+351,valdrune/hunt-for-veles,Hunt For Veles,valdrune,2026-10-31,mythology/fantasy,low,name only,1,,200,6,172,172,0
+352,evil-eddie-and-the-riggers/evil-eddies-3-card-monte,Evil Eddie's 3 Card Monte,evil-eddie-and-the-riggers,2025-10-12,meme/satire/dark humour,low,name only,1,,6554,16,20,5669,0
+353,beasthand/fallen-elf,FALLEN ELF,beasthand,2026-12-11,horror/dark fantasy,high,name+description,1,,3098,3098,0,3098,0
+354,sovix/big-peanuts,Big Peanuts,sovix,2026-12-18,food/candy/fruit,low,name only,1,,134,134,0,134,0
+355,gig-gaming/magic-city-mayor,Magic City Mayor,gig-gaming,2026-11-29,crime/gangster,high,name+description,1,,338,338,175,175,0
+356,mammoth/snap-trap,Snap Trap,mammoth,2026-12-01,animals,high,name+description,1,,445,445,0,444,0
+357,coffe-gaming/leafy-desk,Leafy Desk,coffe-gaming,2026-08-06,other,low,name only,1,,1455,6,16,1354,0
+358,blockr/mega-stomp,MEGA STOMP,blockr,2026-12-05,unclear from name,low,name only,1,,222,222,0,222,0
+359,donut-gaming/retail-rampage,Retail Rampage,donut-gaming,2026-11-13,meme/satire/dark humour,low,name only,0,77,38206,15950,32567,32567,0
+360,limasa/glory-balls,Glory Balls,limasa,2026-07-26,unclear from name,low,name only,1,,1135,17,11,887,0
+361,kor-gaming/gone-girl,Gone Girl,kor-gaming,2026-10-20,unclear from name,low,name only,1,,1279,16,123,1163,0
+362,parallaxstudios/street-fury,Street Fury,parallaxstudios,2026-11-07,crime/gangster,low,name only,1,,504,27,493,493,0
+363,vandal/goldfish-memory,GOLDFISH MEMORY,vandal,2026-12-22,animals,medium,name only,1,,190,190,0,190,0
+364,unlocked-games/trash,Trash Royalty,unlocked-games,2026-11-09,meme/satire/dark humour,low,name only,1,,184,31,179,179,0
+365,lk7/blackjack-100,Blackjack 100,lk7,2026-05-25,classic/retro/table,medium,name only,1,,74734,4803,4879,35856,0
+366,paper-studio/velvet-circus,Velvet Circus,paper-studio,2026-11-14,other,high,name+description,1,,219,78,199,199,0
+367,throwaway/death-note,Death Note,throwaway,2026-07-12,horror/dark fantasy,medium,name only,1,,3741,11,18,3553,0
+368,wok-gaming/yard-kings,Yard Kings,wok-gaming,2026-12-06,unclear from name,low,name only,1,,508,508,0,508,0
+369,scratchm8/kinetic-cut,Kinetic Cut,scratchm8,2026-03-22,unclear from name,low,name only,1,,1001,12,14,503,0
+370,lk7/blackjack-2000,Blackjack 2000,lk7,2026-08-07,classic/retro/table,medium,name only,1,,12994,1299,1560,7148,0
+371,axefall-gaming/crimson-nova,Crimson Nova,axefall-gaming,2026-08-20,sci-fi,low,name only,1,,1796,2,8,1587,0
+372,csx-studio/ghiblis-farm,Ghibli's Farm,csx-studio,2026-05-09,animals,low,name only,1,,3730,10,9,3529,0
+373,meta-gaming/coins-and-cauldrons,Coins and Cauldrons,meta-gaming,2026-06-04,mythology/fantasy,medium,name only,0,184,67933,7983,16333,41209,0
+374,epikx/sins-burn-bright,SINS BURN BRIGHT,epikx,2026-10-13,horror/dark fantasy,low,name only,1,,297,4,46,253,0
+375,tuns-labs/loteria,Loteria,tuns-labs,2026-12-06,other,medium,name only,1,,265,265,0,265,0
+376,spi/gem-drop,Gem Drop,spi,2026-06-16,other,medium,name only,1,,1845,1,5,1708,0
+377,twist/39-fish,Fish,twist,2026-06-05,job/roleplay,high,name+description,0,63,299393,18158,20901,159262,0
+378,fungamer/bull-run,Bull Run,fungamer,2026-03-03,money/luxury,low,name only,1,,1444,14,16,1287,0
+379,slingstone-games/big-lotl,Big Lotl,slingstone-games,2026-11-18,animals,high,name+description,1,,209,111,165,165,0
+380,phantom-interactive/highway-hijack,Highway Hijack,phantom-interactive,2026-11-12,crime/gangster,medium,name only,1,,6540,1382,5794,5794,0
+381,titan/ares-no-mercy,Ares No Mercy,titan,2026-11-10,mythology/fantasy,medium,name only,0,142,51718,10154,50159,50159,0
+382,vantixgames/raijin-storm,Raijin Storm,vantixgames,2026-12-21,mythology/fantasy,high,name+description,1,,58,58,0,58,0
+383,psychogaming/daily-grind,Daily Grind,psychogaming,2026-10-30,job/roleplay,low,name only,1,,171,7,135,135,0
+384,widehole-studios/tiki-freaky,Tiki Freaky,widehole-studios,2026-09-16,other,low,name only,1,,1191,18,18,1078,0
+385,zoi-studio/cursed-omen,Cursed Omen,zoi-studio,2026-11-29,horror/dark fantasy,medium,name only,1,,256,256,174,174,0
+386,glass-cannon/exile,Exile,glass-cannon,2026-12-16,unclear from name,low,name only,1,161,8795,8795,0,8795,0
+387,hexvarg-studios/nightkeep,Nightkeep,hexvarg-studios,2026-11-28,horror/dark fantasy,low,name only,1,,270,270,163,163,0
+388,guffito-games/springfield-crash,Springfield Crash,guffito-games,2026-10-29,meme/satire/dark humour,low,name only,1,,313,2,219,219,0
+389,spinify/gummy-zap,Gummy Zap,spinify,2026-12-03,food/candy/fruit,medium,name only,0,155,9315,9315,0,9315,0
+390,spinner-labs/cuck-cluck,Cuck Cluck,spinner-labs,2026-07-18,adult/flirty,medium,name only,1,,12364,92,64,11521,0
+391,lotors/sakura-wishes,Sakura Wishes,lotors,2026-12-02,Asian luck,high,name+description,1,,259,259,0,259,0
+392,cappa-cat/emperors-bounty,Emperors Bounty,cappa-cat,2026-11-23,Asian luck,high,name+description,1,,156,140,92,92,0
+393,halostudios/mitsume,Mitsume,halostudios,2026-11-19,Asian luck,low,name only,1,,186,115,140,140,0
+394,junkie-studios/fat-stacks,Fat Stacks ,junkie-studios,2026-11-17,money/luxury,medium,name only,0,123,17122,11727,12426,12426,0
+395,trifecta/gaia-vs-krampus,Gaia Vs Krampus,trifecta,2026-12-20,seasonal/holiday,medium,name only,1,,3765,3765,0,3765,0
+396,pocket-play/pharaoh-paws,Pharaoh Paws,pocket-play,2026-11-25,animals,medium,name only,0,181,8042,8042,4710,4710,0
+397,mw/wildbrew,Wildbrew,mw,2026-09-06,mythology/fantasy,low,name only,1,,1652,3,6,1632,0
+398,vita-games/bandit-pots,Bandit Pots,vita-games,2026-08-03,crime/gangster,medium,name only,1,,1270,0,0,1270,0
+399,atraxis/zeus-overcharge,Zeus Overcharge,atraxis,2026-12-01,mythology/fantasy,high,name+description,1,,446,446,0,446,0
+400,the-tilt-room/cash-croakers,Cash Croakers,the-tilt-room,2026-07-06,animals,medium,name only,1,,2374,8,10,2232,0
+401,paperclip/berserk,Berserk,paperclip,2026-11-22,horror/dark fantasy,low,name only,0,51,26433,22133,17127,17127,0
+402,hyper-play/samurai-frogs,Samurai Frogs,hyper-play,2026-12-10,animals,medium,name only,0,137,10543,10543,0,10543,0
+403,gainz-games/wild-experiment,Wild Experiment,gainz-games,2026-07-17,sci-fi,medium,name only,1,,1795,9,6,1658,0
+404,grunge/the-skate-shack,The Skate Shack,grunge,2026-07-23,sports,medium,name only,1,,2165,7,9,1935,0
+405,voidstudios/sugarparty,Sugar Party,voidstudios,2026-11-30,food/candy/fruit,medium,name only,0,136,10699,10699,2710,8570,0
+406,tp2-studio/octo-omakase,Octo Omakase,tp2-studio,2026-11-21,animals,medium,name only,1,,187,138,122,122,0
+407,aether-games/midass-decree,Midas's Decree,aether-games,2026-06-04,mythology/fantasy,medium,name only,1,,2392,16,25,2269,0
+408,comeback/the-hermit,THE HERMIT,comeback,2026-06-08,horror/dark fantasy,high,name+description,1,,16288,44,49,14394,0
+409,butter/fat-streamer,Fat Streamer,butter,2026-11-27,meme/satire/dark humour,medium,name only,0,47,22962,22962,12771,12813,0
+410,coban/rolly,Rolly,coban,2026-11-25,other,high,name+description,0,39,26089,26089,17387,17387,0
+411,radnik/hollow-harvest,Hollow Harvest,radnik,2026-10-17,horror/dark fantasy,medium,name only,1,,277,3,52,230,0
+412,r0nin/monster-deck-2,Monster Deck 2,r0nin,2026-12-06,horror/dark fantasy,medium,name only,1,,150,150,0,150,0
+413,big-ducking-wings/quack-the-dragon,Quack the Dragon,big-ducking-wings,2026-02-07,animals,medium,name only,1,,7271,14,22,6782,0
+414,nocaplabs/make-it-rain,MAKE IT RAIN,nocaplabs,2026-10-09,money/luxury,medium,name only,1,,6659,139,232,6489,0
+415,squidx-games/grand-heist,Grand Heist,squidx-games,2026-11-12,crime/gangster,high,name+description,1,,233,51,227,227,0
+416,glass-cannon/limit-break,Limit Break,glass-cannon,2026-11-24,unclear from name,low,name only,0,99,13531,13531,7113,7843,0
+417,old-money-games/cowsmic-encounters,Cowsmic Encounters,old-money-games,2026-11-09,sci-fi,medium,name only,1,,235,49,217,217,0
+418,rude-ink/duckifer,duckifer,rude-ink,2026-12-18,animals,medium,name only,1,,84,84,0,84,0
+419,purple-daylight/infinity-health,Infinity Health,purple-daylight,2026-05-04,unclear from name,low,name only,1,,1534,4,6,1450,0
+420,logitrix/reapers-revenge,Reapers Revenge,logitrix,2026-11-12,horror/dark fantasy,medium,name only,1,,269,108,204,204,0
+421,overkill-gaming/blue-magic,Blue Magic,overkill-gaming,2026-12-16,job/roleplay,high,name+description,1,,128,128,0,128,0
+422,onebit-forge/onebit-defense,Onebit Defense,onebit-forge,2026-05-24,sci-fi,low,name only,1,,1449,2,1,1085,0
+423,tinex-games/on-the-run,On The Run,tinex-games,2026-08-28,crime/gangster,low,name only,1,,5199,115,133,3001,0
+424,valkyrie/snippet,Snippet,valkyrie,2026-12-08,unclear from name,low,name only,0,58,20425,20425,0,20425,0
+425,paperclip/midas-squares,Midas Squares,paperclip,2026-11-02,mythology/fantasy,medium,name only,0,53,67907,21980,57001,57001,0
+426,keystone-play/glimmer-heist,Glimmer Heist,keystone-play,2026-11-12,crime/gangster,high,name+description,1,,150,40,144,144,0
+427,scarasoft/beastalis-arcane-frenzy,Beastalis: Arcane Frenzy,scarasoft,2025-12-02,mythology/fantasy,medium,name only,1,,4400,14,5,4182,0
+428,veles-labs/foldflurry,Fold Flurry,veles-labs,2026-11-01,job/roleplay,low,name only,1,,1013,13,1004,1004,0
+429,playboy/hookup,HOOKUP,playboy,2026-12-16,adult/flirty,medium,name only,1,,310,310,0,310,0
+430,blockrr/chop-chop,CHOP CHOP,blockrr,2026-11-17,unclear from name,low,name only,1,,142,72,117,117,0
+431,pogo-studios/jingle-juice,Jingle Juice,pogo-studios,2026-12-18,seasonal/holiday,medium,name only,1,,966,966,0,966,0
+432,novak-volt/mice-in-the-walls,Mice in the Walls,novak-volt,2026-11-05,animals,medium,name only,1,,187,2,186,186,0
+433,0atx/cursed-demon,Cursed Demon,0atx,2026-08-19,horror/dark fantasy,medium,name only,1,,1809,14,14,1531,0
+434,kanji-studios/torque-of-the-town,TORQUE OF THE TOWN ,kanji-studios,2026-12-09,unclear from name,low,name only,1,,105,105,0,105,0
+435,thugger/gravediggers,Gravediggers,thugger,2026-09-05,horror/dark fantasy,medium,name only,1,,1594,4,8,1577,0
+436,wonky-works/arch-hero,Arch Hero,wonky-works,2026-12-15,mythology/fantasy,low,name only,1,,76,76,0,76,0
+437,pop-slots/rude-awakening,Rude Awakening,pop-slots,2026-12-09,animals,high,name+description,1,,108,108,0,108,0
+438,10000x/candy-sugar-crash,CANDY SUGAR CRASH,10000x,2026-08-04,food/candy/fruit,medium,name only,1,,1897,38,76,1438,0
+439,halostudios/hiss,Hiss,halostudios,2026-11-18,animals,medium,name only,1,,288,163,229,229,0
+440,heirloom/sore-loser,Sore Loser,heirloom,2026-12-17,meme/satire/dark humour,low,name only,1,,188,188,0,188,0
+441,phantom-interactive/viking-upgrade,Viking Upgrade,phantom-interactive,2026-09-09,mythology/fantasy,medium,name only,1,,18482,689,833,17142,0
+442,hexhold/boom-voyage,Boom Voyage,hexhold,2026-12-06,other,high,name+description,1,,179,179,0,179,0
+443,twentyside-labs/bad-hair-day,Bad Hair Day,twentyside-labs,2026-12-11,meme/satire/dark humour,low,name only,1,,131,131,0,131,0
+444,valkyrie/fenrir-unchained,Fenrir Unchained,valkyrie,2026-11-13,mythology/fantasy,medium,name only,0,46,46856,23177,41382,41382,0
+445,spinify/elf-factory,Elf Factory,spinify,2026-12-17,seasonal/holiday,medium,name only,0,156,9303,9303,0,9303,0
+446,ferista-studio/hell-on-ice,Hell on Ice,ferista-studio,2026-10-04,sports,medium,name only,1,,3993,22,49,3976,0
+447,haystack-gaming/candy-snaps,Candy Snaps,haystack-gaming,2026-12-19,food/candy/fruit,high,name+description,1,,442,442,0,442,0
+448,moonforge-studios/throne-of-thunder,Throne of Thunder,moonforge-studios,2026-07-20,mythology/fantasy,low,name only,1,,916,16,17,764,0
+449,ikgames/distown,Distown,ikgames,2026-11-20,unclear from name,low,name only,1,,50,38,33,33,0
+450,liora-games/midnight-radio,Midnight Radio,liora-games,2026-09-30,unclear from name,low,name only,1,,575,1,5,348,0
+451,gamma-play/american-dream,American Dream,gamma-play,2026-10-08,other,medium,name only,1,,1768,0,0,1768,0
+452,donut-gaming/ganja-snail,Ganja Snail,donut-gaming,2026-07-28,animals,high,name+description,0,1,500057,177747,188812,206534,0
+453,swift-gaming/breakfast-brawl,Breakfast Brawl,swift-gaming,2026-12-11,food/candy/fruit,medium,name only,1,,302,302,0,302,0
+454,astera-works/spooky-suds,Spooky Suds,astera-works,2026-11-21,horror/dark fantasy,low,name only,1,,148,117,85,85,0
+455,titan/devils-diary,Devil's Diary,titan,2026-12-16,horror/dark fantasy,medium,name only,0,31,30148,30148,0,30148,0
+456,night-shift-studios/hex-honey,Hex and Honey,night-shift-studios,2026-12-20,horror/dark fantasy,low,name only,1,,72,72,0,72,0
+457,ferista-studio/anubis-sunvault,Anubis Sunvault,ferista-studio,2026-11-15,mythology/fantasy,medium,name only,1,,1534,111,1518,1518,0
+458,hit-studios/sawtime-100k,SawTime 100K,hit-studios,2026-10-19,unclear from name,low,name only,1,,2863,120,337,2548,0
+459,titan/loki-ways,Loki Ways,titan,2026-12-09,mythology/fantasy,medium,name only,0,22,37930,37930,0,37930,0
+460,spadice/skull-island,Skull Island,spadice,2026-07-21,other,low,name only,1,,730,3,5,555,0
+461,ironhowl-studios/rummage-ruckus,Rummage Ruckus,ironhowl-studios,2026-09-27,animals,low,name only,1,,1273,33,49,886,0
+462,memory-lane/candy-rain-1k,Candy Rain 1K,memory-lane,2026-12-07,food/candy/fruit,medium,name only,0,88,14829,14829,0,14829,0
+463,clover-labs/hellglaive,Hellglaive,clover-labs,2026-11-28,horror/dark fantasy,medium,name only,0,170,8573,8573,1139,7622,0
+464,ground-studio/oval-derby,Oval Derby,ground-studio,2026-10-21,sports,high,name+description,1,,95,6,30,65,0
+465,tap-theory/jingle-tails,JINGLE TAILS,tap-theory,2026-12-23,seasonal/holiday,medium,name only,1,,41,41,0,41,0
+466,paperclip/candy-dash-2,Candy Dash 2,paperclip,2026-08-27,food/candy/fruit,high,name+description,0,40,135915,25225,28248,74813,0
+467,surreal-gaming/snowblind,Snowblind,surreal-gaming,2026-12-14,seasonal/holiday,low,name only,1,,244,244,0,244,0
+468,phantom-interactive/wyrmfall,Wyrmfall,phantom-interactive,2026-12-07,mythology/fantasy,medium,name only,0,151,9530,9530,0,9530,0
+469,catville-games/happy-hens,Happy Hens,catville-games,2026-11-17,animals,medium,name only,1,,154,71,122,122,0
+470,olimp/ghost-irbis,Ghost Irbis,olimp,2026-10-19,animals,medium,name only,1,,1518,5,75,1455,0
+471,mystic/xmas-yeti-wild,XMAS YETI WILD,mystic,2026-12-20,seasonal/holiday,medium,name only,1,,67,67,0,67,0
+472,vandal/hard-hat-havoc,HARD HAT HAVOC,vandal,2026-11-24,job/roleplay,high,name+description,0,109,12730,12730,1442,11555,0
+473,old-money-games/the-drift,The Drift,old-money-games,2026-10-20,sports,low,name only,1,,495,8,139,354,0
+474,foxen-studios/deep-stacks,Deep Stacks,foxen-studios,2026-11-28,unclear from name,low,name only,1,,317,317,219,219,0
+475,wincap-gaming/space-vault,Space Vault,wincap-gaming,2026-08-22,sci-fi,medium,name only,1,,1526,3,7,953,0
+476,maverick-studios/dead-snow,Dead Snow,maverick-studios,2026-12-12,horror/dark fantasy,medium,name only,0,127,11346,11346,0,11346,0
+477,tazvori/fangs-aboard,Fangs Aboard,tazvori,2026-12-23,horror/dark fantasy,medium,name only,1,,5,5,0,5,0
+478,big-bart-company/wild-wagon,Wild Wagon,big-bart-company,2026-11-02,western,medium,name only,1,,267,8,263,263,0
+479,laser-pvp/cat-fisher-fortune,Cat Fisher Fortune,laser-pvp,2026-02-10,animals,medium,name only,1,,5948,16,6,5584,0
+480,uppercut/trash-or-treasure,Trash Or Treasure,uppercut,2026-11-17,job/roleplay,medium,name only,1,,501,257,388,388,0
+481,misconduct-labs/mog-city,Mog City,misconduct-labs,2026-11-12,meme/satire/dark humour,high,name+description,1,,208,46,199,199,0
+482,1-ace-studios/lush-n-luxe,Lush N Luxe,1-ace-studios,2026-06-30,money/luxury,medium,name only,1,,2146,30,36,1117,0
+483,111-light-productions/hearts-in-sync,Hearts In Sync,111-light-productions,2026-03-10,adult/flirty,medium,name only,1,,2243,7,15,1935,0
+484,black-tooth-gaming/breaking-bank,Breaking Bank,black-tooth-gaming,2026-12-08,crime/gangster,medium,name only,1,,304,304,0,304,0
+485,paradise-games/trash-paws-heist,Trash Paws Heist,paradise-games,2026-12-10,crime/gangster,high,name+description,1,,330,330,0,330,0
+486,hunger-gaming/down-pipe,Down Pipe,hunger-gaming,2026-12-23,unclear from name,low,name only,1,,125,125,0,125,0
+487,twisting-play/jolt-giant,Jolt Giant,twisting-play,2026-12-06,unclear from name,low,name only,1,,253,253,0,253,0
+488,donut-gaming/don-vito,Don Vito,donut-gaming,2026-07-10,crime/gangster,high,name+description,0,182,44875,8032,10751,20823,0
+489,paperclip/manor-gray,Manor Gray,paperclip,2025-08-26,horror/dark fantasy,medium,name only,1,,41676,2971,3663,23558,0
+490,lexicon-gaming/coin-blast,Coin Blast,lexicon-gaming,2026-07-30,other,medium,name only,1,,1970,46,11,1523,0
+491,glass-cannon/bad-omen,Bad Omen,glass-cannon,2026-12-08,horror/dark fantasy,low,name only,0,69,16658,16658,0,16658,0
+492,wilson-studios/print-works,Print Works,wilson-studios,2026-11-12,job/roleplay,high,name+description,1,,209,72,172,172,0
+493,nebula-reel-works/atlantis-1000,Atlantis 1000,nebula-reel-works,2026-03-11,mythology/fantasy,medium,name only,1,,4270,12,9,3847,0
+494,kartoon/doraemon-clusters,Doraemon Clusters,kartoon,2026-08-24,other,medium,name only,1,,1655,0,0,1645,0
+495,uppercut/mayan-gate,Mayan Gate,uppercut,2026-11-25,mythology/fantasy,medium,name only,1,35,27877,27877,10117,20420,0
+496,legenddrop/crazy-santa,Crazy Santa,legenddrop,2026-11-27,seasonal/holiday,medium,name only,1,,374,374,137,241,0
+497,mojo-foundry/frosty-cuts,Frosty Cuts,mojo-foundry,2026-12-21,seasonal/holiday,low,name only,1,,198,198,0,198,0
+498,terminal-games/snake-bite,Snake Bite,terminal-games,2026-11-23,animals,low,name only,0,114,12475,12253,7749,7749,0
+499,oz-studios/high-miles-club,High Miles Club,oz-studios,2026-11-29,adult/flirty,low,name only,1,,704,704,443,443,0
+500,jackpot-labs/grid-down-heist,Grid Down Heist,jackpot-labs,2026-11-11,crime/gangster,medium,name only,1,,361,72,349,349,0
+501,blooball-gaming/nosfertomato,Nosferatomato,blooball-gaming,2026-10-30,horror/dark fantasy,high,name+description,1,,3183,63,1872,1872,0
+502,7elevengames/punch-hound,PUNCH-HOUND,7elevengames,2026-12-17,animals,medium,name only,1,,98,98,0,98,0
+503,black-rift/high-on-mule,High On Mule,black-rift,2026-12-18,western,high,name+description,1,,549,549,0,549,0
+504,slotsssss/sea-glass,Sea Glass,slotsssss,2026-11-06,other,low,name only,1,,180,48,150,150,0
+505,bonditos/under-investigation,Under Investigation,bonditos,2026-10-31,crime/gangster,medium,name only,1,,182,6,148,148,0
+506,madlab-gaming/mummy-mayhem,Mummy Mayhem,madlab-gaming,2026-11-23,horror/dark fantasy,medium,name only,0,118,12872,11994,2709,10750,0
+507,bad-decision/no-good-nick,No Good Nick,bad-decision,2026-12-03,crime/gangster,low,name only,0,126,11487,11487,0,11487,0
+508,paperclip/xmas-xpand,Xmas Xpand,paperclip,2026-12-10,seasonal/holiday,medium,name only,0,2,131070,131070,0,131070,0
+509,massive/1_dracstacks,Drac's Stacks,massive,2025-05-01,horror/dark fantasy,high,name+description,0,176,82928,8218,8023,14419,0
+510,evoslot/croco-dollar,Croco Dollar,evoslot,2026-10-17,animals,high,name+description,0,168,48556,8592,30546,30546,0
+511,paperclip/dragonspire-matchwin,Dragonspire MatchWin™,paperclip,2026-11-19,mythology/fantasy,medium,name only,0,21,65876,40567,56140,56140,0
+512,meta-gaming/wisp-keeper,Wisp Keeper,meta-gaming,2026-12-09,mythology/fantasy,low,name only,0,62,18255,18255,0,18255,0
+513,wizard-hat/spacevikings,Space Vikings,wizard-hat,2026-12-19,sci-fi,medium,name only,1,,90,90,0,90,0
+514,live-entertainment-studios/marquee-mayhem,Marquee Mayhem,live-entertainment-studios,2026-11-01,unclear from name,low,name only,1,,266,14,257,257,0
+515,witch/talon-shrine,TALON SHRINE,witch,2026-11-27,mythology/fantasy,low,name only,1,,357,357,253,253,0
+516,donut-gaming/ganja-snail-xmas-matchwin,Ganja Snail Xmas MatchWin™,donut-gaming,2026-12-16,seasonal/holiday,medium,name only,0,18,41693,41693,0,41693,0
+517,pawjoy/book-of-inkbeasts,Book of inkbeasts,pawjoy,2026-07-29,mythology/fantasy,medium,name only,1,,891,0,0,694,0
+518,swizz/scythe-field,scythe field,swizz,2026-12-22,horror/dark fantasy,low,name only,1,,16,16,0,16,0
+519,meta-gaming/clown-cove,Clown Cove,meta-gaming,2026-10-09,other,high,name+description,0,186,31806,7918,11620,19052,0
+520,cinder/boba-fiesta,Boba Fiesta,cinder,2026-09-25,food/candy/fruit,medium,name only,1,,859,3,5,621,0
+521,brazen-bull/heavy-lifting,HEAVY LIFTING,brazen-bull,2026-12-21,job/roleplay,high,name+description,1,,16,16,0,16,0
+522,uppercut/xmas-doubles,Xmas Doubles,uppercut,2026-12-17,seasonal/holiday,medium,name only,0,56,20853,20853,0,20853,0
+523,ruckus-studios/dreadlords,DreadLords,ruckus-studios,2026-08-13,horror/dark fantasy,medium,name only,1,,1708,5,7,1525,0
+524,0a-studios/buffalo-landing,Buffalo Landing,0a-studios,2026-09-28,animals,medium,name only,1,,1590,109,106,888,0
+525,phantom-interactive/fury-of-the-sands,Fury of the Sands,phantom-interactive,2026-11-24,mythology/fantasy,medium,name only,0,141,10239,10239,5764,5764,0
+526,exoframe/riches-of-anubis,Riches of Anubis,exoframe,2026-12-21,mythology/fantasy,medium,name only,1,,637,637,0,637,0
+527,lk7/coin-pusher-100000,Coin Pusher 100000,lk7,2026-11-18,classic/retro/table,medium,name only,1,,1473,647,1269,1269,0
+528,esmera-studios/big-bad-bandit,Big Bad Bandit,esmera-studios,2026-11-28,western,high,name+description,1,,349,349,180,180,0
+529,paperclip/minedrop-2,Minedrop 2,paperclip,2026-07-27,other,high,name+description,1,25,233521,34731,43845,122646,0
+530,zat-labs/samauris-fortune,Samurais fortune,zat-labs,2026-10-01,Asian luck,medium,name only,1,,1065,13,12,1049,0
+531,rumblestrike/clash-of-presidents,Clash of Presidents,rumblestrike,2026-12-06,versus/duel,medium,name only,1,,349,349,0,349,0
+532,freaky-lab/juicy-gummies,Juicy Gummies,freaky-lab,2026-12-08,food/candy/fruit,medium,name only,1,146,9918,9918,0,9918,0
+533,titan/coin-berserk,Coin Berserk,titan,2026-06-12,horror/dark fantasy,low,name only,1,,26021,492,549,23454,0
+534,maialas-gaming/cluckin-chaos,Cluckin’ Chaos,maialas-gaming,2026-11-11,animals,medium,name only,1,,127,29,122,122,0
+535,lowkey-gaming/starloser,Starloser,lowkey-gaming,2026-11-28,mythology/fantasy,high,name+description,1,,226,226,93,137,0
+536,onespin/hit-the-ball,Hit The Ball,onespin,2026-06-15,sports,medium,name only,1,,3093,12,12,2748,0
+537,lotors/golden-farm,Golden Farm,lotors,2026-10-10,animals,medium,name only,1,,855,29,81,775,0
+538,endpoint-studios/saucer-season,Saucer Season,endpoint-studios,2026-10-24,sci-fi,medium,name only,1,,174,1,58,117,0
+539,hazard-zone/storm-forge,Storm Forge,hazard-zone,2026-12-09,mythology/fantasy,high,name+description,1,,270,270,0,270,0
+540,paperclip/round-robin,Round Robin,paperclip,2025-08-18,unclear from name,low,name only,1,,47295,1815,1735,12610,0
+541,hyper-play/olympus-gifts,Olympus Gifts,hyper-play,2026-12-17,mythology/fantasy,medium,name only,0,193,7555,7555,0,7555,0
+542,arcadia/emberveil,Emberveil,arcadia,2026-10-30,mythology/fantasy,low,name only,1,,223,12,157,157,0
+543,arshoplay/wild-grannies,WILD GRANNIES!,arshoplay,2026-11-26,meme/satire/dark humour,high,name+description,1,,647,647,548,548,0
+544,respin-studio/ocean-kings,Ocean Kings,respin-studio,2026-11-26,animals,low,name only,1,,308,308,137,180,0
+545,pigeon-studios/tongue-lash,Tongue Lash,pigeon-studios,2026-11-06,unclear from name,low,name only,1,,8117,1312,7985,7985,0
+546,rigged-studios/eddies-island,EDDIES ISLAND,rigged-studios,2026-10-25,other,low,name only,1,,212,8,23,186,0
+547,evil-eddie-and-the-riggers/evil-eddies-cauldron-of-cash,Evil Eddies Cauldron of Cash,evil-eddie-and-the-riggers,2025-12-03,money/luxury,low,name only,1,,1850,3,7,1412,0
+548,gamers-do-games/split,Split,gamers-do-games,2026-12-04,unclear from name,low,name only,1,,437,437,0,437,0
+549,spin-slaughter/sushi-slice,Sushi Slice,spin-slaughter,2026-09-05,food/candy/fruit,medium,name only,1,,1760,4,12,1724,0
+550,glass-cannon/hexblast,Hexblast,glass-cannon,2026-11-18,horror/dark fantasy,low,name only,0,89,26962,14718,23496,23496,0
+551,energi/shadow-alley,Shadow Alley,energi,2026-10-13,crime/gangster,low,name only,1,,1733,19,105,1647,0
+552,relaxpls/san-saladin,San Saladin,relaxpls,2026-10-28,other,low,name only,1,,1983,461,1227,1227,0
+553,lexicon-gaming/coin-blast-2,Coin Blast 2,lexicon-gaming,2026-11-04,other,medium,name only,1,,512,71,459,459,0
+554,playboy/jester,JESTER,playboy,2026-11-29,other,low,name only,0,78,15796,15796,3228,13141,0
+555,redage/needle-drop,Needle Drop,redage,2026-10-31,other,high,name+description,1,,208,7,171,171,0
+556,ragehouse-games/potion-drop,Potion Drop,ragehouse-games,2026-10-28,classic/retro/table,low,name+description,1,,220,3,138,138,0
+557,widehole-studios/temple-of-the-jaguar,Temple of the Jaguar,widehole-studios,2026-06-26,other,medium,name only,1,,1954,0,0,1564,0
+558,lumo-gaming/sweet-gifts,Sweet Gifts,lumo-gaming,2026-12-22,food/candy/fruit,medium,name only,1,,180,180,0,180,0
+559,deptap/dusty-draw,DUSTY DRAW,deptap,2026-10-14,western,medium,name only,1,,309,3,47,266,0
+560,major-play/deep-drift,Deep Drift,major-play,2026-11-29,animals,low,name+description,1,,568,568,313,313,0
+561,pols-studio/blob-mob,Blob Mob,pols-studio,2026-11-25,crime/gangster,high,name+description,1,,143,143,71,75,0
+562,hds/couch-survivor,Couch Survivor,hds,2026-08-22,meme/satire/dark humour,low,name only,1,,1312,5,5,1110,0
+563,bunnyboom/let-him-fish,Let Him Fish,bunnyboom,2026-12-10,job/roleplay,high,name+description,1,,337,337,0,337,0
+564,jewjitsu/fraudster,Fraudster,jewjitsu,2026-11-27,crime/gangster,medium,name only,1,,269,269,131,139,0
+565,victrix/jazz-cat,Jazz Cat,victrix,2026-11-08,animals,medium,name only,1,,195,28,188,188,0
+566,arc-gaming/kage,Kage,arc-gaming,2026-11-14,other,low,name only,1,,196,56,196,196,0
+567,reelwinstudio/egypt-5000-hit-win,Egypt 5000,reelwinstudio,2026-10-31,mythology/fantasy,medium,name only,1,,758,167,623,623,0
+568,cranestudio/doomscroll,Doomscroll,cranestudio,2026-12-11,meme/satire/dark humour,medium,name only,1,,89,89,0,89,0
+569,valkyrie/captain-death,Captain Death,valkyrie,2026-07-10,horror/dark fantasy,high,name+description,0,103,102732,12955,13727,64302,0
+570,quick-deal/baccarat-max,Baccarat Max,quick-deal,2026-05-08,classic/retro/table,medium,name only,1,,741,36,49,272,0
+571,valkyrie/retro-gangster,Retro Gangster,valkyrie,2026-08-30,crime/gangster,high,name+description,0,60,141754,19346,20754,110455,0
+572,tp2-studio/abuela-slam,Abuela Slam,tp2-studio,2026-11-24,meme/satire/dark humour,low,name only,1,,120,120,53,67,0
+573,pocket-play/vulture-capital,Vulture Capital,pocket-play,2026-12-09,money/luxury,low,name only,0,175,8237,8237,0,8237,0
+574,darkbyte/vegas_jewels,Vegas Jewels,darkbyte,2026-07-07,money/luxury,medium,name only,1,,1927,23,35,1737,0
+575,payline/inkfinite-deep,INKFINITE DEEP,payline,2026-12-19,horror/dark fantasy,low,name only,1,,231,231,0,231,0
+576,hellbuddha/3am-mart,3AM MART,hellbuddha,2026-09-21,job/roleplay,low,name only,1,,1162,6,10,953,0
+577,upend-studios/ridge-runner,Ridge Runner,upend-studios,2026-11-12,sports,low,name only,1,,680,42,679,679,0
+578,terminal-games/immortal,Immortal,terminal-games,2026-10-15,mythology/fantasy,high,name+description,0,148,82479,9595,24337,67222,0
+579,vesperwake-studios/silverhowl,SILVERHOWL,vesperwake-studios,2026-11-10,horror/dark fantasy,low,name only,1,,171,40,162,162,0
+580,bright-rock-studio/prize-paws,Prize Paws,bright-rock-studio,2026-12-15,animals,medium,name only,1,,156,156,0,156,0
+581,kiwii/thunder-muse,Thunder Muse,kiwii,2026-12-06,mythology/fantasy,medium,name only,1,,180,180,0,180,0
+582,phantom-interactive/graveshot,Graveshot,phantom-interactive,2026-12-09,horror/dark fantasy,low,name only,0,172,8513,8513,0,8513,0
+583,paz-studio/hive-fever,Hive Fever,paz-studio,2026-11-22,animals,low,name only,1,,165,139,103,103,0
+584,paperclip/lazy-vampire,Lazy Vampire,paperclip,2026-10-18,horror/dark fantasy,high,name+description,0,54,130837,21276,56527,95611,0
+585,phantom-interactive/ronins-rage,Ronins Rage,phantom-interactive,2026-10-28,other,low,name only,1,,4068,693,1491,2302,0
+586,chatty-studios/ageya,Ageya,chatty-studios,2026-12-11,unclear from name,low,name only,1,,531,531,0,531,0
+587,coban/horsy,Horsy,coban,2026-12-15,animals,medium,name only,0,76,15952,15952,0,15952,0
+588,venos-studio/tome-of-exorcism-2,Tome Of Exorcism 2,venos-studio,2026-12-18,horror/dark fantasy,medium,name only,1,,250,250,0,250,0
+589,skeet-gaming/poss-reaper,Poss Reaper,skeet-gaming,2026-09-05,horror/dark fantasy,low,name only,1,,1811,3,4,1802,0
+590,tp2-studio/gnome-alone,Gnome Alone,tp2-studio,2026-12-10,mythology/fantasy,low,name only,1,,183,183,0,183,0
+591,group-p/azuchi-castle,Azuchi Castle,group-p,2026-08-13,other,low,name only,1,,724,5,3,634,0
+592,craze-play/frozen-fjord,Frozen Fjord,craze-play,2026-11-04,mythology/fantasy,low,name only,1,,147,7,143,143,0
+593,maverick-studios/hades-100k,Hades 100K,maverick-studios,2026-11-28,mythology/fantasy,medium,name only,0,27,33049,33049,2751,31632,0
+594,fart-labs/tom-choco-pearl,Tom Choco Pearl,fart-labs,2026-12-11,food/candy/fruit,low,name only,1,,395,395,0,395,0
+595,blockr/axoweed,AXOWEED,blockr,2026-11-18,animals,high,name+description,1,,197,131,132,132,0
+596,aobuongiorno/magma-spa,Magma Spa,aobuongiorno,2026-12-05,unclear from name,low,name only,1,,105,105,0,105,0
+597,madlab-gaming/noire-city,Noire City,madlab-gaming,2025-12-11,crime/gangster,medium,name only,1,,16536,70,81,14403,0
+598,caramel-games/meowfia,Meowfia,caramel-games,2026-09-29,animals,medium,name only,1,,1388,18,24,722,0
+599,rea-am/quasar-core,Quasar Core,rea-am,2026-12-20,sci-fi,medium,name only,1,,67,67,0,67,0
+600,terminal-games/tiamat,Tiamat,terminal-games,2026-12-17,mythology/fantasy,medium,name only,0,44,25057,25057,0,25057,0
+601,sakura-studios/moonlight-princess,Moonlight Princess,sakura-studios,2025-09-23,mythology/fantasy,medium,name only,1,,5400,93,115,2976,0
+602,00phone/sucker-punch,Sucker Punch,00phone,2026-09-18,sports,medium,name only,1,,823,9,19,709,0
+603,cardinal/bubblegum-punk,Bubblegum Punk,cardinal,2026-11-05,other,low,name only,1,,190,4,189,189,0
+604,big-ducking-wings/candy,Sweet Empire,big-ducking-wings,2026-04-25,food/candy/fruit,medium,name only,1,,6333,108,40,2705,0
+605,twist/81-goat-god,Goat God,twist,2026-12-09,mythology/fantasy,low,name only,0,13,55497,55497,0,55497,0
+606,chaos-theory/town-of-sabel,Town of Sabel,chaos-theory,2026-12-03,unclear from name,low,name only,1,,1149,1149,0,1149,0
+607,deadspin-studios/city-boy,City Boy,deadspin-studios,2026-09-07,other,low,name only,1,,1330,4,6,1302,0
+608,one-tick-gaming/guns-n-dragons,Guns n Dragons,one-tick-gaming,2026-11-30,mythology/fantasy,medium,name only,0,90,14666,14666,566,14171,0
+609,fasm-games/boring-job,Boring Job,fasm-games,2026-08-25,job/roleplay,medium,name only,1,,1387,38,16,1066,0
+610,blackout/silent-bite,Winter Death,blackout,2026-12-22,horror/dark fantasy,low,name only,1,,331,331,0,331,0
+611,dropx/skeleton-king,Skeleton King,dropx,2026-11-19,horror/dark fantasy,medium,name only,1,,339,219,250,250,0
+612,warvex/embers-vs-ice,Embers VS Ice,warvex,2026-12-10,versus/duel,medium,name only,1,,398,398,0,398,0
+613,misdeed/sky-scrubber,Sky Scrubber,misdeed,2026-12-15,job/roleplay,medium,name only,1,,93,93,0,93,0
+614,pg-labs/pengu-duels,PENGUIN DUELS,pg-labs,2026-08-07,versus/duel,medium,name only,1,,1691,45,48,1489,0
+615,cataclysm-gaming/coconuts-sprt,Coconut Spritz,cataclysm-gaming,2026-07-30,food/candy/fruit,medium,name only,1,,1614,2,4,1249,0
+616,meta-gaming/sieged,Sieged,meta-gaming,2026-11-18,other,low,name only,0,75,24320,15975,16161,16161,0
+617,mirror-image-gaming/drop-the-boss,Drop The Boss,mirror-image-gaming,2025-06-26,meme/satire/dark humour,high,name+description,0,144,316363,10040,10505,71667,0
+618,titan/fat-gamba,Fat Gamba,titan,2026-10-28,meme/satire/dark humour,low,name only,0,163,76699,8747,65846,65846,0
+619,meta-gaming/hidden-pond,Hidden Pond,meta-gaming,2026-11-07,other,low,name only,0,80,27246,15512,25150,25150,0
+620,rtpexe/plague-doctor,Plague Doctor,rtpexe,2026-08-04,horror/dark fantasy,medium,name only,1,,1174,16,25,1027,0
+621,twist/40-tongue-game,Tongue Game,twist,2026-09-22,horror/dark fantasy,high,name+description,0,20,181324,41185,46750,126356,0
+622,big-win-studios/celestes-fortune,Celeste's Fortune,big-win-studios,2026-09-19,unclear from name,low,name only,1,,1502,6,22,1352,0
+623,pocket-play/stinking-rich,Stinking Rich,pocket-play,2026-12-07,money/luxury,medium,name only,0,95,13927,13927,0,13927,0
+624,coban/romy,Romy,coban,2026-12-01,unclear from name,low,name only,0,33,29103,29103,0,29103,0
+625,knockout-labs/tiki-paradise,Tiki Paradise,knockout-labs,2026-09-11,other,medium,name only,1,,5514,127,198,5005,0
+626,wild-empire/grave-mistress,Grave Mistress,wild-empire,2026-12-23,horror/dark fantasy,high,name+description,1,,58,58,0,58,0
+627,superflip-gaming/extreme-giant-fruits-super-big-fruit-bonanza,Extreme Giant Fruits,superflip-gaming,2026-11-09,food/candy/fruit,medium,name only,1,,257,38,248,248,0
+628,mapogep/shinobi-raid,SHINOBI RAID,mapogep,2026-12-09,other,high,name+description,1,,63,63,0,63,0
+629,rara-gaming/xmas-ways,Xmas Ways,rara-gaming,2026-12-18,seasonal/holiday,medium,name only,1,,397,397,0,397,0
+630,vexa-studios/code-defib,Code Defib,vexa-studios,2026-10-22,unclear from name,low,name only,1,,1471,19,108,1377,0
+631,cracked-gaming/toy-blaster,Toy Blaster,cracked-gaming,2026-11-14,other,medium,name only,1,,1608,100,1596,1596,0
+632,0ddspin/domino-flick,DOMINO FLICK,0ddspin,2026-11-24,other,medium,name only,1,,117,117,67,67,0
+633,hyperion/asterion-mines,Asterion Mines,hyperion,2026-12-21,mythology/fantasy,high,name+description,1,,79,79,0,79,0
+634,helio-labs/branch-manager,BRANCH MANAGER,helio-labs,2026-12-02,job/roleplay,medium,name only,1,,1746,1746,0,1746,0
+635,donut-gaming/rack-city-baddies,Rack City Baddies,donut-gaming,2026-10-03,adult/flirty,high,name+description,0,72,84482,16351,21656,66739,0
+636,snowjaw-games/yeti-munch,YETI MUNCH,snowjaw-games,2026-12-23,animals,medium,name only,1,,18,18,0,18,0
+637,phantom-interactive/harbour-of-hell,Harbour Of Hell,phantom-interactive,2026-12-01,horror/dark fantasy,medium,name only,0,102,13021,13021,0,13020,0
+638,27th/sweet-250,Sweet 250,27th,2026-12-10,horror/dark fantasy,high,name+description,1,,240,240,0,240,0
+639,generous-gaming/nebula-vault,Nebula Vault,generous-gaming,2026-08-30,sci-fi,medium,name only,1,,1471,2,4,920,0
+640,gemini-gaming/aztec-raid,Aztec Raid,gemini-gaming,2026-11-03,other,medium,name only,1,,271,40,247,247,0
+641,the-originals/3099-16,Loteria Mexicana,the-originals,2026-09-03,other,medium,name only,1,,811,52,30,707,0
+642,donut-gaming/dr-cheddar,Dr Cheddar,donut-gaming,2026-12-07,unclear from name,low,name only,0,173,8438,8438,0,8438,0
+643,brainfry/rajin-forge,Rajin Forge,brainfry,2026-12-11,mythology/fantasy,medium,name only,1,,334,334,0,334,0
+644,zuma-games/yerevan-nights,Yerevan Nights,zuma-games,2026-12-01,other,high,name+description,1,,263,263,0,263,0
+645,geeze/pigeon-derby,PIGEON DERBY,geeze,2026-10-28,animals,medium,name only,1,,245,3,155,155,0
+646,maxrng/cluckin-cash,Cluckin Cash,maxrng,2025-10-06,animals,medium,name only,1,,9544,15,20,8727,0
+647,lvlv/looksmaxxing-mogger,Looksmaxxing Mogger,lvlv,2026-10-12,meme/satire/dark humour,medium,name only,1,,455,15,71,384,0
+648,neurogames/wanderlust,Wanderlust,neurogames,2026-10-26,unclear from name,low,name only,1,,182,5,79,103,0
+649,hyper-play/diamond-hands,Diamond Hands,hyper-play,2026-11-25,money/luxury,medium,name only,0,67,17310,17310,9034,10053,0
+650,rinsedgaming/hallowmere,Hallowmere,rinsedgaming,2026-10-23,horror/dark fantasy,medium,name only,1,,436,14,100,336,0
+651,nyan-nyan-studios/neko-glide,Neko Glide,nyan-nyan-studios,2026-05-06,animals,medium,name only,1,,281,3,2,243,0
+652,colorful-play/wild-storm-2,Wild Storm 2,colorful-play,2026-07-24,animals,high,name+description,0,158,92798,9252,11099,57425,0
+653,hyper-play/cash-splash,Cash Splash,hyper-play,2026-11-30,money/luxury,medium,name only,0,152,9476,9476,1952,7927,0
+654,rigged-studios/the-island,The Island,rigged-studios,2026-08-13,other,medium,name only,1,,1245,6,6,1077,0
+655,mochi-slots/jingle-gruff,Jingle Gruff,mochi-slots,2026-12-06,seasonal/holiday,high,name+description,1,,136,136,0,136,0
+656,uppercut/phoenix-2000,Phoenix 2000,uppercut,2026-11-19,mythology/fantasy,medium,name only,0,9,76095,64078,53437,53437,0
+657,degen-lab/kraken-beard,Kraken Beard,degen-lab,2026-11-28,mythology/fantasy,low,name only,0,192,7592,7592,2800,5327,0
+658,borsch/book-of-farm,Book of Farm,borsch,2026-11-02,animals,medium,name only,1,,318,75,276,276,0
+659,twist/51-apocalypse,Apocalypse,twist,2026-12-02,other,medium,name only,0,16,43554,43554,0,43554,0
+660,meta-gaming/final-lap,Final Lap,meta-gaming,2026-11-26,sports,medium,name only,0,138,10524,10524,6979,6979,0
+661,minewin/plinko-olympus,PLINKO HEAVEN,minewin,2026-12-10,mythology/fantasy,high,name+description,1,,217,217,0,217,0
+662,grim-relic-gaming/millionaires-bay,Millionaires Bay,grim-relic-gaming,2026-10-30,money/luxury,medium,name only,1,,238,27,195,195,0
+663,colorful-play/bucks-bunny,Bucks Bunny,colorful-play,2026-03-21,animals,medium,name only,1,,46651,282,291,28003,0
+664,uppercut/mystery-dragon,Mystery Dragon,uppercut,2026-12-03,mythology/fantasy,medium,name only,0,41,25223,25223,0,25223,0
+665,fps-studio/wizard-tower,Wizard Tower,fps-studio,2026-05-31,mythology/fantasy,medium,name only,1,,4314,15,10,2276,0
+666,wild-goose/golem-mine,Golem Mine,wild-goose,2026-11-24,mythology/fantasy,medium,name only,1,108,12754,12754,2072,10992,0
+667,pinelane/kiln-it,HATTIE’S KILN,pinelane,2026-12-09,job/roleplay,high,name+description,1,,98,98,0,98,0
+668,chef-box-studio/smash-avo,Smash Avo,chef-box-studio,2026-12-04,sports,high,name+description,1,,186,186,0,186,0
+669,superflip-gaming/tide-king-bubble-up,Tide King,superflip-gaming,2026-10-29,mythology/fantasy,medium,name only,1,,235,2,161,161,0
+670,diamond-wheel-limited/dragon-eyes,Dragon Eyes,diamond-wheel-limited,2025-10-16,mythology/fantasy,medium,name only,1,,2256,5,6,1750,0
+671,lucky-labs/gut-feast,Gut Feast,lucky-labs,2026-12-10,horror/dark fantasy,medium,name only,0,194,7517,7517,0,7517,0
+672,paperclip/dragonspire,Dragonspire,paperclip,2025-12-28,mythology/fantasy,high,name+description,0,68,333145,17166,15612,211606,0
+673,ak-games/oktobercat,Oktobercat,ak-games,2026-09-20,animals,high,name+description,1,,1063,5,6,922,0
+674,lotors/werewolf-village,Werewolf Village,lotors,2026-12-12,horror/dark fantasy,medium,name only,1,,266,266,0,266,0
+675,mercy-labs/toadal-mayhem,Toadal Mayhem,mercy-labs,2026-12-12,animals,medium,name only,1,,2920,2920,0,2920,0
+676,hypr-studios/wild-samurai,Wild Samurai,hypr-studios,2026-11-27,other,medium,name only,1,,471,471,322,322,0
+677,onespin/dead-souls,Dead Souls,onespin,2026-11-03,horror/dark fantasy,high,name+description,1,,2846,14,2842,2842,0
+678,shortcut-gaming/heavens-way,Heaven's Way,shortcut-gaming,2026-10-16,unclear from name,low,name only,1,,395,28,56,315,0
+679,titan/juicy-harvest,Juicy Harvest,titan,2025-11-19,food/candy/fruit,medium,name only,1,,88397,352,384,65350,0
+680,killshot/stay-up-late,Stay Up Late,killshot,2026-12-16,unclear from name,low,name only,1,,1835,1835,0,1835,0
+681,black-coffee-studios/kaiju-crashout,Kaiju Crashout,black-coffee-studios,2026-11-05,meme/satire/dark humour,low,name only,0,128,21209,11173,17011,17011,0
+682,black-sheep-gaming/black-card,Black Card,black-sheep-gaming,2026-11-12,money/luxury,medium,name only,1,,711,355,501,501,0
+683,tripsy-gaming/football-fever,Football Fever,tripsy-gaming,2026-06-23,sports,medium,name only,1,,1115,4,2,1058,0
+684,paperclip/zeus-dash,Zeus Dash,paperclip,2026-11-26,mythology/fantasy,medium,name only,0,10,59572,59572,29818,40758,0
+685,hit-n-run/cyber-edge,Cyber Edge,hit-n-run,2026-11-21,sci-fi,medium,name only,1,,1094,247,993,993,0
+686,butter/da-elfs,Da Elfs,butter,2026-11-21,seasonal/holiday,medium,name only,0,135,16060,10725,11409,11409,0
+687,blitz/blob,Blob,blitz,2026-12-18,other,medium,name only,1,,132,132,0,132,0
+688,paperclip/alice,Alice,paperclip,2026-12-03,other,medium,name only,0,4,83303,83303,0,83303,0
+689,sidequest/legend-of-odin,Legend of Odin,sidequest,2026-01-06,mythology/fantasy,medium,name only,1,,24930,100,101,21658,0
+690,valkyrie/red-strike,Red Strike,valkyrie,2026-06-14,sports,high,name+description,0,65,90932,17937,17301,34069,0
+691,sparta-studio/spear-slam,Spear Slam,sparta-studio,2026-11-12,mythology/fantasy,high,name+description,1,,131,38,122,122,0
+692,lucid-gaming/grand-theft-eddie,Grand Theft Eddie,lucid-gaming,2026-11-30,crime/gangster,medium,name only,1,,932,932,587,587,0
+693,llamaplay/poker-monsters-tcg,Poker Monsters TCG,llamaplay,2026-09-11,mythology/fantasy,medium,name only,1,,1845,51,41,1670,0
+694,valkyrie/journeys-end-titanways,Journeys End TitanWays,valkyrie,2026-07-19,mythology/fantasy,high,name+description,0,139,61575,10387,10167,38049,0
+695,seven-days-gaming/blacksite-x,Blacksite X,seven-days-gaming,2026-08-01,sci-fi,medium,name only,1,,1221,1,4,1205,0
+696,rtp-rebels-studios/rebel-ink,REBEL INK,rtp-rebels-studios,2026-11-10,other,medium,name only,1,,184,34,177,177,0
+697,bolly-studios/ball-kicker,Ball Kicker,bolly-studios,2026-07-21,sports,medium,name only,1,,857,88,166,476,0
+698,twist/1_97,Wallaby Wilds,twist,2025-05-01,sports,high,name+description,1,,10878,699,769,1835,0
+699,baba/ruins-of-olympus,Ruins Of Olympus,baba,2026-04-07,mythology/fantasy,medium,name only,1,,4282,26,32,3634,0
+700,noano-studio/the-porkfather,The Porkfather,noano-studio,2026-11-02,meme/satire/dark humour,medium,name only,1,,321,6,318,318,0
+701,phantom-interactive/sticky-sweets-2,Sticky Sweets 2,phantom-interactive,2026-12-16,food/candy/fruit,medium,name only,0,29,31352,31352,0,31352,0
+702,creative-city/123,123,creative-city,2026-11-12,unclear from name,low,name only,0,81,24149,15449,11504,14916,0
+703,loki-empire/repossessed,REPOSSESSED,loki-empire,2026-11-22,meme/satire/dark humour,low,name only,1,,156,114,101,101,0
+704,degen-lab/bubble-hex,Bubble Hex,degen-lab,2026-10-17,other,medium,name only,1,,8576,504,1044,7763,0
+705,witch/splash-pearls,Splash Pearls,witch,2026-11-18,other,medium,name only,1,,149,81,122,122,0
+706,pocket-play/fat-fruits-2,Fat Fruits 2,pocket-play,2026-11-22,food/candy/fruit,medium,name only,0,14,50358,49024,26872,30418,0
+707,vertex-gaming/lab-rats,Lab Rats,vertex-gaming,2026-12-22,animals,medium,name only,1,,705,705,0,705,0
+708,zavrune-gaming/bayou-bandits,BAYOU BANDITS,zavrune-gaming,2026-10-01,western,low,name only,1,,737,3,7,727,0
+709,sunnie-gaming/sol-reborn,Sol Reborn,sunnie-gaming,2026-12-09,unclear from name,low,name only,0,82,15426,15426,0,15426,0
+710,ign/5016-ghost-moto,Ghost Moto,ign,2026-11-18,horror/dark fantasy,low,name only,1,,2475,525,2350,2350,0
+711,overheat-studio/book-of-pirates,Book of Pirates,overheat-studio,2026-07-17,other,medium,name only,1,,1582,35,44,1266,0
+712,looterr-studios/phantom-frequency,Phantom Frequency,looterr-studios,2026-10-09,horror/dark fantasy,low,name only,1,,260,5,20,241,0
+713,pinelane/tall-order,TALL ORDER,pinelane,2026-11-19,animals,high,name+description,1,,162,105,130,130,0
+714,purelabs/brass-racket,Brass Racket,purelabs,2026-12-06,unclear from name,low,name only,1,,157,157,0,157,0
+715,jk-studios/nova-overdrive,Nova Overdrive,jk-studios,2026-10-11,sci-fi,high,name+description,1,,254,1,18,235,0
+716,shift-gaming/blockrush,BlockRush,shift-gaming,2026-01-18,other,medium,name only,1,,6088,18,25,5060,0
+717,bouseland-studio/candy-crypt,SUGARFANG MANOR,bouseland-studio,2026-10-23,horror/dark fantasy,medium,name only,1,,342,24,134,220,0
+718,gold-leaf-studios/mountie-bounties,MOUNTIE BOUNTIES,gold-leaf-studios,2026-04-03,western,high,name+description,1,,25220,41,43,20507,0
+719,uprise-studios/devils-trident,Devil's Trident,uprise-studios,2026-12-02,horror/dark fantasy,medium,name only,1,,593,593,0,591,0
+720,donut-gaming/hot-tub-kuck,Hot Tub Kuck,donut-gaming,2026-12-03,adult/flirty,medium,name only,0,7,70408,70408,0,70408,0
+721,grindhouse/pork-belly,PORK BELLY,grindhouse,2026-11-18,animals,high,name+description,1,,340,205,252,252,0
+722,jg-studio/pinzoro,PINZORO,jg-studio,2026-10-31,unclear from name,low,name only,1,,108,0,96,96,0
+723,mad-mammoth-labs/open-casket,Open Casket,mad-mammoth-labs,2026-12-23,horror/dark fantasy,medium,name only,1,,31,31,0,31,0
+724,oz-studios/iron-samurai,Iron Samurai,oz-studios,2026-12-21,other,medium,name only,1,,102,102,0,102,0
+725,vpgaming/dead-mens-deal,Dead Men`s Deal,vpgaming,2026-07-30,western,low,name only,1,,2058,12,27,1520,0
+726,paperclip/lazy-santa,Lazy Santa,paperclip,2026-12-17,seasonal/holiday,medium,name only,0,5,75191,75191,0,75191,0
+727,knockknock-games/pirates-boom,Pirate's BOOM,knockknock-games,2026-05-12,other,medium,name only,1,,5749,32,27,5302,0
+728,nox-gaming/dead-rude,Dead Rude,nox-gaming,2026-09-23,meme/satire/dark humour,low,name only,1,,1745,30,36,1413,0
+729,rador-lab/flicker-fiends,Flicker Fiends,rador-lab,2026-11-16,unclear from name,low,name only,1,,144,64,124,124,0
+730,twisted-soul-studios/mad-proffesor,Mad Proffesor,twisted-soul-studios,2026-12-11,meme/satire/dark humour,low,name only,1,,1322,1322,0,1322,0
+731,pixelpanic/robins-law,Robin's Law,pixelpanic,2026-11-29,other,medium,name only,1,,1105,1105,801,801,0
+732,ezy-slots/demons-dice,Demons Dice,ezy-slots,2026-08-21,horror/dark fantasy,medium,name only,1,,1236,3,6,1066,0
+733,taviq/ember-hatchery,Ember Hatchery,taviq,2026-11-10,mythology/fantasy,medium,name only,1,,151,30,145,145,0
+734,black-coffee-studios/joe,Joe,black-coffee-studios,2026-12-12,unclear from name,low,name only,0,133,10760,10760,0,10760,0
+735,rumblestrike/casey-the-stripper,Casey The Stripper,rumblestrike,2026-12-17,adult/flirty,high,name+description,1,,507,507,0,507,0
+736,black-coffee-studios/sky-forge,Sky Forge,black-coffee-studios,2026-11-17,mythology/fantasy,low,name only,0,71,25088,16423,12634,13857,0
+737,valkyrie/odins-vault,Odins Vault,valkyrie,2026-08-15,mythology/fantasy,high,name+description,0,6,271512,74525,73383,130264,0
+738,rigged-studios/anna,Anna,rigged-studios,2026-12-04,unclear from name,low,name only,1,,440,440,0,440,0
+739,butter/god-of-gummy,God Of Gummy,butter,2026-12-03,food/candy/fruit,medium,name only,0,124,11702,11702,0,11702,0
+740,massive/24_roosters3,Roosters 3,massive,2025-09-04,animals,high,name+description,0,159,176750,9056,9609,54142,0
+741,doubleshift/lightbringer,Lightbringer,doubleshift,2026-11-15,mythology/fantasy,medium,name only,1,,269,107,260,260,0
+742,tira-games/magpie-heist,Thieving Magpie,tira-games,2026-12-18,seasonal/holiday,high,name+description,1,,70,70,0,70,0
+743,versatile-gaming/rodeo-riot,Rodeo Riot,versatile-gaming,2026-11-04,western,medium,name only,1,,232,4,231,231,0
+744,silver-stars/strikemonkey,StrikeMonkey,silver-stars,2026-10-23,animals,medium,name only,1,,162,15,48,102,0
+745,carillon/gravy-train,Gravy Train,carillon,2026-12-01,unclear from name,low,name only,1,,161,161,0,160,0
+746,donut-gaming/novarado,Novarado,donut-gaming,2026-11-20,sci-fi,low,name only,0,115,19374,12225,14503,14503,0
+747,twotwo-studio/lucky-pull,Lucky Pull,twotwo-studio,2026-10-28,job/roleplay,high,name+description,1,,147,5,95,95,0
+748,rtpstudios/the-goon-cave,The Goon Cave,rtpstudios,2026-08-09,adult/flirty,medium,name only,1,,4919,116,77,4521,0
+749,keyframe-gaming/glitch-world,Glitch World,keyframe-gaming,2026-11-12,sci-fi,low,name only,0,187,52401,7915,50875,50875,0
+750,scatterbrain-games/lured,Lured,scatterbrain-games,2026-09-09,unclear from name,low,name only,1,,7084,48,62,6870,0
+751,chopchop-studios/cat-heist,Cat Heist,chopchop-studios,2026-12-23,animals,medium,name only,1,,46,46,0,46,0
+752,redage/grumbolds-toll,Grumbold Toll,redage,2026-11-13,mythology/fantasy,high,name+description,1,,103,37,100,100,0
+753,cotton-balls/junk-tv,JUNK TV,cotton-balls,2026-11-09,other,medium,name only,1,,232,27,232,232,0
+754,no-internet/freak-up-or-down,Freak up or down,no-internet,2026-12-05,unclear from name,low,name only,1,,219,219,0,219,0
+755,ign/spacemax,Space MAX,ign,2026-07-31,sci-fi,medium,name only,1,,3119,68,46,2116,0
+756,colorful-play/max-ways,Max Ways,colorful-play,2026-12-19,unclear from name,low,name only,0,86,15105,15105,0,15105,0
+757,royalspins/hocus-hop,Hocus Hop,royalspins,2026-11-02,mythology/fantasy,low,name only,1,,1922,45,1901,1901,0
+758,beast/soccer,Soccer,beast,2026-07-17,sports,medium,name only,1,,754,47,58,413,0
+759,freaky-lab/porky,Better Call Pork,freaky-lab,2026-11-29,meme/satire/dark humour,medium,name only,0,97,13678,13678,5452,9204,0
+760,big-bad-spin/dino-meteor,Dino Meteor,big-bad-spin,2026-12-14,animals,high,name+description,1,,244,244,0,244,0
+761,minewin/plinko-hell,PLINKO HELL,minewin,2026-12-05,horror/dark fantasy,high,name+description,1,,501,501,0,501,0
+762,slotgpt/slotgpt,SlotGPT,slotgpt,2025-12-24,meme/satire/dark humour,medium,name only,0,64,52605,17996,1514,18518,0
+763,shiftup-studio/silent-trigger-2,Silent Trigger 2 Double Danger,shiftup-studio,2026-12-13,crime/gangster,low,name only,1,,913,913,0,913,0
+764,black-coffee-studios/rainbow-wilds,Rainbow Wilds,black-coffee-studios,2026-12-05,other,medium,name only,0,96,13748,13748,0,13748,0
+765,xposed-studios/iron-jaw,Iron Jaw,xposed-studios,2026-10-18,sports,high,name+description,1,,17465,3369,4901,12319,0
+766,terminal-games/xxxl,XXXL,terminal-games,2026-12-10,unclear from name,low,name only,0,12,56798,56798,0,56798,0
+767,the-originals/3099-21,Video Poker Jacks Or Better,the-originals,2026-09-03,classic/retro/table,medium,name only,1,,685,122,132,376,0
+768,fullgoongames/horney-alien,Horney Alien,fullgoongames,2026-12-07,adult/flirty,medium,name only,1,,510,510,0,510,0
+769,coban/risey,Risey,coban,2026-12-09,unclear from name,low,name only,0,91,14545,14545,0,14545,0
+770,ryvex-games/sir-fusion-100k,SIR FUSION 100K,ryvex-games,2026-10-06,other,low,name only,1,,3032,23,47,2992,0
+771,black-coffee-studios/dragons-hoard,Dragons Hoard,black-coffee-studios,2026-05-30,mythology/fantasy,medium,name only,1,,29192,1436,1958,21702,0
+772,nocturne/honeyvale,HONEYVALE,nocturne,2026-09-30,unclear from name,low,name only,1,,856,0,6,480,0
+773,rj-studio/reactor-rush,Circuit Chaos,rj-studio,2026-10-18,sci-fi,low,name only,1,,257,2,46,212,0
+774,bubi-studios/powder-keg-posse,Powder Keg Posse,bubi-studios,2026-12-08,western,high,name+description,1,,131,131,0,131,0
+775,glass-cannon/hexen,Hexen,glass-cannon,2026-09-03,horror/dark fantasy,medium,name only,1,,26435,4190,3614,20747,0
+776,blockr-games/candy-bank,Candy Bank,blockr-games,2026-12-17,animals,high,name+description,1,,73,73,0,73,0
+777,night-shift-studios/phantom-throne,Phantom Throne,night-shift-studios,2026-12-02,horror/dark fantasy,medium,name only,1,,572,572,0,572,0
+778,offseason-gaming/pinched,PINCHED,offseason-gaming,2026-12-20,crime/gangster,low,name only,1,,51,51,0,51,0
+779,bro/flying-taxi,Flying Taxi,bro,2026-12-19,sci-fi,low,name only,1,,238,238,0,238,0
+780,azurfield-games/xmas-ops,XMAS OPS,azurfield-games,2026-12-09,seasonal/holiday,high,name+description,1,,262,262,0,262,0
+781,flflix/skull-beatz,Skull Beatz,flflix,2026-12-21,horror/dark fantasy,low,name only,1,,147,147,0,147,0
+782,pocket-play/cloudy-cafe,Cloudy Cafe,pocket-play,2026-12-09,other,medium,name only,0,119,11980,11980,0,11980,0
+783,black-coffee-studios/clash-of-freedom,Clash Of Freedom,black-coffee-studios,2026-10-17,other,high,name+description,0,169,23592,8588,8154,15717,0
+784,sir-pear/graves-manor,Graves Manor,sir-pear,2026-11-08,horror/dark fantasy,medium,name only,1,,140,22,130,130,0
+785,maialas-gaming/the-gardener,The Gardener,maialas-gaming,2026-12-18,job/roleplay,low,name only,1,,222,222,0,222,0
+786,butter/drunk-nick,Drunk Nick,butter,2026-12-19,meme/satire/dark humour,medium,name only,0,130,10993,10993,0,10993,0
+787,ravemore/purrcel-post,Purrcel Post,ravemore,2026-10-16,animals,medium,name only,1,,1026,8,53,984,0
+788,blockr/shelf-control,Shelf Control,blockr,2026-12-07,job/roleplay,low,name only,1,,179,179,0,179,0
+789,besties-gaming/corsairs-curse,Corsairs Curse,besties-gaming,2026-07-29,horror/dark fantasy,medium,name only,1,,1083,4,4,874,0
+790,titan/wizard-2000,Wizard 2000,titan,2026-05-05,mythology/fantasy,high,name+description,0,200,170489,7293,9108,124285,0
+791,meta-gaming/super-team,Super Team,meta-gaming,2026-12-02,unclear from name,low,name only,0,57,20787,20787,0,20787,0
+792,creampie-studios/chaos-kingdom,Chaos Kingdom,creampie-studios,2026-12-14,unclear from name,low,name only,1,,245,245,0,245,0
+793,kvist-games/angry-alex,Angry Alex,kvist-games,2026-11-07,unclear from name,low,name only,1,,211,25,207,207,0

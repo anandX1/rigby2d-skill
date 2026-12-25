@@ -1,0 +1,3 @@
+id,title,author,year,url,type,access_date,quality,sample_size,supports
+ME1,One act that changes the board,our own study,2026,docs/research/dark-comedy/5-MECHANICS.md,repo report,2026-12-25,B,844 games read,"acts, templates, rough models"
+ME2,Acts by game,our own study,2026,docs/research/dark-comedy/5-acts-by-game.csv,repo report,2026-12-25,B,,the list behind the counts

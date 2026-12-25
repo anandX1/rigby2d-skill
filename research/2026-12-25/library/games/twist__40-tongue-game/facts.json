@@ -1,0 +1,619 @@
+{
+ "id": "twist__40-tongue-game",
+ "name": "Tongue Game",
+ "studio": "twist",
+ "released": "2026-09-22",
+ "theme": "cursed village with a giant tongue",
+ "tone": "gross-out dark comedy",
+ "premise": "A monster tongue under a foggy village eats every prize that lands near it.",
+ "style": "hand-drawn cartoon, grey world with flesh red",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Easygo's first in-house studio; part of the Juice spin-off since 9 Sep 2026",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #6 by turnover the month before release (best ever before: #3)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 41185,
+  "players_all": 181324,
+  "bets": 17320927,
+  "turnover": 30058569,
+  "days_per_player_adj": 1.68,
+  "hold": 0.79,
+  "date": "2026-12-23",
+  "best_month": 126356,
+  "times_studio_middle": 3.1,
+  "left_two_months_after_best": 0.26,
+  "players_by_month": [
+   37008,
+   126356,
+   46750,
+   33108
+  ]
+ },
+ "board": {
+  "cols": 6,
+  "rows": 5,
+  "win_type": "8 or more of the same symbol anywhere, winners fall away",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 4000001,
+   "no_win": 0.8323,
+   "above_price": 0.0396
+  },
+  {
+   "name": "ante-one",
+   "price": 5,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "more chance of free spins",
+   "max_one_in": 40000139,
+   "no_win": 0.8233,
+   "above_price": 0.0317
+  },
+  {
+   "name": "ante-two",
+   "price": 10,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "more chance than the first",
+   "max_one_in": 20000034,
+   "no_win": 0.8167,
+   "above_price": 0.062
+  },
+  {
+   "name": "ante-three",
+   "price": 25,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "more chance than the second",
+   "max_one_in": 8000005,
+   "no_win": 0.7933,
+   "above_price": 0.1392
+  },
+  {
+   "name": "ante-four",
+   "price": 100,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "a tongue and one prize bomb",
+   "max_one_in": 2000,
+   "no_win": 0.0,
+   "above_price": 0.2149
+  },
+  {
+   "name": "ante-five",
+   "price": 200,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "a tongue and two prize bombs",
+   "max_one_in": 1000,
+   "no_win": 0.0,
+   "above_price": 0.2222
+  },
+  {
+   "name": "ante-six",
+   "price": 300,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "a tongue and three prize bombs",
+   "max_one_in": 667,
+   "no_win": 0.0,
+   "above_price": 0.2543
+  },
+  {
+   "name": "ante-seven",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "one tongue and the MAX prize on the board",
+   "max_one_in": 21,
+   "no_win": 0.9517,
+   "above_price": 0.0483
+  },
+  {
+   "name": "ante-eight",
+   "price": 2000,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "two tongues and the MAX prize on the board",
+   "max_one_in": 10,
+   "no_win": 0.9033,
+   "above_price": 0.0967
+  },
+  {
+   "name": "ante-nine",
+   "price": 3000,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "three tongues and the MAX prize on the board",
+   "max_one_in": 7,
+   "no_win": 0.855,
+   "above_price": 0.145
+  },
+  {
+   "name": "bonus-one",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "at least 10 free spins",
+   "max_one_in": 20000,
+   "no_win": 0.0,
+   "above_price": 0.3383
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "red gentleman",
+   "tier": "high",
+   "picture": "faceless villager on a small stage",
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.17
+  },
+  {
+   "name": "purple undertaker",
+   "tier": "high",
+   "picture": "faceless villager",
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.17
+  },
+  {
+   "name": "green lady",
+   "tier": "high",
+   "picture": "faceless villager",
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.17
+  },
+  {
+   "name": "blue farmer",
+   "tier": "high",
+   "picture": "faceless villager",
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.17
+  },
+  {
+   "name": "tub, wheel, wheelbarrow, trestle",
+   "tier": "low",
+   "picture": "farmyard junk in the colour of the ground",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1.17
+  },
+  {
+   "name": "tongue",
+   "tier": "special",
+   "picture": "big red tongue",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1.5
+  },
+  {
+   "name": "prize bomb",
+   "tier": "special",
+   "picture": "round red-bellied character",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1.5
+  },
+  {
+   "name": "bonus",
+   "tier": "special",
+   "picture": "the word itself in boiling hand-drawn letters",
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.17
+  }
+ ],
+ "specials": [
+  {
+   "name": "Tongue",
+   "rule": "Eats every prize, golden prize and multiplier within one square in all directions."
+  },
+  {
+   "name": "Prizes",
+   "rule": "0.2, 0.5, 1, 2, 3, 5 or 10 times the bet."
+  },
+  {
+   "name": "Golden prizes",
+   "rule": "20, 25, 50 and 100 up to 1,000 times the bet."
+  },
+  {
+   "name": "Multipliers",
+   "rule": "x2, x3, x5 or x8, added up and applied to the prize total at the end."
+  },
+  {
+   "name": "Prize bomb",
+   "rule": "Throws prizes and multipliers around the board."
+  },
+  {
+   "name": "Slice",
+   "rule": "Clears losing symbols on its row so things fall nearer the tongue."
+  },
+  {
+   "name": "MAX",
+   "rule": "If the tongue eats it, the spin pays 20,000x at once."
+  },
+  {
+   "name": "Order",
+   "rule": "Bomb, then tongue, then symbol wins, then slice."
+  }
+ ],
+ "act": {
+  "one_sentence": "A tongue lands and eats every prize next to it.",
+  "trigger": "a tongue lands with a prize within one square",
+  "changes": "prizes vanish into the total",
+  "number": "prize total times multiplier total",
+  "cap": "20,000x, also reached at once by the MAX prize"
+ },
+ "bonuses": [
+  {
+   "name": "Free spins",
+   "trigger": "4 Bonus symbols, or 500x",
+   "spins": "10, and 2 more for each extra Bonus symbol",
+   "rule": "The tongue keeps its totals across all the spins.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.8323,
+  "below_price": 0.1281,
+  "above_price": 0.0396,
+  "median_win": null,
+  "odds": {
+   "2": 0.0267,
+   "5": 0.01798,
+   "10": 0.01778,
+   "50": 0.00719,
+   "100": 0.001167,
+   "1000": 3e-07
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 483.5,
+  "bonus_median": null,
+  "sd": 12.4,
+  "median_win_band": [
+   0.5,
+   1
+  ],
+  "bonus_median_band": [
+   100,
+   250
+  ],
+  "bonus_measured_on": "bonus-one at 500x"
+ },
+ "wins": [
+  {
+   "tier": "Big Nom Noms",
+   "from_x": null,
+   "seconds": null,
+   "beats": "tongue rises from a hole with spit"
+  },
+  {
+   "tier": "Epic Yummsies",
+   "from_x": null,
+   "seconds": null,
+   "beats": null
+  },
+  {
+   "tier": "Mega Scrumptibles",
+   "from_x": null,
+   "seconds": null,
+   "beats": null
+  },
+  {
+   "tier": "Max Tonguey Treats",
+   "from_x": null,
+   "seconds": null,
+   "beats": null
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": 1
+ },
+ "mascot": {
+  "body": "none; many small loops keep the scene alive",
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [
+  {
+   "event": "start",
+   "type": "slow camera push into the village",
+   "seconds": 2,
+   "camera": "zoom"
+  },
+  {
+   "event": "heavy hit",
+   "type": "background shake",
+   "seconds": 0.5,
+   "camera": "shake"
+  },
+  {
+   "event": "tongue eats a prize",
+   "type": "prize pulled in and swallowed",
+   "seconds": 1.5,
+   "camera": null
+  },
+  {
+   "event": "prize bomb",
+   "type": "bomb bursts and scatters prizes",
+   "seconds": 1.5,
+   "camera": null
+  },
+  {
+   "event": "bonus starts",
+   "type": "stone floor turns into tongue flesh",
+   "seconds": 1,
+   "camera": null
+  }
+ ],
+ "sound": {
+  "files": 1,
+  "total_mb": 6.2,
+  "music": [
+   {
+    "role": "base loop, B minor",
+    "seconds": 65,
+    "bpm": null,
+    "lufs": -20
+   }
+  ],
+  "effects": [
+   {
+    "role": "everyday",
+    "seconds": null,
+    "lufs": -20
+   },
+   {
+    "role": "middle wins",
+    "seconds": null,
+    "lufs": -14
+   },
+   {
+    "role": "big wins",
+    "seconds": null,
+    "lufs": -7
+   }
+  ],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": "48% of the width, 80% of the height",
+  "mascot_side": "none",
+  "colours": [
+   "fog grey #6a7172",
+   "ground #6a5c4e",
+   "flesh red #702221 to #cc5f5b",
+   "gold buy button"
+  ]
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "theme-card",
+   "what": "Our theme study card",
+   "path": "studio/library/slots/theme-study/cards/tongue-game.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "board",
+    "symbols",
+    "screen",
+    "mascot",
+    "wins",
+    "effects",
+    "sound",
+    "timing",
+    "specials",
+    "bonuses",
+    "paytable"
+   ]
+  },
+  {
+   "id": "rules",
+   "what": "The game's own rules text (saved)",
+   "path": "studio/library/ideas/data/rules/40-tongue-game.txt",
+   "date": "2026-12-17",
+   "label": "SOURCE",
+   "fields": [
+    "specials",
+    "bonuses",
+    "act",
+    "board"
+   ]
+  },
+  {
+   "id": "acts",
+   "what": "Our study of 21 acts",
+   "path": "docs/research/dark-comedy/4-ACTS.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "act"
+   ]
+  },
+  {
+   "id": "sound",
+   "what": "Our loudness and file measurements",
+   "path": "studio/library/sound/SLOT-SOUND-RESEARCH.md",
+   "date": "2026-12-24",
+   "label": "MEASURED",
+   "fields": [
+    "sound"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "The official text says 5x6 and our screen measurement says 6 columns by 5 rows; we use the measurement.",
+  "Pay table per symbol not saved.",
+  "How often free spins come by themselves is not measured.",
+  "From how many times the bet each win scene starts, and how long it lasts, is not known. The rig has one 4.67 s loop.",
+  "No live spin was captured, so spin speed is unknown.",
+  "Loading time not measured."
+ ],
+ "set": "older ten",
+ "look_tags": {
+  "look": "flat cartoon",
+  "big_face": "no",
+  "cast": "no character",
+  "dominant_colour": "red",
+  "main_mechanic": "collect"
+ },
+ "not_applicable": [
+  "mascot.pieces",
+  "mascot.bones",
+  "mascot.meshes",
+  "mascot.springs",
+  "mascot.animations",
+  "mascot.expressions"
+ ],
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

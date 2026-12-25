@@ -1,0 +1,330 @@
+{
+ "id": "mirror-image-gaming__drop-the-boss-2-maralago",
+ "name": "Drop the Boss 2: Maralago",
+ "studio": "mirror-image-gaming",
+ "released": "2026-06-11",
+ "theme": "a politician falls through a luxury resort",
+ "tone": "rude political joke",
+ "premise": "Drop the boss from the sky and see what he hits.",
+ "style": "cartoon caricature",
+ "advantages": [
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Stake $15,000 launch prize pool, 12 Jun 2026",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake.com/blog/new-casino-releases-2026-06-12"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #26 by turnover the month before release (best ever before: #5); sequel to Drop the Boss",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "timing",
+   "status": "OPINION",
+   "detail": "US politics in the news",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "uses a real person",
+   "status": "SOURCE",
+   "detail": "The joke is a caricature of a real politician. We never do this.",
+   "source": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 3449,
+  "players_all": 157733,
+  "bets": 533163,
+  "turnover": 1248657,
+  "days_per_player_adj": 2.06,
+  "hold": 0.8,
+  "date": "2026-12-23",
+  "best_month": 119944,
+  "left_two_months_after_best": 0.1,
+  "note": "Days per player: 2.06 by our formula; the proven list says 2.11 from an earlier table.",
+  "players_by_month": [
+   119944,
+   51442,
+   12152,
+   7994,
+   5920,
+   4427,
+   2743
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": "one falling body on a large map; no reels",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Main",
+   "price": 1,
+   "rtp": 0.9615,
+   "max": 1287.28,
+   "guarantees": null
+  },
+  {
+   "name": "Ante",
+   "price": 5,
+   "rtp": 0.9615,
+   "max": 10000,
+   "guarantees": "one piece of armour"
+  },
+  {
+   "name": "Bomber",
+   "price": 20,
+   "rtp": 0.9615,
+   "max": 10000,
+   "guarantees": "starts from a bomber plane"
+  },
+  {
+   "name": "Space",
+   "price": 100,
+   "rtp": 0.9615,
+   "max": 10000,
+   "guarantees": "starts from a space station"
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Fall",
+   "rule": "The multiplier climbs the further he falls."
+  },
+  {
+   "name": "Pickups",
+   "rule": "Cash, a jetpack, a magnet and armour."
+  },
+  {
+   "name": "Hazards",
+   "rule": "Thunder clouds and bombs end the run."
+  },
+  {
+   "name": "Drone",
+   "rule": "A free look around the map."
+  }
+ ],
+ "act": {
+  "one_sentence": "The boss falls and everything he hits changes the result.",
+  "trigger": "the bet",
+  "changes": "his path, his cash and where he lands",
+  "number": "the multiplier climbs with the fall",
+  "cap": "1,287x in the main mode, 10,000x in the others"
+ },
+ "bonuses": [
+  {
+   "name": "Slot machine",
+   "trigger": "land in its zone",
+   "spins": null,
+   "rule": "3 by 3 with 9 lines.",
+   "retrigger": null
+  },
+  {
+   "name": "Wheel",
+   "trigger": "land in its zone",
+   "spins": "1 turn",
+   "rule": "x2, x3, x5, x10, x50 or x100 on the whole win.",
+   "retrigger": null
+  },
+  {
+   "name": "Plinko",
+   "trigger": "land in its zone",
+   "spins": "1 ball",
+   "rule": "x3, x5 or x20.",
+   "retrigger": null
+  },
+  {
+   "name": "Golf",
+   "trigger": "land in its zone",
+   "spins": null,
+   "rule": "A prize hit by the ball is doubled.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": null,
+  "below_price": null,
+  "above_price": null,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": null
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "burst-study",
+   "what": "Our study of drop, swipe and other instant games",
+   "path": "docs/research/sink-or-roll-maths/07-burst-instant.md",
+   "date": "2026-12-06",
+   "label": "SOURCE",
+   "fields": [
+    "specials",
+    "bonuses",
+    "modes",
+    "act",
+    "maths",
+    "board"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "The base pay odds are not measured: there is no table for it in our atlas.",
+  "Main top prize was 1,133.2x in one reading and 1,287.28x in the official text.",
+  "The spread and top prize on Insights are wrong for this game, so we left them out. Our notes give 5.3 to 6.6.",
+  "How often each landing zone is hit is not known.",
+  "No motion, sound or timing measurement yet.",
+  "Mascot rig not measured."
+ ],
+ "set": "older ten",
+ "aliases": [
+  "drop the boss 2"
+ ],
+ "not_applicable": [
+  "paytable",
+  "symbols",
+  "board.cols",
+  "board.rows",
+  "board.lines"
+ ],
+ "audit": {
+  "fairness": 0,
+  "reasons": "campaign; fame carried in; event timing",
+  "usable_for": "Craft, maths, first-bet feel. Not reach; holding only after the campaign ended",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

@@ -1,0 +1,292 @@
+{
+ "game": "meta-gaming__super-team",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "images_meta-intro_MetaGaming.json",
+   "bones": 132,
+   "pieces": 70,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     4.37,
+     124
+    ],
+    [
+     "fx",
+     1.87,
+     25
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_ANTICIPATION.json",
+   "bones": 25,
+   "pieces": 32,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     1,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_BOARD.json",
+   "bones": 24,
+   "pieces": 47,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     16,
+     14
+    ],
+    [
+     "spin",
+     0.83,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_BURST.json",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     0.33,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_CH-BLUE.json",
+   "bones": 44,
+   "pieces": 16,
+   "springs": 20,
+   "anims": [
+    [
+     "idle",
+     1.6,
+     36
+    ],
+    [
+     "idle-special",
+     3.2,
+     39
+    ],
+    [
+     "win",
+     1.47,
+     39
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_CH-RED.json",
+   "bones": 54,
+   "pieces": 43,
+   "springs": 6,
+   "anims": [
+    [
+     "transition-eyes",
+     2,
+     32
+    ],
+    [
+     "idle",
+     2,
+     27
+    ],
+    [
+     "idle-special",
+     2,
+     31
+    ],
+    [
+     "transition",
+     1.4,
+     32
+    ],
+    [
+     "win",
+     2.13,
+     37
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_CH-YELLOW.json",
+   "bones": 29,
+   "pieces": 16,
+   "springs": 5,
+   "anims": [
+    [
+     "idle",
+     2.67,
+     15
+    ],
+    [
+     "idle-special",
+     2.33,
+     16
+    ],
+    [
+     "win",
+     1.67,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_FS.json",
+   "bones": 36,
+   "pieces": 26,
+   "springs": 5,
+   "anims": [
+    [
+     "intro",
+     0.33,
+     26
+    ],
+    [
+     "loop",
+     2.67,
+     24
+    ],
+    [
+     "outro",
+     0.33,
+     26
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_LOGO.json",
+   "bones": 15,
+   "pieces": 13,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     16,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_PRECOG.json",
+   "bones": 111,
+   "pieces": 115,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     2.83,
+     79
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_SYMBOLS.json",
+   "bones": 219,
+   "pieces": 158,
+   "springs": 26,
+   "anims": [
+    [
+     "idle",
+     1,
+     31
+    ],
+    [
+     "land",
+     0.67,
+     87
+    ],
+    [
+     "win",
+     1.33,
+     159
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_TRANSITION.json",
+   "bones": 2,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     0.87,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "images_spine_WIN.json",
+   "bones": 196,
+   "pieces": 105,
+   "springs": 31,
+   "anims": [
+    [
+     "1-big-intro",
+     0.67,
+     58
+    ],
+    [
+     "1-big-loop",
+     2,
+     50
+    ],
+    [
+     "2-mega-intro",
+     0.67,
+     64
+    ],
+    [
+     "2-mega-loop",
+     2,
+     44
+    ],
+    [
+     "3-epic-intro",
+     0.67,
+     48
+    ],
+    [
+     "3-epic-loop",
+     2,
+     29
+    ],
+    [
+     "4-max-intro",
+     1.33,
+     114
+    ],
+    [
+     "4-max-loop",
+     2,
+     104
+    ],
+    [
+     "5-total-intro",
+     0.67,
+     20
+    ],
+    [
+     "5-total-loop",
+     2,
+     10
+    ]
+   ]
+  }
+ ]
+}

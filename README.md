@@ -64,6 +64,7 @@ Keep each character in `work/<name>/`.
 | `tools/anim/examples/` | Working settings files from our first character |
 | `tools/rigby-templates/templates.py` | Move timing templates for Rigby2D scripts |
 | `library/mascot/` | Research notes: how studios animate, cartoon rules, face rigs, the mascot template |
+| `research/` | Dated studies of slot games, character movement, sound and maths. For Beanie Studio only: remove this folder before sharing the kit |
 | `brand/beanie-studio-intro/` | The "Beanie Studio Presents" intro: live web version and videos. For Beanie Studio projects only |
 | `library/style-rule.txt` | House style added to every image brief (flat 2D, no shading). Edit it to change the style |
 | `kit.json` | Where the tools find Rigby2D, the editor and the model. Relative to this folder |

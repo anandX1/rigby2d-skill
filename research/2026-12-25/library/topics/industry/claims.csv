@@ -1,0 +1,35 @@
+id,claim,number,source_ids,label,confidence,limits
+C01,UK lobby-visibility top 12: every title is 3+ years old,12/12 released 2023 or earlier; 9/12 by 2022; 6 are fishing,S04,SOURCE,low-medium,affiliate-run; placement not play; page undated; one country
+C02,"Crypto/sweeps top 25 by bets 2026: half are 3+ years old [CORRECTED 25 Dec 2026, partly: Report gives years for only 9 of the top 25 in what was read; 12 of 24 rests partly on affiliate dates I did not open.]",12 of 24 dated titles released 2023 or earlier; 8 by 2022; 7 by 2021 (Le Pharaoh undated),S01;S02;S09,MEASURED,medium,one audience; 4 dates from affiliate
+C03,Sequels/remakes dominate the 2026 top 25,15 of 25; 62.4% of top-25 bets,S01,MEASURED,medium,their definition; Betaro audience only
+C04,Newer version usually but not always beats its original,5 of 7 pairs higher (2.7x-35x); Big Bass 1000 0.99x; Dog House Megaways 1000 0.49x,S01,MEASURED,medium,"7 chosen pairs, 30 days"
+C05,Tumble games (pay-anywhere or cluster) in top 25,15 of 25,S01;S02,MEASURED,medium,win types from S02; Duck Hunters Happy Hour unknown
+C06,"Same studio, same era: survivors vs faded on tumble formats [CORRECTED 25 Dec 2026, partly: 5/17 v 1/34 and 8/17 v 26/34 match the csv. Cited listing page shows none of these fields.]",pay-anywhere/cluster 5/17 survivors vs 1/34 faded; fixed lines 8/17 vs 26/34,S02,MEASURED,medium-low,our own hand-picked list of 61 Pragmatic 2019-2021 titles; current crypto audience; promotion not controlled
+C07,"Survivors more often have a big grid and a buy button [CORRECTED 25 Dec 2026, partly: 9/17 v 6/34 and 13/17 v 13/34 match the csv; game pages not opened.]",6+ reels 9/17 vs 6/34; bonus buy 13/17 vs 13/34,S02,MEASURED,low,same sample; confounded with format and studio promotion
+C08,"Volatility label and max win do not separate survivors from faded [CORRECTED 25 Dec 2026, partly: Counts match, but 'high' mixes High, 4/5, 4.5/5, 5/5 and 13 titles have no volatility.]","high vol 7/17 vs 17/34; median max 5,000x vs 5,250x",S02,MEASURED,low,small sample; volatility unstated on some pages
+C09,Survivor groups are market-specific,UK-list titles near zero at crypto casinos (1-353 bets in 30 days for five of them); Big Bass crosses both,S02;S04,MEASURED,low,availability at crypto casinos not checked
+C10,"Launch spikes die fast [CORRECTED 25 Dec 2026, partly: 21/10/4% is for the 40 biggest launches (100,000+ bets), not the typical launch. 21 of 105 of 497 is right.]","typical launch 21% of best week at week 2, 10% at week 4, 4% at week 8; 21 of 105 top-100 entrants (of 497 launches) still top-100 after 8 weeks",S01,MEASURED,medium,crypto/sweeps only
+C11,US regulated overall leader holds for many months,Cash Eruption #1 seven consecutive months to Aug 2026,S08,SOURCE,medium,summary page only
+C12,Hit frequency in real crypto bets,"33.9% of spins pay anything; 1 in 4.5 pays 2x+; 1 in 114 100x; 1 in 2,550 1,000x",S01,MEASURED,medium,all slots pooled
+C13,UK session shape,15 min average; 124 spins per session; 4.4% of sessions over 1 h; 4.8M monthly active slot accounts; 25.1B spins in Q to Mar 2026,S10,MEASURED,high,operators changed session method
+C14,"Mobile share (Europe, all online gambling)",58% of revenue 2024,S22,SOURCE,medium,not slot-specific; no primary slot phone share found
+C15,New releases per month,"about 890 (10,716 in 12 months)",S31,SOURCE,low,one vendor registry
+C16,Pragmatic share of bets rose in 2026; Hacksaw and Nolimit fell,43.1% to 49.4%; 23.3 to 19.0; 10.4 to 8.0 (Mar-Oct),S01,MEASURED,medium,four casinos
+C17,"Hacksaw ships faster and earnings concentrate [CORRECTED 25 Dec 2026, not supported: 19 in-house + 26 partner games (12+15) are the THIRD QUARTER (Jul-Sep), not Jan-Sep. Top-10 52% (45%) is also Q3, search summary only.]",19 in-house + 26 partner games Jan-Sep 2026 (12+15 year before); top 10 games 52% of GGR (45%),S23,SOURCE,medium,company filing read via search summary
+C18,Studios build families on proven originals,"Playson, over two years of original's performance as the signal",S24,OPINION,low,company statement = marketing
+C19,Big Time Gaming: small studio won by a mechanic (Megaways) and licensing it,founded 2011; hit 2016; sold 2021 up to EUR450M,S26,SOURCE,low-medium,survivorship; not copyable as-is
+C20,Nolimit City had years of weak output before breakthrough,about 2013-2019 per co-founder,S27,OPINION,low,quote not re-verified
+C21,Two-person studio route,"8 live titles; ~61,000 bets, ~1,100 players in 30 days; keep/retire at day 90; players too few to tune maths",S28,SOURCE,low,"one studio, no revenue given, not a proven success"
+C22,Stake Engine payouts Dec 2025,"$4.2M to 116 teams (mean ~$36k, our division) on 458 games",S29,SOURCE,low,mean hides skew; second-hand
+C23,Failure case on Engine,"$150k and 1.5 years, about $6k earned",S29,SOURCE,low,one anonymous case
+C24,Slot build cost and time,3-9 months; USD 25k-200k; art+animation 30-40%,S30,OPINION,low,vendor marketing; no sound budget figure found
+C25,"GB: slot cycle at least 2.5s, fresh press, no autoplay/turbo/slam stop, no celebration at or below stake, no multi-game",rule,S11,SOURCE,high,"autoplay (RTS 8A, 2025-01-17) seen in search summary"
+C26,"GB: stake cap GBP5, GBP2 for ages 18-24; feature buy-ins removed [CORRECTED 25 Dec 2026, partly: GBP5 and GBP2 right. Buy-ins were withdrawn after a 2020 warning; the article names no formal ban. Say: 'withdrawn after a UKGC warning'.]",rule,S13;S12,SOURCE,high,"buy-in basis is RTS 14A warning, Jan 2020"
+C27,GB and Ontario ads: characters or cartoon art that appeal to children are not allowed,strong appeal (GB); likely to appeal to minors (ON),S14;S15,SOURCE,medium-high,applies to advertising; read current text before launch
+C28,"Ontario: 2.5s minimum, no autoplay; suppliers fined","CA$70,000 fine",S16,SOURCE,medium,
+C29,"Germany: 5s per spin, no autoplay, EUR1 default stake (higher tiers from Jul 2026)",rule,S17,SOURCE,low-medium,secondary only
+C30,Netherlands bans bonus buys; Brazil needs RTP 85%+,rule,S19;S18,SOURCE,low,not checked on regulator pages
+C31,"US sweepstakes market shrinking [CORRECTED 25 Dec 2026, partly: Sign-up stop on 11 Dec confirmed; full closure disputed; CA/NY pages gave 403.]",CA and NY bans; Stake.us closed sign-ups 2026-12-11,S20;S21,SOURCE,medium,
+C32,Donut Gaming is co-owned by streamer Trainwreckstv since 2026-05-10,creator advantage on all its games incl. later releases such as Ganja Snail,S32,SOURCE,high,size of the effect unknown
+C33,Claim that Trainwreckstv co-owns Valkyrie or that Waylanders Forge is a collaboration,not confirmed,S33,OPINION,low,fan account only; he did stream it heavily; 98% RTP is a separate advantage
+C34,Losses presented as wins and win sounds mislead players,design limit: no win effects at or below price,S34;S35,SOURCE,high,lab studies

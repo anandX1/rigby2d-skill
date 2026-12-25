@@ -1,0 +1,697 @@
+{
+ "id": "donut-gaming__ganja-snail",
+ "name": "Ganja Snail",
+ "studio": "donut-gaming",
+ "released": "2026-07-28",
+ "theme": "stoner snail, farm and greenhouse",
+ "tone": "adult weed joke, laid-back",
+ "premise": "A chilled snail grows a crop; squares on the board hold multipliers that keep doubling.",
+ "style": "flat cartoon, bold outlines",
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv named co-owner by the studio, 10 May 2026; Yassuo joined in an unspecified role",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://win.gg/donut-gaming-trainwreckstv-co-owner/"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Stake X trailer post 6 Aug; $1,000 challenge 28 Jul; max-win bounty 29 Aug 2026",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/Stake/status/2085259582126031211"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #8 by turnover the month before release (best ever before: #8)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 177747,
+  "players_all": 500057,
+  "bets": 89815099,
+  "turnover": 106135661,
+  "days_per_player_adj": 2.44,
+  "hold": 0.88,
+  "date": "2026-12-23",
+  "best_month": 206534,
+  "times_studio_middle": 7.0,
+  "left_two_months_after_best": 0.91,
+  "players_by_month": [
+   11194,
+   146030,
+   206534,
+   202640,
+   188812,
+   151851
+  ]
+ },
+ "board": {
+  "cols": 7,
+  "rows": 5,
+  "win_type": "clusters of 5 or more, winners fall away and refill",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 10000055,
+   "no_win": 0.892,
+   "above_price": 0.076
+  },
+  {
+   "name": "bonus_chance",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": "about 5 times the normal bonus chance",
+   "max_one_in": 3333338,
+   "no_win": 0.8599,
+   "above_price": 0.0474
+  },
+  {
+   "name": "bonus",
+   "price": 100,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": "Crop Bonus",
+   "max_one_in": 31250,
+   "no_win": 0.0,
+   "above_price": 0.2154
+  },
+  {
+   "name": "super",
+   "price": 300,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": "Strip (Super) Bonus",
+   "max_one_in": 10417,
+   "no_win": 0.0,
+   "above_price": 0.2768
+  },
+  {
+   "name": "random_bonus",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": "60% nothing, 30% Super, 10% Cheatcode",
+   "max_one_in": 2326,
+   "no_win": 0.5993,
+   "above_price": 0.1474
+  },
+  {
+   "name": "berserk_spin",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": "one spin with squares already at x16-x4,096",
+   "max_one_in": 1667,
+   "no_win": 0.7169,
+   "above_price": 0.1899
+  },
+  {
+   "name": "copium_spin",
+   "price": 2000,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": "1 in 26 pays the 50,000x top prize, else almost nothing",
+   "max_one_in": 26,
+   "no_win": 0.9613,
+   "above_price": 0.0387,
+   "label": "Max Spin"
+  }
+ ],
+ "paytable": [
+  {
+   "symbol": "10, J",
+   "tier": "low",
+   "pays": {
+    "5": 0.2,
+    "15+": 20
+   }
+  },
+  {
+   "symbol": "Q, K",
+   "tier": "low",
+   "pays": {
+    "5": 0.25,
+    "15+": 25
+   }
+  },
+  {
+   "symbol": "A",
+   "tier": "low",
+   "pays": {
+    "5": 0.3,
+    "15+": 30
+   }
+  },
+  {
+   "symbol": "cookie",
+   "tier": "high",
+   "pays": {
+    "5": 0.4,
+    "15+": 40
+   }
+  },
+  {
+   "symbol": "baggie",
+   "tier": "high",
+   "pays": {
+    "5": 0.5,
+    "15+": 60
+   }
+  },
+  {
+   "symbol": "scale",
+   "tier": "high",
+   "pays": {
+    "5": 0.75,
+    "15+": 100
+   }
+  },
+  {
+   "symbol": "peace sign",
+   "tier": "high",
+   "pays": {
+    "5": 1,
+    "15+": 150
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "name": "10 J Q K A",
+   "tier": "low",
+   "picture": "candy-coloured card letters",
+   "frame": null,
+   "idle": 0.67,
+   "land": null,
+   "win": 0.67
+  },
+  {
+   "name": "cookie",
+   "tier": "high",
+   "picture": "cookie",
+   "frame": null,
+   "idle": 0.67,
+   "land": null,
+   "win": 0.67
+  },
+  {
+   "name": "baggie",
+   "tier": "high",
+   "picture": "purple baggie",
+   "frame": null,
+   "idle": 0.67,
+   "land": null,
+   "win": 0.67
+  },
+  {
+   "name": "scale",
+   "tier": "high",
+   "picture": "weighing scale",
+   "frame": null,
+   "idle": 0.67,
+   "land": null,
+   "win": 0.67
+  },
+  {
+   "name": "peace sign",
+   "tier": "high",
+   "picture": "peace sign, top symbol",
+   "frame": null,
+   "idle": 0.67,
+   "land": null,
+   "win": 0.67
+  },
+  {
+   "name": "Lighter",
+   "tier": "special",
+   "picture": "lighter",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "Grinder",
+   "tier": "special",
+   "picture": "herb grinder, also a golden one",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "Bong",
+   "tier": "special",
+   "picture": "bong with four levels, the last holds MAX",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "scatter",
+   "tier": "special",
+   "picture": "bonus sign",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 1.67
+  }
+ ],
+ "specials": [
+  {
+   "name": "Squares with multipliers",
+   "rule": "Each square can hold x1 up to x4,096. A cluster adds up the numbers it covers and pays cluster value times that sum."
+  },
+  {
+   "name": "Lighter",
+   "rule": "Doubles the 8 squares around it."
+  },
+  {
+   "name": "Grinder",
+   "rule": "Picks one symbol type and doubles every square under it. The golden one does all types."
+  },
+  {
+   "name": "Bong",
+   "rule": "Fills its column with multipliers: level 1 x2-4, level 2 x8-16, level 3 x32-64, level 4 can drop the MAX square."
+  },
+  {
+   "name": "Order",
+   "rule": "Clusters first, then Bongs, Grinders and Lighters."
+  }
+ ],
+ "act": {
+  "one_sentence": "Squares under your wins keep doubling, so the board itself heats up.",
+  "trigger": "a win, a Lighter, a Grinder or a Bong",
+  "changes": "the number painted on the squares",
+  "number": "the multiplier on each square",
+  "cap": "x4,096 a square, or a MAX square"
+ },
+ "bonuses": [
+  {
+   "name": "Crop Bonus",
+   "trigger": "3 scatters, or 100x",
+   "spins": "3 lives",
+   "rule": "Every new leaf sticks and resets the lives to 3. Leaves are worth 0.2-3x (green), 5-20x (yellow) or 50-500x (red).",
+   "retrigger": "a new leaf resets the lives"
+  },
+  {
+   "name": "Strip (Super) Bonus",
+   "trigger": "4 scatters, or 300x",
+   "spins": "10",
+   "rule": "Square multipliers stay for the whole bonus.",
+   "retrigger": null
+  },
+  {
+   "name": "Cheatcode Bonus",
+   "trigger": "3 secret scatters, Bonus Chance or Random Bonus; not sold",
+   "spins": "10",
+   "rule": "Sticky squares and seven Bongs on the first spin.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.892,
+  "below_price": 0.032,
+  "above_price": 0.076,
+  "median_win": null,
+  "odds": {
+   "2": 0.05655,
+   "5": 0.01645,
+   "10": 0.01457,
+   "50": 0.00391,
+   "100": 0.001338,
+   "1000": 1.99e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 96.7,
+  "bonus_median": 40,
+  "sd": 27.4,
+  "median_win_band": [
+   2,
+   5
+  ],
+  "bonus_median_band": [
+   25,
+   50
+  ],
+  "bonus_measured_on": "bonus at 100x",
+  "bonus_median_note": "about 40x for the 100x bonus; the exact table only gives the 25-50x range"
+ },
+ "wins": [
+  {
+   "tier": "win 1",
+   "from_x": null,
+   "seconds": 4.5,
+   "beats": "story part 1: the van"
+  },
+  {
+   "tier": "win 2",
+   "from_x": null,
+   "seconds": 4.33,
+   "beats": "story part 2: the chase"
+  },
+  {
+   "tier": "win 3",
+   "from_x": null,
+   "seconds": 3.5,
+   "beats": "story part 3: the chase grows"
+  },
+  {
+   "tier": "win 4",
+   "from_x": null,
+   "seconds": 6.33,
+   "beats": "story part 4: the money, then a loop"
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": "1.5-2 s for a losing spin",
+  "small_win": null,
+  "big_win": 4.5,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "whole snail with a striped shell, sits still",
+  "pieces": 55,
+  "bones": 58,
+  "meshes": null,
+  "springs": 7,
+  "animations": [
+   {
+    "name": "activate",
+    "seconds": 7.97,
+    "trigger": "a feature starts"
+   },
+   {
+    "name": "activate2",
+    "seconds": 7.63,
+    "trigger": "a second kind of feature"
+   },
+   {
+    "name": "appear",
+    "seconds": 0.83,
+    "trigger": "room change"
+   },
+   {
+    "name": "bait",
+    "seconds": 2.67,
+    "trigger": "two scatters are down"
+   },
+   {
+    "name": "bong",
+    "seconds": 4,
+    "trigger": "a Bong plays"
+   },
+   {
+    "name": "disappear",
+    "seconds": 1.17,
+    "trigger": "room change"
+   },
+   {
+    "name": "idle",
+    "seconds": 8,
+    "trigger": "waiting"
+   }
+  ],
+  "expressions": [
+   "happy",
+   "open mouth",
+   "sad",
+   "smoking"
+  ],
+  "slots": 55,
+  "visible_pieces": 26
+ },
+ "effects": [
+  {
+   "event": "change of room",
+   "type": "leaves wipe across the screen",
+   "seconds": 1,
+   "camera": null
+  },
+  {
+   "event": "big win",
+   "type": "full-screen cartoon with speed lines",
+   "seconds": 4,
+   "camera": "whole new picture"
+  },
+  {
+   "event": "bonus title",
+   "type": "letters arrive one by one, then a preview of the square colours",
+   "seconds": null,
+   "camera": null
+  }
+ ],
+ "sound": {
+  "files": 50,
+  "total_mb": 3.9,
+  "music": [
+   {
+    "role": "calm base loop",
+    "seconds": 55,
+    "bpm": null,
+    "lufs": -17
+   },
+   {
+    "role": "hot layer, twice as fast",
+    "seconds": null,
+    "bpm": null,
+    "lufs": -11.7
+   }
+  ],
+  "effects": [
+   {
+    "role": "small everyday sounds",
+    "seconds": null,
+    "lufs": "-22 to -28"
+   },
+   {
+    "role": "big-win hits",
+    "seconds": "7-9",
+    "lufs": "-7 to -8.5"
+   }
+  ],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": "bottom right, about 49% of the screen height",
+  "colours": [
+   "green x2",
+   "teal and yellow x4-8",
+   "olive x16",
+   "orange and red x512-1,024",
+   "purple MAX"
+  ]
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "ganja-teardown",
+   "what": "Our maths and rules teardown",
+   "path": "docs/research/new-slot/02-ganja-snail-teardown.md",
+   "date": "2026-12-08",
+   "label": "MEASURED",
+   "fields": [
+    "paytable",
+    "board",
+    "specials",
+    "bonuses",
+    "timing",
+    "maths.bonus_median"
+   ]
+  },
+  {
+   "id": "ganja-look",
+   "what": "Our presentation teardown",
+   "path": "docs/research/new-slot/03-presentation-teardown.md",
+   "date": "2026-12-08",
+   "label": "MEASURED",
+   "fields": [
+    "symbols",
+    "wins",
+    "effects",
+    "screen",
+    "sound"
+   ]
+  },
+  {
+   "id": "spine-study",
+   "what": "Our Spine, lazy-mascot and pose studies",
+   "path": "studio/library/mascot/SPINE-STUDY.md",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "mascot"
+   ]
+  },
+  {
+   "id": "sound",
+   "what": "Our loudness and file measurements",
+   "path": "studio/library/sound/SLOT-SOUND-RESEARCH.md",
+   "date": "2026-12-24",
+   "label": "MEASURED",
+   "fields": [
+    "sound"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "How often the bonus comes by itself is not measured; our earlier estimate says rarer than 1 in 375.",
+  "From how many times the bet each win scene starts is not known.",
+  "Music speed (bpm) and whether the music dips under wins are not measured.",
+  "Board share of the screen not measured in our files.",
+  "Loading time not measured.",
+  "Mascot mesh count not measured. 26 pieces are visible of 55 slots.",
+  "Mascot mesh count not measured."
+ ],
+ "set": "older ten",
+ "look_tags": {
+  "look": "flat cartoon",
+  "big_face": "yes",
+  "cast": "one character",
+  "dominant_colour": "green",
+  "main_mechanic": "squares"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; campaign; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

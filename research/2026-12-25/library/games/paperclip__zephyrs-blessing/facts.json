@@ -1,0 +1,293 @@
+{
+ "id": "paperclip__zephyrs-blessing",
+ "name": "Zephyrs Blessing",
+ "studio": "paperclip",
+ "released": "2026-08-31",
+ "theme": "wind god",
+ "tone": null,
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Listed under \"Easygo Games\" (Easygo runs Stake); ownership share not published",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Weekly raffles (own Engine profile)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/publishers/paperclip?range=30d"
+  },
+  {
+   "type": "unusual pattern",
+   "status": "MEASURED",
+   "detail": "one day = 26% of 30-day turnover",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #2 by turnover the month before release (best ever before: #1)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 2473,
+  "players_all": 45432,
+  "bets": 328203,
+  "turnover": 575617,
+  "days_per_player_adj": 1.04,
+  "hold": 0.78,
+  "date": "2026-12-23",
+  "best_month": 39396,
+  "players_by_month": [
+   4469,
+   39396,
+   3612,
+   2717,
+   1873
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 2000000,
+   "above_price": 0.063
+  },
+  {
+   "name": "Ante bet",
+   "price": 3.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 896000,
+   "above_price": 0.053
+  },
+  {
+   "name": "Superante",
+   "price": 6.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 300000,
+   "above_price": 0.037
+  },
+  {
+   "name": "Special",
+   "price": 250.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 4000,
+   "above_price": 0.19
+  },
+  {
+   "name": "Specialx",
+   "price": 1000.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 1500,
+   "above_price": 0.271
+  },
+  {
+   "name": "Bonus buy",
+   "price": 100.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 10000,
+   "above_price": 0.28
+  },
+  {
+   "name": "Super bonus",
+   "price": 300.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 6000,
+   "above_price": 0.303
+  },
+  {
+   "name": "Mystery",
+   "price": 300.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 3333,
+   "above_price": 0.265
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.805,
+  "below_price": 0.132,
+  "above_price": 0.063,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 28.6
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "No official text or study saved: board, symbols and act are unknown. The why-report mentions randomly lit tiles."
+ ],
+ "set": "sibling",
+ "notes": "Weaker game from the same studio as paperclip__midas-squares; kept for comparison.",
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

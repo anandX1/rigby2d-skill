@@ -1,0 +1,443 @@
+{
+ "id": "donut-gaming__rack-city-baddies",
+ "name": "Rack City Baddies",
+ "studio": "donut-gaming",
+ "released": "2026-10-03",
+ "theme": "city nightlife, money and jewellery",
+ "tone": "adult, flashy",
+ "premise": "A rich woman runs the city; her wilds carry numbers and stay.",
+ "style": "3D or photo-like people",
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv named co-owner by the studio, 10 May 2026; Yassuo joined in an unspecified role",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://win.gg/donut-gaming-trainwreckstv-co-owner/"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Studio runs weekly community challenges (own Engine profile)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/publishers/donut-gaming?range=30d"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #3 by turnover the month before release (best ever before: #3); sequel to Rack City Riches",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 16351,
+  "players_all": 84482,
+  "bets": 4087660,
+  "turnover": 5208617,
+  "days_per_player_adj": 1.3,
+  "hold": 0.69,
+  "date": "2026-12-23",
+  "best_month": 66739,
+  "times_studio_middle": 3.2,
+  "left_two_months_after_best": 0.19,
+  "players_by_month": [
+   66739,
+   21656,
+   12813
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 4,
+  "win_type": "lines, left to right",
+  "lines": 10
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 20299906,
+   "no_win": 0.912,
+   "above_price": 0.0239
+  },
+  {
+   "name": "bonus_chance",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": "more chance of a bonus",
+   "max_one_in": 5357138,
+   "no_win": 0.9333,
+   "above_price": 0.0491
+  },
+  {
+   "name": "bonus",
+   "price": 100,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": "Bonus",
+   "max_one_in": 15625,
+   "no_win": 0.0,
+   "above_price": 0.3157
+  },
+  {
+   "name": "super",
+   "price": 300,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": "Super Bonus",
+   "max_one_in": 5208,
+   "no_win": 0.0,
+   "above_price": 0.2805
+  },
+  {
+   "name": "god_spin",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 833,
+   "no_win": 0.7163,
+   "above_price": 0.1498
+  },
+  {
+   "name": "random_bonus",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 33775,
+   "no_win": 0.58,
+   "above_price": 0.1345
+  },
+  {
+   "name": "classic_box",
+   "price": 150,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 27636,
+   "no_win": 0.0,
+   "above_price": 0.279
+  },
+  {
+   "name": "super_box",
+   "price": 350,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 1168,
+   "no_win": 0.0,
+   "above_price": 0.2543
+  },
+  {
+   "name": "cheatcode_box",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 571,
+   "no_win": 0.84,
+   "above_price": 0.16
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "Baddie",
+   "tier": "high",
+   "picture": "the woman of the game",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "gold handgun",
+   "tier": "high",
+   "picture": "gold handgun",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "diamond chain",
+   "tier": "high",
+   "picture": "chain",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "rack pouch",
+   "tier": "high",
+   "picture": "pouch of money",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "whiskey tumbler",
+   "tier": "high",
+   "picture": "glass of whiskey",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "Wild",
+   "tier": "special",
+   "picture": "wild with a number",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "scatter",
+   "tier": "special",
+   "picture": "bonus sign",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  }
+ ],
+ "specials": [
+  {
+   "name": "Number wilds",
+   "rule": "Every wild has its own multiplier; on one line they add up."
+  },
+  {
+   "name": "Wild Extend",
+   "rule": "Four wilds that fill a reel join into one tall wild with their total."
+  }
+ ],
+ "act": {
+  "one_sentence": "Four wilds on one reel melt into one tall wild with their total.",
+  "trigger": "wilds fill a reel",
+  "changes": "the reel becomes one wild",
+  "number": "the sum of the four multipliers",
+  "cap": "25,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Bonus",
+   "trigger": "3 scatters, or 100x",
+   "spins": "10",
+   "rule": "Wilds and tall wilds stay.",
+   "retrigger": null
+  },
+  {
+   "name": "Super Bonus",
+   "trigger": "4 scatters, or 300x",
+   "spins": "10",
+   "rule": "They also move before every spin.",
+   "retrigger": null
+  },
+  {
+   "name": "Cheatcode Bonus",
+   "trigger": "3 secret scatters",
+   "spins": null,
+   "rule": "Rare and strongest; details not saved.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.912,
+  "below_price": 0.0641,
+  "above_price": 0.0239,
+  "median_win": null,
+  "odds": {
+   "2": 0.02267,
+   "5": 0.01259,
+   "10": 0.00853,
+   "50": 0.00407,
+   "100": 0.002792,
+   "1000": 1.35e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 96.7,
+  "bonus_median": null,
+  "sd": 16.7,
+  "median_win_band": [
+   0.25,
+   0.5
+  ],
+  "bonus_median_band": [
+   25,
+   50
+  ],
+  "bonus_measured_on": "bonus at 100x"
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Low symbols and pay table not saved.",
+  "Range of the wild numbers not saved.",
+  "What the boxes and the God Spin promise is not saved exactly.",
+  "No study of motion, sound or timing yet. Another agent is collecting its files.",
+  "Mascot: tags say one character; where she stands is not measured."
+ ],
+ "set": "older ten",
+ "look_tags": {
+  "look": "3D/photoreal",
+  "big_face": "yes",
+  "cast": "one character",
+  "dominant_colour": "purple",
+  "main_mechanic": "reels"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

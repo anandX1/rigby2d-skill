@@ -1,0 +1,8 @@
+id,claim,number,source_ids,label,confidence,limits
+MSC1,"Lazy Vampire has 157 bones, 56 pieces and 44 springs but only two moves: a 13 second idle and a 4 second win.",13.1 s and 4.1 s,MS2,MEASURED,high,One game.
+MSC2,A lazy mascot plays one idle story of 8 to 15 seconds and a win of 4 to 6 seconds.,8-15 s and 4-6 s,MS2,MEASURED,high,Three mascots measured from their files.
+MSC3,Top mascots keep one face nearly all the time; only lids and mouth move a little.,,MS2,MEASURED,medium,Looked at frame by frame in four games.
+MSC4,"A top mascot is almost never still, while our older one was still 53% of the time.",0-3% against 53%,MS1,MEASURED,high,Two top mascots and one of ours.
+MSC5,"A strong character is one drawing cut into 28 to 190 parts; only eyes, mouth, hand or prop are swapped.",28-190 parts,MS1,MEASURED,high,First round of the study.
+MSC6,Few pieces with a strong pose beat many pieces with a weak one.,8-68 pieces,MS1,OPINION,medium,"Second round, eight games."
+MSC7,Seven of eight mascots stand on the right and none looks away from the board.,7 of 8,MS3,MEASURED,medium,Eight games.

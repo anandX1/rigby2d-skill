@@ -1,0 +1,81 @@
+id,title,author,year,url,type,access_date,quality,sample_size,supports
+S01,"Local measure: symbol clip lengths and moving bones (durations.csv, tiers.txt)",our study,2026,"local: raw/topics/craft/durations.py, tiers.py",measurement,2026-12-25,B,"1,332 symbol clips, 46 games","length and size of symbol idle, landing, win; which tiers own which clip"
+S02,Local measure: win screen in / loop / out clips,our study,2026,local: raw/topics/craft/winscreens.py,measurement,2026-12-25,B,15 games,win screen lengths and how tiers grow
+S03,"Local measure: key spacing, easing, scale range",our study,2026,local: raw/topics/craft/curves2.txt,measurement,2026-12-25,B,20 games; 111 landing and 290 win clips with scale,"easing share, squash and stretch limits, peak time"
+S04,"Local measure: our own live rigs, same method",our study,2026,local: raw/topics/craft/ours.txt,measurement,2026-12-25,B,"Bun, Chuckles, GULLET rigs",where our rigs differ from the field
+S05,Slot sound research (our earlier file),our study,2026,local: studio/library/sound/SLOT-SOUND-RESEARCH.md,measurement,2026-12-25,B,10 live games,"levels between everyday and big sounds, sizes, song lengths"
+S06,Dark comedy act study (our earlier file),our study,2026,local: docs/research/dark-comedy/4-ACTS.md,measurement,2026-12-25,B,games listed in the file,"move counts, contact times, live sound delay of ours"
+S10,Creating symbol animations in Spine for slot games,Gamix Labs,n.d.,https://gamixlabs.com/blog/creating-symbol-animations-in-spine-for-slot-games,vendor breakdown with real asset numbers,2026-12-25,B,one game,"clip lengths, bones, atlas, common mistakes"
+S11,The evolution of 2D animation in slot games,Gamix Labs,n.d.,https://gamixlabs.com/blog/the-evolution-of-2d-animation-in-slot-games-modern-techniques-production-insights,vendor article,2026-12-25,C,,roles and planning order
+S12,Slot game art production timeline,Gamix Labs,n.d.,https://gamixlabs.com/blog/slot-game-art-production-timeline-from-brief-to-delivery,vendor article,2026-12-25,C,,"ten stages, causes of delay"
+S13,Game art outsourcing for iGaming,Whimsy Games,n.d.,https://igaming.whimsygames.co/blog/game-art-outsourcing-for-igaming-2d-3d-and-animation-services/,vendor article,2026-12-25,C,,"weeks per stage, animation share of hours"
+S14,Slot assets and production articles,Game-Ace,n.d.,https://game-ace.com/?p=1063,vendor article,2026-12-25,C,,weeks per game; one month case (part seen as search extract only)
+S15,Koala Games: inside the making of slots,"G3 Newswire, C. Steindlberger",2026,https://g3newswire.com/koala-games-inside-the-making-of-slots/,art director interview,2026-12-25,B,one studio,"whole-screen rough first, review loop, AI with repaint"
+S16,Bringing game characters to life together,"Amusnet, R. Dinchev",2025,https://careers-amusnet.com/news/Bringing-Game-Characters-to-Life-Together,lead animator interview,2026-12-25,B,one studio,animator joins at concept
+S17,Slot machine design guide,Dribbble,2026,https://dribbble.com/resources/guides/slot-machine-design,guide,2026-12-25,C,,"state list, test one symbol first"
+S18,Spine common requirements,Spinorium,n.d.,https://spinorium-docs.pages.dev/animations/spine-animation/common-requirements,studio technical standard,2026-12-25,A,one slot engine,"file sizes, splitting effects, matching poses, no physics"
+S19,Slot animator job advert,Usobi,n.d.,https://www.careers-page.com/usobi/job/5W7RR7Y5,job advert,2026-12-25,B,one advert,what studios ask for
+S20,Other slot animator and sound adverts (search extracts),"Upwork, Djinni, Formula Spin, others",n.d.,https://djinni.co,"job adverts, extracts only",2026-12-25,C,about 6 adverts,"state names, test task, portfolio"
+S21,"Paul David, senior animator",iGamity,n.d.,https://igamity.com/talks/paul-david,professional interview,2026-12-25,B,one person,"landing only on specials, tier order, last 10%"
+S22,"Georgi Zagorchev, Backseat Gaming",iGamity,n.d.,https://igamity.com/talks/georgi-zagorchev,professional interview,2026-12-25,B,one person,"scatter must outweigh background, optimisation"
+S23,"Nebojsa Djordjevic, Betsoft animation director",iGamity,n.d.,https://igamity.com/talks/nebojsa-djordjevic,professional interview,2026-12-25,B,one person,"pause before impact, fatigue, core mechanic first"
+S24,"Tamal Chakroborty, ARRISE / Pragmatic",iGamity,n.d.,https://igamity.com/talks/tamal-chakroborty,professional interview,2026-12-25,B,one person,"act it out, key poses, silhouettes"
+S25,"Rahul Jain, animator",iGamity,n.d.,https://igamity.com/talks/rahul-jain,professional interview,2026-12-25,B,one person,"what is often missed, avoid image sequences"
+S26,"Vladimir Tandi, Betsoft art director",iGamity,n.d.,https://igamity.com/talks/vladimir-tandi,professional interview,2026-12-25,B,"one person, 300+ slots","top icons first, real device size"
+S27,"Zsolt Ruzsinszki, artist",iGamity,n.d.,https://igamity.com/talks/zsolt-ruzsinszki,professional interview,2026-12-25,B,one person,"shape, value, colour, detail; AI limits"
+S28,"Tetiana Khrypun, art director",iGamity,n.d.,https://igamity.com/talks/tetiana-khrypun,professional interview,2026-12-25,B,one person,"screen as stage, overload, mixed styles, AI risk"
+S29,"Maria-Desislava Kasabova, GameArt art director",iGamity,n.d.,https://igamity.com/talks/maria-desislava-kasabova,professional interview,2026-12-25,B,one person,restraint
+S30,"Isidore Koliavras, ELA Games art director",iGamity,n.d.,https://igamity.com/talks/isidore-g-koliavras,professional interview,2026-12-25,B,one person,"spacing, light on symbols, paint over AI"
+S31,"Baj Singh, Play'n GO",iGamity,n.d.,https://igamity.com/talks/baj-singh,professional interview,2026-12-25,B,one person,decisions at rough stage
+S32,"Eduardo Saito, artist",iGamity,n.d.,https://igamity.com/talks/eduardo-saito,professional interview,2026-12-25,B,one person,AI sameness
+S33,"Yanislav Tsolov, Backseat Gaming sound",iGamity,n.d.,https://igamity.com/talks/yanislav-tsolov,professional interview,2026-12-25,B,one person,"sound layers, 15-minute test, tempo"
+S34,"Stellita Loukas, iGaming Audio",iGamity,n.d.,https://igamity.com/talks/stellita-loukas,professional interview (two parts),2026-12-25,B,"one person, 250+ slots","count of effects, order of work, silence, no loss celebration"
+S35,"Aleksandar Teodorovic, Kendoo",iGamity,n.d.,https://igamity.com/talks/aleksandar-teodorovic,professional interview,2026-12-25,B,one person,long playtests
+S36,The art of slots (talk),"Matt Butler, Evolution / NetEnt",2022,https://gitnation.com/contents/the-art-of-slots,conference talk,2026-12-25,B,one art director,"bouncy, reacting characters, no over-celebration"
+S37,"Naga Suman Narisetty, animator",iGamity,n.d.,https://igamity.com/talks/naga-suman-narisetty,professional interview,2026-12-25,B,one person,multi-stage symbols without image sequences
+S40,Silverback Gaming: the sound experience,CasinoBeats,2024,https://casinobeats.com/2024/12/23/silverback-gaming-sound-experience/,studio interview,2026-12-25,B,one studio,"10 to 20 snippets per effect, idle fade, restraint"
+S41,Slot machines episode,Twenty Thousand Hertz,n.d.,https://www.20k.org/episodes/slotmachines,podcast with slot sound designers,2026-12-25,B,two designers,"do not annoy, small speakers, tempo"
+S42,Nolimit City music day interview,Nolimit City,2023,https://d30fs6k224lpag.cloudfront.net/news/nolimit-music-day-interview-2023.html,studio interview,2026-12-25,B,one studio,"comic sounds hidden, constant against rare"
+S43,Audio spotlight,Push Gaming,n.d.,https://www.pushgaming.com/blog/q-audio-spotlight-senior-audio-designer-greg-dugan-lead-composer-alex-dopierala.html,studio interview,2026-12-25,B,one studio,effects tuned to the music
+S44,Peggle 2: storytelling through adaptive music,"Audio Guild, G. Whitmore",n.d.,https://www.audiogang.org/peggle-2-storytelling-through-adaptive-music/,audio director write-up,2026-12-25,A,one game,"rising notes, phrase changes, stems"
+S45,Funny sound without getting toony; toon crash course,Boom Box Post,2021-22,https://boombox-post.squarespace.com/blog/2022/2/16/how-to-design-a-funny-sound-effect-without-getting-toony,working TV sound studio,2026-12-25,A,one studio,"single clean source, gaps, payoff last"
+S46,Mastering a game with Wwise (search extract),Audiokinetic,n.d.,https://audiokinetic.com/en/mastering-a-game-with-wwise-part1,"audio tool maker, page blocked (403)",2026-12-25,B,,"mobile -18 LUFS, peak -1 dBTP"
+S47,Loudness on popular phones (search extract),Audiokinetic / Tencent,n.d.,https://www.audiokinetic.com/en/blog/loudness-and-frequency-response-on-popular-smart-phones,"audio director article, page blocked (403)",2026-12-25,B,,mobile -16 LKFS
+S48,Audio for web games,MDN,n.d.,https://developer.mozilla.org/en-US/docs/Games/Techniques/Audio_for_Web_Games,browser documentation,2026-12-25,A,,"preload, unlock, buffers, sprites"
+S49,Web Audio performance notes,Paul Adenot (Firefox audio engineer),n.d.,https://padenot.github.io/web-audio-perf/,engineer notes,2026-12-25,A,,"memory per buffer, delay by platform, dear nodes"
+S50,ITU-R BT.1359-1 sound and picture timing (search extract),ITU,1998,https://www.itu.int/dms_pubrec/itu-r/rec/bt/R-REC-BT.1359-1-199811-I!!PDF-E.pdf,international standard,2026-12-25,A,,people notice sound 45 ms early or 125 ms late
+S51,Music in gamblers' ears,University of Waterloo,n.d.,https://uwaterloo.ca/news/news/music-gamblers-ears,university study news,2026-12-25,A,96 gamblers,sound makes players overrate wins
+S52,RTS 14 responsible product design,UK Gambling Commission,2025,https://www.gamblingcommission.gov.uk/manual/guidance-to-licensing-authorities/rts-14-responsible-product-design,regulator,2026-12-25,A,,no celebration at or below stake; 2.5 s slot cycle
+S53,MADLORD interview,LCB,n.d.,https://lcb.org/news/interviews/lcb-exclusive-interview-madlord-sound-from-beyond,slot audio studio interview,2026-12-25,B,one studio,"3 to 4 weeks per game, loop lengths, win sound must fit theme"
+S54,Slot audio package,Fusehive,n.d.,https://www.fusehive.com/p/slot-machine-jackpot-audio-professional-custom-slots-music-and-sound-effects/,vendor price page,2026-12-25,B,one package,what a small slot sound pack holds and costs
+S55,Production rules behind casino game music,Side-Line,2026,https://www.side-line.com/production-rules-casino-game-music-sound-effects/,magazine article with casino links,2026-12-25,C,,"three-part win cue, short tails, centre the key sounds"
+S60,Timing in effects,VFX Apprentice,2025,https://www.vfxapprentice.com/blog/the-soul-of-effects-what-is-timing-in-vfx,effects school,2026-12-25,A,,"anticipation, climax, dissipation"
+S61,Ten League of Legends effects tips,VFX Apprentice,n.d.,https://www.vfxapprentice.com/blog/10-league-of-legends-vfx-design-tips,effects school on Riot guide,2026-12-25,A,,"peak in first quarter, value, few layers"
+S62,What are flipbooks in games,VFX Apprentice,n.d.,https://www.vfxapprentice.com/blog/what-are-flipbooks-in-games,effects school,2026-12-25,A,,"16 frames, 512 or 1024 px"
+S63,Flipbooks,VFX doc,n.d.,https://vfxdoc.readthedocs.io/en/latest/textures/flipbooks/,reference,2026-12-25,B,,sheet sizes
+S64,VFX optimisation in midcore games,PocketGamer.biz,n.d.,https://www.pocketgamer.biz/vfx-optimisation-in-midcore-games-commonly-overlooked-techniques-and-advanced-methods/,studio article,2026-12-25,B,one studio,"particles cut from 30 to 2 by baking, pixel cost"
+S65,Thoughts on hitstop (translation),"M. Sakurai, Source Gaming",2015,https://sourcegaming.info/2015/11/11/thoughts-on-hitstop-sakurais-famitsu-column-vol-490-1/,"game director column, fan translation",2026-12-25,A,,freeze grows with force and has a cap
+S66,Melee attacks,Slynyrd,2018,https://www.slynyrd.com/blog/2018/9/8/pixelblog-9-melee-attacks,working artist tutorial,2026-12-25,B,,"one smear frame, use freeze sparingly"
+S67,Hearthstone effects: how big a card feels,Blizzard,2017,https://hearthstone.blizzard.com/en-us/news/22552047,studio article,2026-12-25,A,one studio,effect size follows importance
+S68,What features influence impact feel,"Lin, Duan, Wen, Cai",2022,https://arxiv.org/pdf/2208.06155,research paper,2026-12-25,B,"5,000 comments; top 8 and last 8 games","freeze, matching sound and camera separate good from weak hits"
+S69,Effects of juiciness in an action RPG (as cited in S68),D. Kao,2020,https://doi.org/10.1016/j.entcom.2020.100359,"research paper, second hand",2026-12-25,B,"3,018 players",no effects and extreme effects both lower enjoyment
+S92,Hitlag (search extract),SmashWiki and fighting-game community pages,n.d.,https://www.ssbwiki.com/Hitlag,"fan wiki, extract only",2026-12-25,C,,freeze frame counts
+S70,Three flashes or below threshold,W3C,n.d.,https://www.w3.org/WAI/WCAG22/Understanding/three-flashes-or-below-threshold.html,standard,2026-12-25,A,,flash limit
+S71,Spine metrics,Esoteric Software,n.d.,http://en.esotericsoftware.com/spine-metrics,tool documentation,2026-12-25,A,,"bone, vertex, clipping cost"
+S72,PixiJS performance tips,PixiJS,n.d.,https://pixijs.com/8.x/guides/concepts/performance-tips,tool documentation,2026-12-25,A,,"batches, masks, text, old phones"
+S73,Spine physics constraints,Esoteric Software,n.d.,https://esotericsoftware.com/spine-physics-constraints,tool documentation,2026-12-25,A,,physics rate and tuning
+S80,How to cut your assets for animation,Esoteric Software,n.d.,https://en.esotericsoftware.com/blog/How-to-cut-your-assets-for-animation,tool maker blog,2026-12-25,A,,cutting rules
+S81,"The art of Feeding Time, part 4","Incubator Games, Game Developer",n.d.,https://gamedeveloper.com/art/the-art-of-feeding-time-part-4,small team post,2026-12-25,B,one tiny team,"one angle, warp to a sketch, extreme poses"
+S82,Flash puppets diary,Game Developer,n.d.,https://gamedeveloper.com/art/new-school-blues-dev-diary-7-flash-puppets,developer diary,2026-12-25,B,one game,outline breaks at joints
+S83,2D animation the Klei way (talk),"Klei, GDC",2017,https://gamedeveloper.com/art/video-doing-2d-game-animation-the-klei-way,"conference talk, summary read",2026-12-25,B,one studio,draw new parts when a pose needs it
+S84,Common 2D character animation mistakes,School of Motion,n.d.,https://www.schoolofmotion.com/blog/new-to-2d-character-animation-here-are-the-most-common-mistakes-and-how-to-avoid-them,animation school,2026-12-25,A,,"stiff, floating, linear, all at once"
+S85,12 principles in video games,Game Developer,n.d.,https://www.gamedeveloper.com/production/the-12-principles-of-animation-in-video-games,teaching article,2026-12-25,B,,"wind-up, holds"
+S86,Breathing life into idle animations,AnimSchool,2024,https://blog.animschool.edu/2024/06/14/breathing-life-into-idle-animations,animation school,2026-12-25,A,,"hips first, changes over 3 to 6 loops"
+S87,How to design an animated hero,Creative Bloq,n.d.,https://www.creativebloq.com/how-to/how-to-design-an-animated-hero,teaching article,2026-12-25,B,,blink rules
+S88,Facial animation 101 (search extract),Animation Mentor,n.d.,https://www.animationmentor.com/blog/facial-animation-101/,"animation school, page blocked (403)",2026-12-25,B,,brows start an expression
+S89,Character animation episode,Riot Games,n.d.,https://www.riotgames.com/en/artedu/character-animation,studio teaching,2026-12-25,A,,poses first
+S90,Spine forum threads on idles and rates (search extracts),Esoteric forum,n.d.,https://esotericsoftware.com/forum/d/22571-rates,forum,2026-12-25,C,a few posts,"hours per animation, hips figure of eight"
+S91,Spine Spotlight: Juliano Castro,Esoteric Software,n.d.,https://esotericsoftware.com/blog/Spine-Spotlight-Juliano-Castro,professional interview,2026-12-25,B,one person,tool skill is not animation skill
+S95,How to spot AI images,"80 Level, P. Chiykowski",n.d.,https://80.lv/articles/here-s-how-you-can-spot-ai-generated-images,artist guide,2026-12-25,B,one artist,five tells
+S96,Fixing AI art that changes your characters,Mobidictum,n.d.,https://mobidictum.com/how-fix-ai-art-keep-changing-your-characters/,article promoting a tool,2026-12-25,C,,drift between images
+S97,Our four failed reviews,Stake Engine reviewers (tags only),2026,local: studio/library/slots/REVIEW-POINTS.md,review result,2026-12-25,A,four reviews,"animation marked down each time, sound once; no reasons given"

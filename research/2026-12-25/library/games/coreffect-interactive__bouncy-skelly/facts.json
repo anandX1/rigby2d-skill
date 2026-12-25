@@ -1,0 +1,269 @@
+{
+ "id": "coreffect-interactive__bouncy-skelly",
+ "name": "Bouncy Skelly",
+ "studio": "coreffect-interactive",
+ "released": "2026-10-29",
+ "theme": "bouncing pirate skeleton",
+ "tone": null,
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "unusual pattern",
+   "status": "MEASURED",
+   "detail": "one day = 25% of 30-day turnover",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "timing",
+   "status": "OPINION",
+   "detail": "Halloween",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 5517,
+  "players_all": 14770,
+  "bets": 334806,
+  "turnover": 790186,
+  "days_per_player_adj": 0.91,
+  "hold": 0.1,
+  "date": "2026-12-23",
+  "best_month": 10238,
+  "players_by_month": [
+   2459,
+   10238,
+   3042
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": "bouncing body, no reels",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Bs10240000",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 10000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bs10240001",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 10000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bs10240002",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 10000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bs10240003",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 10000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bs10240004",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 10000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bs10240005",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 10000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bs10240006",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 10000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bs10240007",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 10000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bs10240100",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 10000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bs10240101",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 10000.0,
+   "guarantees": null
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": null,
+  "below_price": null,
+  "above_price": null,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 12.5
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "The game publishes many hidden copies of one 100x mode; the real mode list is not saved.",
+  "No official text or study saved.",
+  "Top prize is given as 10,000x and as 12,500x."
+ ],
+ "set": "sibling",
+ "notes": "Weaker game from the same studio as coreffect-interactive__candy-swipe; kept for comparison.",
+ "not_applicable": [
+  "board.cols",
+  "board.rows",
+  "board.lines",
+  "symbols",
+  "paytable"
+ ],
+ "audit": {
+  "fairness": 2,
+  "reasons": "event timing",
+  "usable_for": "All lessons, with the noted caution",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

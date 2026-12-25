@@ -1,0 +1,17 @@
+id,claim,number,source_ids,label,confidence,limits
+CGC01,Very few new mobile games reach 500k downloads in year one,"2,500 of 190,000 (2025)",CG070,SOURCE,medium,All genres; not split by act
+CGC02,About half of 2025 Steam releases had under 10 reviews,"9,327 of 19,112",CG071,SOURCE,medium,All genres
+CGC03,A hit simple act is copied at once,4 of top 5 free iPad games in Japan were Suika copies (late 2023),CG072,SOURCE,medium,Short window; no failure count
+CGC04,No failure count per act was found,,,OPINION,high,Survivor bias in every ranking here
+CGC05,Coin pusher roguelike spiked then fell,"peak 11,573; monthly average 4,011 to 225",CG061,MEASURED,high,One title; normal Steam launch decay
+CGC06,"Peggle built its final-peg payoff by piling on slow motion, rainbows and Ode to Joy",,CG073 CG074,SOURCE,medium,Search summary; pages not opened
+CGC07,A stop button makes some slot players believe they have skill,13.6% held wrong beliefs about the button,CG075,SOURCE,medium,Summary only; do not add fake control
+CGC08,Skill-style gaming machines raised belief that skill matters at equal payouts,"n=1,260",CG076,SOURCE,medium,Summary only
+CGC09,Watching gameplay was less immersive than playing it,,CG077,SOURCE,low,"Videos of games, not slots"
+CGC10,Curiosity predicted enjoyment more than competence in a juicy-feedback study,"n=1,699",CG078,SOURCE,low,Summary only
+CGC11,Inflating until burst raises measured arousal in lab tasks,,CG079,SOURCE,medium,The player decides when to stop; a slot removes that
+CGC12,A mechanic should read in about 3 to 5 seconds,3-5 s,CG081,SOURCE,low,"Ad-industry guidance, not tested"
+CGC13,No large casual game found whose act is inflating until burst,"largest balloon app found 4,307 US ratings",CG063,MEASURED,low,Only a few searches; absence is weak evidence
+CGC14,Ranking of acts by evidence,two tiers plus weak group,,OPINION,"medium for tiers, low for order within","US iOS ratings, age and ad spend confound; act tags are our judgement"
+CGC15,Popular casual acts are not proof slot players want them,,,OPINION,high,No slot demand data by act in this study
+CGC16,Phone readability and slot survival grades,,,OPINION,low,Not tested on a device or with players

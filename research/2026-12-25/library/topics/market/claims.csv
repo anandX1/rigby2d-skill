@@ -1,0 +1,13 @@
+id,claim,number,source_ids,label,confidence,limits
+MKC1,"98 of the top 150 games come from studios with a tie to a streamer or to Stake, and hold 75% of those games' players.",98 of 150,MK1,MEASURED,high,Ties graded confirmed or likely.
+MKC2,"In a random sample, 17 of 27 games from tied studios passed 10,000 players against 17 of 573 (3%) from the rest.",63% against 3%,MK1,MEASURED,high,Sample of 600 games. Tied studios may also be better studios.
+MKC3,"All ten of our older proven games had a large advantage, so they prove craft and return play, not theme demand.",10 of 10,MK1,MEASURED,high,Two of them had prize campaigns rather than owner ties.
+MKC4,Six of nine clean strong games are not reel slots.,6 of 9,MK1,MEASURED,medium,Nine games only.
+MKC5,Only Ganja Snail (91%) and Odin's Vault (56%) kept most of their players two months after their best month; the others kept 10 to 35%.,91% and 56%,MK2,MEASURED,high,"Ten games, both from tied studios."
+MKC6,The New Releases row lifts players about three to seven times on its first Friday.,x3 to x7,MK2,MEASURED,high,It also lifted a sibling that failed.
+MKC7,Platform bonus days lift all games by 15 to 30%.,+15% to +30%,MK2,MEASURED,high,Five dates between October and December 2026.
+MKC8,"The middle new game had 24 players on its first day and about 11,500 dollars of bets in its first month.","24 players, $11.5k",MK4,MEASURED,high,300 games released 20 October to 20 November 2026.
+MKC9,"Games from a studio with another top-200 game reached 10,000 players 54% of the time, all others 2%.",54% against 2%,MK3,MEASURED,high,"2,024 candidate games, chosen by name."
+MKC10,Death or afterlife jokes and gross-out jokes did better than other games of the same studio.,+13 and +17 rank points,MK3,MEASURED,low,"27 and 18 games, small and tagged by hand: a lean, not a rule."
+MKC11,A character that changes the board did not beat one that only decorates it.,53 against 55,MK3,MEASURED,medium,Read from descriptions; animation quality was not judged.
+MKC12,Plain fantasy is weak even for strong studios.,0.73 of normal (0.58-0.85),MK5,MEASURED,medium,"63 games, themes mostly read from names."

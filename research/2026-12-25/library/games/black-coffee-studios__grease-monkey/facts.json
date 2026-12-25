@@ -1,0 +1,244 @@
+{
+ "id": "black-coffee-studios__grease-monkey",
+ "name": "Grease Monkey",
+ "studio": "black-coffee-studios",
+ "released": "2026-10-31",
+ "theme": "monkey (from the name only)",
+ "tone": null,
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #17 by turnover the month before release (best ever before: #9)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 5173,
+  "players_all": 15179,
+  "bets": 731633,
+  "turnover": 3188013,
+  "days_per_player_adj": 1.27,
+  "hold": 0.57,
+  "date": "2026-12-23",
+  "best_month": 10853,
+  "players_by_month": [
+   2652,
+   10853,
+   3662
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.965,
+   "max": 20000.0,
+   "guarantees": null,
+   "max_one_in": 4000000,
+   "above_price": 0.114
+  },
+  {
+   "name": "Bonus hunt",
+   "price": 3.0,
+   "rtp": 0.965,
+   "max": 20000.0,
+   "guarantees": "higher bonus chance",
+   "max_one_in": 1500000,
+   "above_price": 0.036
+  },
+  {
+   "name": "Superhunt",
+   "price": 6.0,
+   "rtp": 0.965,
+   "max": 20000.0,
+   "guarantees": "higher chance of the better bonus",
+   "max_one_in": 398000,
+   "above_price": 0.067
+  },
+  {
+   "name": "Feature",
+   "price": 500.0,
+   "rtp": 0.965,
+   "max": 20000.0,
+   "guarantees": null,
+   "max_one_in": 1000,
+   "above_price": 0.196
+  },
+  {
+   "name": "Regular",
+   "price": 100.0,
+   "rtp": 0.965,
+   "max": 20000.0,
+   "guarantees": "Bonus",
+   "max_one_in": 20000,
+   "above_price": 0.544
+  },
+  {
+   "name": "Super bonus",
+   "price": 250.0,
+   "rtp": 0.965,
+   "max": 20000.0,
+   "guarantees": "Super Bonus",
+   "max_one_in": 8000,
+   "above_price": 0.254
+  },
+  {
+   "name": "Mystery",
+   "price": 500.0,
+   "rtp": 0.965,
+   "max": 20000.0,
+   "guarantees": "one bonus at random",
+   "max_one_in": 1900,
+   "above_price": 0.118
+  },
+  {
+   "name": "Crackedout",
+   "price": 1000.0,
+   "rtp": 0.965,
+   "max": 20000.0,
+   "guarantees": null,
+   "max_one_in": 33,
+   "above_price": 0.15
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.74,
+  "below_price": 0.146,
+  "above_price": 0.114,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 20.5
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "audit",
+   "what": "Our audit of unfair help",
+   "path": "docs/research/dark-comedy/13-ADVANTAGE-AUDIT.md",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "stats"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "No official text or study saved: board, symbols, act, bonuses and look are unknown.",
+  "Symbols, timing and sound not studied yet."
+ ],
+ "set": "first",
+ "audit": {
+  "fairness": 2,
+  "reasons": "fame carried in",
+  "usable_for": "All lessons, with the noted caution",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "id": "ubogu-studios__ink-fold",
+ "name": "Ink Fold",
+ "studio": "ubogu-studios",
+ "released": "2026-11-23",
+ "theme": null,
+ "tone": null,
+ "premise": null,
+ "style": null,
+ "advantages": null,
+ "stats": {
+  "players_30d": 2845,
+  "players_all": 3194,
+  "bets": 1054851,
+  "turnover": 586059,
+  "days_per_player_adj": 1.0,
+  "hold": 0.05,
+  "date": "2026-12-23",
+  "best_month": 2743,
+  "players_by_month": [
+   2743,
+   625
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 15000000,
+   "above_price": 0.176
+  },
+  {
+   "name": "Chance",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 5000000,
+   "above_price": 0.058
+  },
+  {
+   "name": "Chance Low",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 8000000,
+   "above_price": 0.122
+  },
+  {
+   "name": "Chance Extreme",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 3000000,
+   "above_price": 0.045
+  },
+  {
+   "name": "Bonus buy",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 16000,
+   "above_price": 0.29
+  },
+  {
+   "name": "Bonus Low",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 64000,
+   "above_price": 0.36
+  },
+  {
+   "name": "Bonus Extreme",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 5000,
+   "above_price": 0.255
+  },
+  {
+   "name": "Bonus Super",
+   "price": 250.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 5000,
+   "above_price": 0.29
+  },
+  {
+   "name": "Bonus Super Low",
+   "price": 250.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 18000,
+   "above_price": 0.36
+  },
+  {
+   "name": "Bonus Super Extreme",
+   "price": 250.0,
+   "rtp": 0.967,
+   "max": 50000.0,
+   "guarantees": null,
+   "max_one_in": 1500,
+   "above_price": 0.255
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.52,
+  "below_price": 0.304,
+  "above_price": 0.176,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 31.1
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": 37,
+  "bones": 42,
+  "meshes": null,
+  "springs": 23,
+  "animations": [
+   {
+    "name": "bonus_drop",
+    "seconds": 1.67,
+    "trigger": null
+   },
+   {
+    "name": "bonus_drop_bonus",
+    "seconds": 1.67,
+    "trigger": null
+   },
+   {
+    "name": "idle",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "idle_bonus",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "near_miss",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "near_miss_bonus",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "win",
+    "seconds": 3.33,
+    "trigger": null
+   },
+   {
+    "name": "win_bonus",
+    "seconds": 3.33,
+    "trigger": null
+   }
+  ],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Rules, board, symbols, act and look not studied yet.",
+  "Sound not measured."
+ ],
+ "set": "teardown"
+}

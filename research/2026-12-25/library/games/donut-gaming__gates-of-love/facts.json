@@ -1,0 +1,280 @@
+{
+ "id": "donut-gaming__gates-of-love",
+ "name": "Gates of Destiny",
+ "studio": "donut-gaming",
+ "released": "2026-05-14",
+ "theme": "Greek gods",
+ "tone": null,
+ "premise": null,
+ "style": "semi-real painted",
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv named co-owner by the studio, 10 May 2026; Yassuo joined in an unspecified role",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://win.gg/donut-gaming-trainwreckstv-co-owner/"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Studio runs weekly community challenges (own Engine profile)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/publishers/donut-gaming?range=30d"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #20 by turnover the month before release (best ever before: #16)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 7002,
+  "players_all": 48531,
+  "bets": 771826,
+  "turnover": 3718146,
+  "days_per_player_adj": 0.95,
+  "hold": 0.88,
+  "date": "2026-12-23",
+  "best_month": 18759,
+  "players_by_month": [
+   18759,
+   16071,
+   3109,
+   3349,
+   2908,
+   2610,
+   9553,
+   5527
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Feature",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Bonus buy",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Super bonus",
+   "price": 200.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Cheatcode Spin",
+   "price": 500.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null
+  },
+  {
+   "name": "Cheatcode",
+   "price": 1000.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.898,
+  "below_price": 0.044,
+  "above_price": 0.058,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 28.2
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "No official text or study saved."
+ ],
+ "set": "sibling",
+ "notes": "Weaker game from the same studio as donut-gaming__rack-city-baddies; kept for comparison.",
+ "aliases": [
+  "gates of destiny"
+ ],
+ "look_tags": {
+  "look": "semi-real painted",
+  "big_face": "no",
+  "cast": "one character",
+  "dominant_colour": "yellow",
+  "main_mechanic": "unknown"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

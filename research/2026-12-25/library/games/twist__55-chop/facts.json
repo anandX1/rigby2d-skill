@@ -1,0 +1,429 @@
+{
+ "id": "twist__55-chop",
+ "name": "chop",
+ "studio": "twist",
+ "released": "2026-11-19",
+ "theme": "guillotine for the rich and corrupt",
+ "tone": "dark comedy",
+ "premise": "You are the executioner; the heads hide the prizes.",
+ "style": "unknown",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Easygo's first in-house studio; part of the Juice spin-off since 9 Sep 2026",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #3 by turnover the month before release (best ever before: #3)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 35331,
+  "players_all": 49457,
+  "bets": 6436109,
+  "turnover": 9295630,
+  "days_per_player_adj": 1.27,
+  "hold": 0.12,
+  "date": "2026-12-23",
+  "best_month": 37020,
+  "players_by_month": [
+   37020,
+   18195
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": null,
+  "win_type": "scatter wins, winners fall away",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.9664,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 23860563,
+   "no_win": 0.8326,
+   "above_price": 0.0754
+  },
+  {
+   "name": "fs-boost-1",
+   "price": 5,
+   "rtp": 0.9667,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 199204,
+   "no_win": 0.8233,
+   "above_price": 0.0667
+  },
+  {
+   "name": "fs-boost-2",
+   "price": 10,
+   "rtp": 0.9668,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 100113,
+   "no_win": 0.8133,
+   "above_price": 0.077
+  },
+  {
+   "name": "fs-boost-3",
+   "price": 25,
+   "rtp": 0.9669,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 40005,
+   "no_win": 0.7933,
+   "above_price": 0.0972
+  },
+  {
+   "name": "executioner-1",
+   "price": 200,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 1000,
+   "no_win": 0.0,
+   "above_price": 0.251
+  },
+  {
+   "name": "executioner-2",
+   "price": 400,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 500,
+   "no_win": 0.0,
+   "above_price": 0.252
+  },
+  {
+   "name": "executioner-3",
+   "price": 600,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 333,
+   "no_win": 0.0,
+   "above_price": 0.253
+  },
+  {
+   "name": "executioner-4",
+   "price": 800,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 250,
+   "no_win": 0.0,
+   "above_price": 0.254
+  },
+  {
+   "name": "executioner-5",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 200,
+   "no_win": 0.0,
+   "above_price": 0.255
+  },
+  {
+   "name": "bonus-1",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 1000,
+   "no_win": 0.0,
+   "above_price": 0.3685
+  },
+  {
+   "name": "bonus-2",
+   "price": 750,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 667,
+   "no_win": 0.0,
+   "above_price": 0.3692
+  },
+  {
+   "name": "bonus-3",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 500,
+   "no_win": 0.0,
+   "above_price": 0.3717
+  },
+  {
+   "name": "random-1",
+   "price": 300,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 1667,
+   "no_win": 0.5,
+   "above_price": 0.3136
+  },
+  {
+   "name": "super-bonus",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 500,
+   "no_win": 0.0,
+   "above_price": 0.4999
+  },
+  {
+   "name": "max-win",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 10000,
+   "guarantees": null,
+   "max_one_in": 10,
+   "no_win": 0.9033,
+   "above_price": 0.0967
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Blade",
+   "rule": "Falls down its reel and beheads the prisoners under it; their prizes are collected."
+  },
+  {
+   "name": "Prizes and multipliers",
+   "rule": "Prizes on reels 1-4, multipliers on reel 5."
+  },
+  {
+   "name": "Giant chop",
+   "rule": "One blade takes every prize on the board."
+  },
+  {
+   "name": "Slice",
+   "rule": "Turns losing symbols of a row into prizes."
+  },
+  {
+   "name": "Bomb",
+   "rule": "Clears losing symbols."
+  },
+  {
+   "name": "MAX",
+   "rule": "Pays 10,000x at once when it is chopped."
+  }
+ ],
+ "act": {
+  "one_sentence": "A blade falls and the heads under it pay.",
+  "trigger": "a blade above a prize",
+  "changes": "the prisoners lose their heads",
+  "number": "prizes times multipliers",
+  "cap": "10,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Free spins",
+   "trigger": "3 scatters",
+   "spins": "10, and 2 more for each extra one",
+   "rule": "The collected total goes on.",
+   "retrigger": "2 scatters"
+  },
+  {
+   "name": "Super spins",
+   "trigger": "2 scatters and 1 super",
+   "spins": "10",
+   "rule": "One blade is certain on every spin.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.8326,
+  "below_price": 0.0921,
+  "above_price": 0.0754,
+  "median_win": null,
+  "odds": {
+   "2": 0.04427,
+   "5": 0.02034,
+   "10": 0.015,
+   "50": 0.00791,
+   "100": 0.002754,
+   "1000": 5e-07
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 8.7,
+  "median_win_band": [
+   0.5,
+   1
+  ]
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rules",
+   "what": "The game's own rules text (saved)",
+   "path": "studio/library/ideas/data/rules/55-chop.txt",
+   "date": "2026-12-17",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "act",
+    "modes"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Rows not saved.",
+  "Motion, screen and sound not measured."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "unknown",
+  "big_face": "no",
+  "cast": "unknown",
+  "dominant_colour": "unknown",
+  "main_mechanic": "collect"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

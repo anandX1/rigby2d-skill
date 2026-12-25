@@ -1,0 +1,441 @@
+{
+ "id": "black-coffee-studios__joe",
+ "name": "Joe",
+ "studio": "black-coffee-studios",
+ "released": "2026-12-12",
+ "theme": "coffee shop with a sloth",
+ "tone": "cosy, deadpan",
+ "premise": "A sleepy sloth runs a coffee kiosk.",
+ "style": null,
+ "advantages": [
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #16 by turnover the month before release (best ever before: #9)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 10760,
+  "players_all": 10760,
+  "bets": 805130,
+  "turnover": 3984800,
+  "days_per_player_adj": null,
+  "hold": null,
+  "date": "2026-12-23",
+  "best_month": 10760,
+  "players_by_month": [
+   10760
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": "not known",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null,
+   "max_one_in": 3900000,
+   "above_price": 0.148
+  },
+  {
+   "name": "Bonus hunt",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null,
+   "max_one_in": 1500000,
+   "above_price": 0.116
+  },
+  {
+   "name": "Superhunt",
+   "price": 20.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null,
+   "max_one_in": 26000,
+   "above_price": 0.041
+  },
+  {
+   "name": "Regular",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null,
+   "max_one_in": 20000,
+   "above_price": 0.335
+  },
+  {
+   "name": "Super bonus",
+   "price": 250.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null,
+   "max_one_in": 8000,
+   "above_price": 0.349
+  },
+  {
+   "name": "Mystery",
+   "price": 500.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null,
+   "max_one_in": 1900,
+   "above_price": 0.121
+  },
+  {
+   "name": "Crackedout",
+   "price": 1000.0,
+   "rtp": 0.967,
+   "max": 20000.0,
+   "guarantees": null,
+   "max_one_in": 33,
+   "above_price": 0.15
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "h1",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.33
+  },
+  {
+   "name": "h2",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.33
+  },
+  {
+   "name": "h3",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.33
+  },
+  {
+   "name": "h4",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.33
+  },
+  {
+   "name": "l1",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.33
+  },
+  {
+   "name": "l2",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.33
+  },
+  {
+   "name": "l3",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.33
+  },
+  {
+   "name": "l4",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.33
+  },
+  {
+   "name": "l5",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.33
+  },
+  {
+   "name": "scatter",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": null
+  },
+  {
+   "name": "wild",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.5,
+   "win": 1.33
+  }
+ ],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.739,
+  "below_price": 0.113,
+  "above_price": 0.148,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 17.8
+ },
+ "wins": [
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 4.0,
+   "beats": "in 1.33 s, hold 2 s, out 0.67 s"
+  },
+  {
+   "tier": "super",
+   "from_x": null,
+   "seconds": 4.0,
+   "beats": "in 1.33 s, hold 2 s, out 0.67 s"
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 4.0,
+   "beats": "in 1.33 s, hold 2 s, out 0.67 s"
+  },
+  {
+   "tier": "sensational",
+   "from_x": null,
+   "seconds": 4.0,
+   "beats": "in 1.33 s, hold 2 s, out 0.67 s"
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 4.0,
+   "beats": "in 1.33 s, hold 2 s, out 0.67 s"
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": 1.33
+ },
+ "mascot": {
+  "body": "whole sloth with moustache, flat cap and mug",
+  "pieces": null,
+  "bones": 79,
+  "meshes": null,
+  "springs": 16,
+  "animations": [
+   {
+    "name": "idle_1",
+    "seconds": 4,
+    "trigger": "waiting"
+   },
+   {
+    "name": "idle_2",
+    "seconds": 4,
+    "trigger": "waiting"
+   },
+   {
+    "name": "drink coffee",
+    "seconds": 2,
+    "trigger": "waiting"
+   },
+   {
+    "name": "win",
+    "seconds": 2,
+    "trigger": "a win"
+   },
+   {
+    "name": "sad",
+    "seconds": 4,
+    "trigger": null
+   },
+   {
+    "name": "sad_idle",
+    "seconds": 1.67,
+    "trigger": null
+   }
+  ],
+  "expressions": [
+   "one deadpan face"
+  ]
+ },
+ "effects": [
+  {
+   "event": "scene shake",
+   "type": "camera",
+   "seconds": 0.2,
+   "camera": "shake"
+  },
+  {
+   "event": "board shake",
+   "type": "camera",
+   "seconds": 0.2,
+   "camera": "shake"
+  },
+  {
+   "event": "change of room",
+   "type": "full-screen transition",
+   "seconds": 1,
+   "camera": null
+  }
+ ],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": "about 45-50% of the width (estimate from the rig)",
+  "mascot_side": "beside the kiosk",
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "theme-card",
+   "what": "Our theme study card",
+   "path": "studio/library/slots/theme-study/cards/joe.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "board",
+    "symbols",
+    "screen",
+    "mascot",
+    "wins",
+    "effects",
+    "sound",
+    "timing",
+    "specials",
+    "bonuses",
+    "paytable"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "The demo failed to connect, so nothing was seen in play; all from the files.",
+  "Sound not measured."
+ ],
+ "set": "teardown",
+ "audit": {
+  "fairness": 2,
+  "reasons": "fame carried in",
+  "usable_for": "All lessons, with the noted caution. Under 45 days old: says nothing yet about holding",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

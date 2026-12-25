@@ -1,0 +1,41 @@
+A. TEXT ONLY: the pushed person falls, every wobbly neighbour (4 sides) falls, and so on. Share of wobbly people is not in the text, so I try several.
+   wobbly | average who fall | only he falls | 1-2 fall | 3+ | 10+ | all 49
+   10% | 1.4 | 70.1% | 90.2% | 9.8% | 0.0% | 0.000%
+   20% | 2.2 | 47.3% | 69.4% | 30.6% | 0.4% | 0.000%
+   30% | 3.6 | 30.4% | 48.1% | 51.9% | 5.3% | 0.000%
+   40% | 6.1 | 18.1% | 29.8% | 70.2% | 21.1% | 0.000%
+   50% | 10.8 | 10.6% | 17.3% | 82.7% | 47.9% | 0.000%
+   60% | 18.7 | 5.5% | 8.5% | 91.5% | 73.6% | 0.000%
+
+B. OWN CODE WITH THE NUMBERS FROM params.py (200,000 spins, 20,000 bonuses). Published = 5-MECHANICS.md / results.txt seed 11.
+   return                  | mine 0.9982 +- 0.0170            | published 0.9883 / 0.9979
+   spins alone             | mine 0.615                       | published 0.617 / 0.624
+   pays nothing            | mine 85.2%                       | published 85.2%
+   above the price         | mine 9.2%                        | published 9.2%
+   10x+                    | mine 1 in 52                     | published 1 in 51
+   100x+                   | mine 1 in 1,099                  | published 1 in 1,114
+   bonus average           | mine 84.3x +- 3.4                | published 81.8x
+   bonus median            | mine 35.7x                       | published 35.7x
+   under 1/4 price         | mine 32.9%                       | published 33.1%
+   above price             | mine 23.3%                       | published 23.7%
+   whole room down         | mine 1 in 1,818 (11 seen)        | published 1 in 2,326
+   good pushes a bonus     | mine 5.7                         | published 5.7
+   people down at the end  | mine 16.6                        | published 16.6
+
+WHAT THE TABLE IN THE TEXT DOES NOT SAY
+   wobbly people on an average board: 47.5%. The one he pushes is wobbly: 20% (a setting called "aim").
+   spins on which NOBODY falls: 80.0% | one or two fall, no pay: 4.2% | 3+ fall: 15.8%
+   3+ fall but the pay is at or below the price: 44.8% of such falls. People needed to get the bet back without a tray: 10
+   pay by number (no tray): 3 = 0.04x, 4 = 0.11x, 5 = 0.21x, 6 = 0.34x, 8 = 0.66x, 10 = 1.05x, 15 = 2.30x, 20 = 3.89x, 30 = 7.96x, 40 = 13.05x
+   on the 80% of spins when he pushes a steady person: at least 2 wobbly people were joined to him in 78.9%, at least 9 (a fall worth the bet) in 41.3%; average 9.1
+   biggest bonus that is not the top win: 1,777x; bonuses between 2,000x and 19,999x: 0 of 20,000; money in the top win: 13% of the bonus
+   pushes in a bonus: average 12.1, 1 in 100 bonuses has 37+; pushes that drop nobody: 53%
+   100 spins in a row: average 20 with any fall, 9 that pay above the price; longest run without a fall in 100 spins, typical: 14
+
+C. ONE CHANGE: the pushed person always falls, wobbly share drawn between lo and hi, pays from a fixed number
+   wobbly 5%-45%, pays from 4: nothing 70.5% | somebody falls 100% | only he falls 42% | 10+ fall 1 in 14 | 20+ 1 in 130 | 30+ 1 in 3,636 | all 49 never seen
+   wobbly 5%-50%, pays from 5: nothing 72.9% | somebody falls 100% | only he falls 38% | 10+ fall 1 in 9 | 20+ 1 in 48 | 30+ 1 in 952 | all 49 never seen
+   wobbly 10%-45%, pays from 5: nothing 74.6% | somebody falls 100% | only he falls 37% | 10+ fall 1 in 12 | 20+ 1 in 109 | 30+ 1 in 3,077 | all 49 never seen
+   wobbly 5%-55%, pays from 5: nothing 68.4% | somebody falls 100% | only he falls 36% | 10+ fall 1 in 7 | 20+ 1 in 22 | 30+ 1 in 204 | all 49 never seen
+
+time 16s

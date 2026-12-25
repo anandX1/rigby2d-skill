@@ -1,0 +1,573 @@
+{
+ "id": "paperclip__midas-squares",
+ "name": "Midas Squares",
+ "studio": "paperclip",
+ "released": "2026-11-02",
+ "theme": "King Midas, everything he touches turns to gold",
+ "tone": "light fairy tale",
+ "premise": "A golden square grows wherever wins touch it.",
+ "style": "flat cartoon",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Listed under \"Easygo Games\" (Easygo runs Stake); ownership share not published",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Weekly raffles (own Engine profile)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/publishers/paperclip?range=30d"
+  },
+  {
+   "type": "unusual pattern",
+   "status": "MEASURED",
+   "detail": "one day = 33% of 30-day turnover",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #2 by turnover the month before release (best ever before: #1)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 21980,
+  "players_all": 67907,
+  "bets": 3390053,
+  "turnover": 12277377,
+  "days_per_player_adj": 1.25,
+  "hold": 0.8,
+  "date": "2026-12-23",
+  "best_month": 57001,
+  "times_studio_middle": 1.0,
+  "left_one_month_after_best": 0.31,
+  "players_by_month": [
+   57001,
+   17406
+  ]
+ },
+ "board": {
+  "cols": 7,
+  "rows": 7,
+  "win_type": "clusters of 5 or more side by side, winners fall away",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "BASE",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 2000000,
+   "no_win": 0.8055,
+   "above_price": 0.0625
+  },
+  {
+   "name": "ANTE",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": "more chance of free spins",
+   "max_one_in": 900901,
+   "no_win": 0.8065,
+   "above_price": 0.0635
+  },
+  {
+   "name": "SUPERANTE",
+   "price": 6,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": "still more chance",
+   "max_one_in": 300300,
+   "no_win": 0.8174,
+   "above_price": 0.0506
+  },
+  {
+   "name": "EPICANTE",
+   "price": 20,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": "greatly more chance, and only Epic or King Midas",
+   "max_one_in": 83333,
+   "no_win": 0.8257,
+   "above_price": 0.0408
+  },
+  {
+   "name": "SPECIALX",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": "one spin with a 4 by 4 square at x128",
+   "max_one_in": 1500,
+   "no_win": 0.0,
+   "above_price": 0.3167
+  },
+  {
+   "name": "SUPER",
+   "price": 300,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": "Super Bonus",
+   "max_one_in": 6000,
+   "no_win": 0.0,
+   "above_price": 0.2796
+  },
+  {
+   "name": "MYSTERY",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": "49% nothing, 40% Super, 10% Epic, 1% King Midas (normal volatility)",
+   "max_one_in": 2500,
+   "no_win": 0.49,
+   "above_price": 0.2073
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Golden Square",
+   "rule": "A win that touches it is multiplied. Then its number doubles and it grows by one row or column, on the side where most of those wins were."
+  },
+  {
+   "name": "Order",
+   "rule": "The larger square and the new number count from the next fall."
+  },
+  {
+   "name": "Volatility switch",
+   "rule": "Five levels, chosen before the bet."
+  }
+ ],
+ "act": {
+  "one_sentence": "A golden square grows and doubles every time a win touches it.",
+  "trigger": "a winning cluster touches the square",
+  "changes": "the square gets one row or column bigger",
+  "number": "the number on the square doubles",
+  "cap": "25,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Bonus",
+   "trigger": "3 Bonus symbols",
+   "spins": "10",
+   "rule": "The square starts at x2 and keeps its size and number for all spins.",
+   "retrigger": null
+  },
+  {
+   "name": "Super Bonus",
+   "trigger": "4 Bonus symbols, or 300x",
+   "spins": "10",
+   "rule": "Starts at 3 by 3.",
+   "retrigger": null
+  },
+  {
+   "name": "Epic Bonus",
+   "trigger": "5 Bonus symbols",
+   "spins": "10",
+   "rule": "Starts at 4 by 4.",
+   "retrigger": null
+  },
+  {
+   "name": "King Midas Bonus",
+   "trigger": "6 Bonus symbols",
+   "spins": "10",
+   "rule": "Starts at x64.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.8055,
+  "below_price": 0.132,
+  "above_price": 0.0625,
+  "median_win": null,
+  "odds": {
+   "2": 0.03864,
+   "5": 0.01762,
+   "10": 0.00974,
+   "50": 0.00335,
+   "100": 0.00181,
+   "1000": 4.4e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 290.1,
+  "bonus_median": null,
+  "sd": 29.8,
+  "median_win_band": [
+   0.5,
+   1
+  ],
+  "bonus_median_band": [
+   100,
+   250
+  ],
+  "bonus_measured_on": "SUPER at 300x"
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "rules",
+   "what": "The game's own rules text (saved)",
+   "path": "studio/library/ideas/data/rules/midas-squares.txt",
+   "date": "2026-12-17",
+   "label": "SOURCE",
+   "fields": [
+    "specials",
+    "bonuses",
+    "modes",
+    "board",
+    "act"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Size of the golden square at the start of a base spin not saved.",
+  "Pay table and symbol list not saved.",
+  "No study of pictures, motion, sound or timing yet. Another agent is collecting its files.",
+  "How often the bonuses come by themselves is not measured.",
+  "King Midas Bonus: our notes give the x64 start; the size it starts with is not clear."
+ ],
+ "set": "older ten",
+ "modes_by_volatility": [
+  {
+   "name": "BASE_VLOW",
+   "price": 1,
+   "no_win": 0.4975,
+   "above_price": 0.1405,
+   "max_one_in": 19500000
+  },
+  {
+   "name": "ANTE_VLOW",
+   "price": 3,
+   "no_win": 0.5188,
+   "above_price": 0.1254,
+   "max_one_in": 8783784
+  },
+  {
+   "name": "SUPERANTE_VLOW",
+   "price": 6,
+   "no_win": 0.5663,
+   "above_price": 0.077,
+   "max_one_in": 2927928
+  },
+  {
+   "name": "EPICANTE_VLOW",
+   "price": 20,
+   "no_win": 0.5813,
+   "above_price": 0.0607,
+   "max_one_in": 812500
+  },
+  {
+   "name": "SPECIALX_VLOW",
+   "price": 1000,
+   "no_win": 0.0,
+   "above_price": 0.3782,
+   "max_one_in": 6000
+  },
+  {
+   "name": "SUPER_VLOW",
+   "price": 300,
+   "no_win": 0.0,
+   "above_price": 0.3613,
+   "max_one_in": 30000
+  },
+  {
+   "name": "MYSTERY_VLOW",
+   "price": 500,
+   "no_win": 0.2,
+   "above_price": 0.1159,
+   "max_one_in": 12000
+  },
+  {
+   "name": "BASE_LOW",
+   "price": 1,
+   "no_win": 0.6761,
+   "above_price": 0.0965,
+   "max_one_in": 9000000
+  },
+  {
+   "name": "ANTE_LOW",
+   "price": 3,
+   "no_win": 0.6852,
+   "above_price": 0.091,
+   "max_one_in": 4054054
+  },
+  {
+   "name": "SUPERANTE_LOW",
+   "price": 6,
+   "no_win": 0.7112,
+   "above_price": 0.0633,
+   "max_one_in": 1351351
+  },
+  {
+   "name": "EPICANTE_LOW",
+   "price": 20,
+   "no_win": 0.7227,
+   "above_price": 0.05,
+   "max_one_in": 375000
+  },
+  {
+   "name": "SPECIALX_LOW",
+   "price": 1000,
+   "no_win": 0.0,
+   "above_price": 0.3542,
+   "max_one_in": 3000
+  },
+  {
+   "name": "SUPER_LOW",
+   "price": 300,
+   "no_win": 0.0,
+   "above_price": 0.3333,
+   "max_one_in": 12000
+  },
+  {
+   "name": "MYSTERY_LOW",
+   "price": 500,
+   "no_win": 0.35,
+   "above_price": 0.2106,
+   "max_one_in": 5000
+  },
+  {
+   "name": "BASE_HIGH",
+   "price": 1,
+   "no_win": 0.9051,
+   "above_price": 0.0347,
+   "max_one_in": 2500000
+  },
+  {
+   "name": "ANTE_HIGH",
+   "price": 3,
+   "no_win": 0.9,
+   "above_price": 0.0406,
+   "max_one_in": 1126126
+  },
+  {
+   "name": "SUPERANTE_HIGH",
+   "price": 6,
+   "no_win": 0.8997,
+   "above_price": 0.0394,
+   "max_one_in": 375375
+  },
+  {
+   "name": "EPICANTE_HIGH",
+   "price": 20,
+   "no_win": 0.9051,
+   "above_price": 0.0329,
+   "max_one_in": 104167
+  },
+  {
+   "name": "SPECIALX_HIGH",
+   "price": 1000,
+   "no_win": 0.1,
+   "above_price": 0.2981,
+   "max_one_in": 1000
+  },
+  {
+   "name": "SUPER_HIGH",
+   "price": 300,
+   "no_win": 0.0,
+   "above_price": 0.2314,
+   "max_one_in": 3000
+  },
+  {
+   "name": "MYSTERY_HIGH",
+   "price": 500,
+   "no_win": 0.6,
+   "above_price": 0.1895,
+   "max_one_in": 1500
+  },
+  {
+   "name": "BASE_EXTREME",
+   "price": 1,
+   "no_win": 0.9653,
+   "above_price": 0.0168,
+   "max_one_in": 4000000
+  },
+  {
+   "name": "ANTE_EXTREME",
+   "price": 3,
+   "no_win": 0.9574,
+   "above_price": 0.0249,
+   "max_one_in": 1801802
+  },
+  {
+   "name": "SUPERANTE_EXTREME",
+   "price": 6,
+   "no_win": 0.9511,
+   "above_price": 0.0302,
+   "max_one_in": 600601
+  },
+  {
+   "name": "EPICANTE_EXTREME",
+   "price": 20,
+   "no_win": 0.9539,
+   "above_price": 0.0267,
+   "max_one_in": 166667
+  },
+  {
+   "name": "SPECIALX_EXTREME",
+   "price": 1000,
+   "no_win": 0.25,
+   "above_price": 0.2879,
+   "max_one_in": 600
+  },
+  {
+   "name": "SUPER_EXTREME",
+   "price": 300,
+   "no_win": 0.0,
+   "above_price": 0.195,
+   "max_one_in": 1500
+  },
+  {
+   "name": "MYSTERY_EXTREME",
+   "price": 500,
+   "no_win": 0.8,
+   "above_price": 0.2,
+   "max_one_in": 800
+  }
+ ],
+ "look_tags": {
+  "look": "flat cartoon",
+  "big_face": "no",
+  "cast": "one character",
+  "dominant_colour": "yellow",
+  "main_mechanic": "bigwild"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ },
+ "notes": "It did only what its studio normally does, so it is not proof of anything."
+}

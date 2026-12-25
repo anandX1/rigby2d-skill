@@ -1,0 +1,126 @@
+file,claim,grade,how_checked,what_the_source_says_or_correction
+science/claims.csv,SCI-C01,SUPPORTED,abstract (Europe PMC),7.7% of the variance in bets per session is explained by game features.
+science/claims.csv,SCI-C02,SUPPORTED,full text,Split at 11.79 s: 241 against 39 bets. One operator.
+science/claims.csv,SCI-C03,SUPPORTED,full report,"Slots 25.6 min men, 33.1 women; 93.4% under an hour."
+science/claims.csv,SCI-C04,SUPPORTED,full report,16.0% of gaming accounts won over the year.
+science/claims.csv,SCI-C05,SUPPORTED,full report,Top 1% = 40.7% and top 0.5% = 29.7% of slots operator win.
+science/claims.csv,SCI-C07,SUPPORTED,full paper,Amplified against standard feedback: -.43 on competence. Action game.
+science/claims.csv,SCI-C08,SUPPORTED,full paper,+.45 then +.26.
+science/claims.csv,SCI-C09,PARTLY,full paper,"Curiosity was the only play-time predictor, n=1,699. 'Largest preregistered test' is not shown. Say: 'in one preregistered test, n=1,699'."
+science/claims.csv,SCI-C11,COULD NOT OPEN,search summary only,"Springer 503. Summary confirms middle beat minimal (p<.05), not 12.3%, .048 or .193."
+science/claims.csv,SCI-C12,SUPPORTED,abstract,Faster next spin; bet size and experience unchanged; 200 spins.
+science/claims.csv,SCI-C13,SUPPORTED,full paper,"570/480 s, 390/330 s, returns 13/11% and 19.2/16.5%."
+science/claims.csv,SCI-C14,SUPPORTED,full paper,510 against 330 s; 20.2 against 17.2%.
+science/claims.csv,SCI-C15,SUPPORTED,full paper,"g 0.48 (0.22-0.74), 6 studies. Falls to 0.34 without one condition."
+science/claims.csv,SCI-C16,SUPPORTED,full paper,"g 0.31, adjusted CI -0.07 to 0.68, 4 studies."
+science/claims.csv,SCI-C17,SUPPORTED,full paper,No significant effect. Players may have muted.
+science/claims.csv,SCI-C21,SUPPORTED,abstract,"Happiness follows expectations and prediction errors; replication n=18,420."
+science/claims.csv,SCI-C23,SUPPORTED,search summary only,"174 effect sizes, strong peak-end effect."
+science/claims.csv,SCI-C28,SUPPORTED,abstract,"68.4/51.2 and 48.8/31.6 are mean shares of responses, not shares of people. n not checked."
+science/claims.csv,SCI-C41,SUPPORTED,working paper copy,"47.54% day 1, 9.02% day 28."
+science/claims.csv,SCI-C43,COULD NOT OPEN,abstract has no figures,Direction confirmed; 78.0% and 69.2% not seen.
+science/claims.csv,SCI-C44,SUPPORTED,full paper,"Faster after losses, stake not raised. Dice game."
+science/claims.csv,SCI-C45,SUPPORTED,full paper,Stop more after a loss than a win.
+science/claims.csv,SCI-C57,SUPPORTED,full paper,"3.02 against 2.14, d=0.44, n=940."
+science/claims.csv,SCI-C58,SUPPORTED,full paper,17 of 26; one operator's site.
+science/claims.csv,SCI-C60,SUPPORTED,abstract,"4 experiments, 659 people."
+science/claims.csv,SCI-C61,PARTLY,abstract + search summary,"n=1,002 is online roulette at one spin per 60 s, not slots at 2.5 s. Say: 'very slow roulette cut spend; after the UK 2.5 s rules long sessions fell 7.8 to 6.9%, no control'."
+science/claims.csv,SCI-C64,SUPPORTED,abstract,"n=6,062; 90% RTP text raised perceived chance; house edge text did not beat no text."
+science/claims.csv,SCI-C66,PARTLY,abstract,"Two different designs: visible sure jackpot +20.3%, progressive +17.8%, above average bet. Only the first is a 'visible road'."
+industry/claims.csv,C01,COULD NOT OPEN,,SlotCatalog returns 403. A lobby-age claim resting on it is unchecked.
+industry/claims.csv,C02,PARTLY,page,Report gives years for only 9 of the top 25 in what was read; 12 of 24 rests partly on affiliate dates I did not open.
+industry/claims.csv,C03,SUPPORTED,page,"15 of 25 newer versions, 62.4% of top-25 bets."
+industry/claims.csv,C04,SUPPORTED,page,5 of 7 higher; 1.0x and 0.5x.
+industry/claims.csv,C06,PARTLY,recount of local cohort csv,5/17 v 1/34 and 8/17 v 26/34 match the csv. Cited listing page shows none of these fields.
+industry/claims.csv,C07,PARTLY,recount of local cohort csv,9/17 v 6/34 and 13/17 v 13/34 match the csv; game pages not opened.
+industry/claims.csv,C08,PARTLY,recount of local cohort csv,"Counts match, but 'high' mixes High, 4/5, 4.5/5, 5/5 and 13 titles have no volatility."
+industry/claims.csv,C10,PARTLY,page,"21/10/4% is for the 40 biggest launches (100,000+ bets), not the typical launch. 21 of 105 of 497 is right."
+industry/claims.csv,C11,SUPPORTED,page,Cash Eruption #1 seven months running.
+industry/claims.csv,C12,SUPPORTED,page,"33.9%, 1 in 4.5, 1 in 114, 1 in 2,550."
+industry/claims.csv,C13,SUPPORTED,page,"15 min, 124 spins, 4.4%, 4.8M, 25.1bn. Method changes affect session figures."
+industry/claims.csv,C14,SUPPORTED,PDF,"Mobile 58% of 2024 revenue (an expected figure, not final)."
+industry/claims.csv,C16,SUPPORTED,page,43.1 to 49.4; 23.3 to 19.0; 10.4 to 8.0.
+industry/claims.csv,C17,NOT SUPPORTED,page read directly,"19 in-house + 26 partner games (12+15) are the THIRD QUARTER (Jul-Sep), not Jan-Sep. Top-10 52% (45%) is also Q3, search summary only."
+industry/claims.csv,C21,SUPPORTED,page,"8 titles, about 61,000 bets, 1,100 players, day-90 rule."
+industry/claims.csv,C22,SUPPORTED,page,"$4.2M, 116 teams, 458 games."
+industry/claims.csv,C23,SUPPORTED,page,"$150k over 1.5 years, about $6k."
+industry/claims.csv,C25,SUPPORTED,page + search summary,RTS 14 confirmed; autoplay (RTS 8A) from search only. A brief sound is still allowed at or below stake.
+industry/claims.csv,C26,PARTLY,page,GBP5 and GBP2 right. Buy-ins were withdrawn after a 2020 warning; the article names no formal ban. Say: 'withdrawn after a UKGC warning'.
+industry/claims.csv,C27,SUPPORTED,page (GB only),Strong-appeal test and cartoon caution. Ontario source not opened.
+industry/claims.csv,C31,PARTLY,search summary only,Sign-up stop on 11 Dec confirmed; full closure disputed; CA/NY pages gave 403.
+industry/claims.csv,C32,SUPPORTED,page,Co-owner announced 10 May 2026. Page does not mention Ganja Snail; size of effect unknown.
+community/claims.csv,CM01,SUPPORTED,recount of statements.csv,49 positive 'look' from players. Web threads not reopened.
+community/claims.csv,CM02,SUPPORTED,recount,43.
+community/claims.csv,CM03,SUPPORTED,recount,25.
+community/claims.csv,CM04,SUPPORTED,recount,48.
+community/claims.csv,CM05,PARTLY,recount + reading,"40 is every negative 'maths feel' line, not only draining or dead base game (includes volatility, level difficulty, studio gripes)."
+community/claims.csv,CM06,PARTLY,recount + reading,"31 is all fairness complaints (ads, support, lost rewards too). Only about a dozen are about scripting or rigging."
+community/claims.csv,CM07,PARTLY,recount + reading,"29 is all boredom complaints; about 12 mention repetition, reskin or copy."
+community/claims.csv,CM08,SUPPORTED,recount,25 negative bonus lines.
+community/claims.csv,CM09,SUPPORTED,recount,"49 player lines, 30 negative, mostly forum search summaries."
+community/claims.csv,CM10,SUPPORTED,recount,No player line for the named games. Part-one Bank Basher and Drop the Boss do have them.
+craft/claims.csv,C01,SUPPORTED,local file,Animation ticked 4 of 4; 3 games only.
+craft/claims.csv,C02,SUPPORTED,page,"8-12, 2-3, 4-6 weeks; with stated assumptions."
+craft/claims.csv,C03,SUPPORTED,page,30-40% of art hours.
+craft/claims.csv,C04,SUPPORTED,page,"One case: 1 developer, 2 artists, 1 animator, one month."
+craft/claims.csv,C06,COULD NOT OPEN,skipped,lcb.org robots.txt blocks ClaudeBot. The figure should not rest on this page.
+craft/claims.csv,C11,SUPPORTED,page,"Last 10% polish: overlap, depth, clean-up."
+craft/claims.csv,C35,SUPPORTED,page,Landing only for special symbols; one person.
+craft/claims.csv,C50,SUPPORTED,page,"16 textures, sprite masks and filters costly, blend changes break batches."
+craft/claims.csv,C51,SUPPORTED,page,"Clipping very expensive, path constraints most demanding, about 2,000 bones on a Nexus 4."
+craft/claims.csv,C52,SUPPORTED,page,"The physics advice is only for Spine 4.2 constraints, untested by them; 745 to 171 KB."
+craft/claims.csv,C53,SUPPORTED,page,More than 3 a second can pass if below the flash thresholds.
+craft/claims.csv,C64,PARTLY,page,"UK rule bans win-style effects but allows showing the amount, winning lines and a brief sound. Say: 'no win celebration', not 'no sound or show'. Our own rule is stricter."
+craft/claims.csv,C65,SUPPORTED,page,"96 gamblers, 24% against 15%."
+craft/claims.csv,C66,PARTLY,page,"The speaker says slots use NO MORE THAN 50-60 effects: a ceiling, not a need."
+craft/claims.csv,C70,SUPPORTED,page,Brief drop just before a big feature.
+craft/claims.csv,C72,COULD NOT OPEN,,Audiokinetic returns 403.
+craft/claims.csv,C73,SUPPORTED,local file,13 to 25 dB.
+craft/claims.csv,C74,SUPPORTED,PDF,Detectability +45 ms (sound early) and -125 ms.
+craft/claims.csv,C75,SUPPORTED,local file,7 to 15 s late on 24 December.
+2-INDUSTRY.md,Le Bandit vs Shady Lady,SUPPORTED,page + local csv,554-555K against about 240K. Same page has a second table showing lower counts (356K).
+2-INDUSTRY.md,Shady Lady bets table,SUPPORTED,page,All ten rows match (rounding).
+2-INDUSTRY.md,Swoll rule and 23%,SUPPORTED,maker page,23.38% at top RTP.
+2-INDUSTRY.md,"Black Friday rule, 11%",SUPPORTED,page,10.99%.
+2-INDUSTRY.md,RIP City stretch rule,SUPPORTED,page,Cat expands only if it makes a win.
+2-INDUSTRY.md,"RIP City 210k, Fist 192k, Dork 165k",SUPPORTED,page,"Second table on the page gives 152k, 135k, 121k."
+2-INDUSTRY.md,Uncle Profit player vote,SUPPORTED,maker page,Player vote; score 8.9 and 800 bets not checked.
+2-INDUSTRY.md,Remember Gulag and Mental,PARTLY,page,"Donation and early refusals confirmed. 'Renamed after backlash' rests only on OLBG, which blocks ClaudeBot."
+2-INDUSTRY.md,"Rocket Men, Serial, Walk of Shame refused",SUPPORTED,page,One affiliate; operators not named.
+2-INDUSTRY.md,Play'n GO ASA ruling,SUPPORTED,page,Upheld 16 July 2025.
+2-INDUSTRY.md,Transformers complaint,SUPPORTED,page,CEO asked operators to avoid the studio.
+2-INDUSTRY.md,Pissed rule,PARTLY,page,"Five Donks, then one more each time: confirmed. The 25/50/75% bonus chances were not seen."
+3-COMEDY.md,Fresh Guacamole 420M chart,SUPPORTED,page,Last updated September 2021.
+3-COMEDY.md,Benign violation,SUPPORTED,full paper,Wrong and not wrong at once (marked SNIPPET in report; now read).
+3-COMEDY.md,Mainz humour and film trade,SUPPORTED,PDF,Not peer reviewed; film and TV trade.
+3-COMEDY.md,"Queue cutting 48%, seats 45%",SUPPORTED,page,"9,000 surveyed by Opodo."
+3-COMEDY.md,This is fine still sold as a toy,COULD NOT OPEN,,NPR did not answer.
+3-COMEDY.md,Dancing pallbearers 10M+ BBC views (Wikipedia),NOT SUPPORTED,page,The page gives no view count for the BBC report. Drop the number (it gives 400M for a later YouTube remix).
+3-COMEDY.md,GLP-1 11% of US adults,SUPPORTED,page,"11% currently, for weight loss."
+3-COMEDY.md,"CNN 23 memes, two on daily life",SUPPORTED,page,Judgement is the author's.
+3-COMEDY.md,"UK slots age 48% 35-54, 32% 18-34, 41% women",PARTLY,page,"48% is for online CASINO players, not slots. Say: 'slots: 32% aged 18-34, 41% women'."
+3-COMEDY.md,"Crypto players 65% men, 70% 31-50",SUPPORTED,page,Q1 2023.
+12-WHY-THEY-WORKED.md,Ganja Snail months and 91% retained,SUPPORTED,official API,"146,030; 206,534; 202,640; 188,812."
+12-WHY-THEY-WORKED.md,Ganja about 500 bets per player each month,PARTLY,official API,"412 (Aug), 500, 503, 540, 442 (Dec). Say '410-540'."
+12-WHY-THEY-WORKED.md,"Tongue Game months, bets per player, avg bet",SUPPORTED,official API,Matches.
+12-WHY-THEY-WORKED.md,Haunted Duels months and bets per player,SUPPORTED,official API,Matches.
+12-WHY-THEY-WORKED.md,Candy Swipe monthly players,SUPPORTED,official API,Matches. Daily spikes not checkable there.
+12-WHY-THEY-WORKED.md,"Candy Swipe $50,000 draw",SUPPORTED,page,"26 Oct-27 Nov, 500 prizes, $0.20 minimum."
+12-WHY-THEY-WORKED.md,"Candy tester: half return, hard to stop",NOT SUPPORTED,page,"44 of 100 moves paid nothing is a test. 'Hard to stop' is a warning list ('may not suit you if'), not a finding. Delete it."
+12-WHY-THEY-WORKED.md,Odin's Vault months and $815M,SUPPORTED,official API,Matches.
+12-WHY-THEY-WORKED.md,"Stake named Odin August's top new slot; xQc $213,964",SUPPORTED,search summary + page,119M+ wagers.
+12-WHY-THEY-WORKED.md,Drake $10.66M on Odin 16-17 Dec,SUPPORTED,page,Press says reported and unverified.
+12-WHY-THEY-WORKED.md,Drake $12.68M on Ganja,COULD NOT OPEN,,rg.org returns 403.
+12-WHY-THEY-WORKED.md,Gates of Destiny $10M within a day,SUPPORTED,page,"Co-owner win, within 24 hours."
+12-WHY-THEY-WORKED.md,Ganja and Haunted player ratings,SUPPORTED,page,3.6/16 and 3.8/5.
+12-WHY-THEY-WORKED.md,Haunted Duels: no owner tie found,PARTLY,compare reports,"Report 13 grades Evoslot a creator studio. Say: 'report 13 found a streamer link (X only, I could not open it)'. Do not call it clean."
+13-ADVANTAGE-AUDIT.md,Waylanders months and 98% RTP,SUPPORTED,official API,Matches.
+13-ADVANTAGE-AUDIT.md,Valkyrie made Trainwreckstv co-owner 24 Mar (CONFIRMED),COULD NOT OPEN,,X returned 402; a search found nothing. Downgrade to 'unverified' until a person opens the post.
+13-ADVANTAGE-AUDIT.md,Waylanders stream play by him,SUPPORTED,page,"$100k bet, $4.0M; $150k bet, $6.0M. Neither page mentions ownership."
+13-ADVANTAGE-AUDIT.md,Donut co-owner,SUPPORTED,page,10 May 2026.
+13-ADVANTAGE-AUDIT.md,Yassuo claims part-ownership,SUPPORTED,page,"His claim; only Donut partly confirms. He also named Valkyrie, which the table omits."
+13-ADVANTAGE-AUDIT.md,"Twist, Massive in Juice",SUPPORTED,page + search,"Five studios, 9 Sep 2026."
+13-ADVANTAGE-AUDIT.md,"Paperclip listed under Easygo Games, calls itself independent",PARTLY,page,Listing confirmed; the page has no independence statement by Paperclip.
+13-ADVANTAGE-AUDIT.md,Evoslot: Kazlic builds it (CONFIRMED),COULD NOT OPEN,,"X returned 402; search found no link. By the report's own rule, one person's bio and post is not CONFIRMED."
+13-ADVANTAGE-AUDIT.md,xQc said Galactic Warrior is theirs,SUPPORTED,page,Sword Drop not mentioned.
+13-ADVANTAGE-AUDIT.md,"98 of top 150 tied, 75% of players",SUPPORTED,recount of advantages.csv,Arithmetic matches; the tie grades behind it are not all checked.

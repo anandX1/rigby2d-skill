@@ -1,0 +1,469 @@
+{
+ "id": "paperclip__toon-sailor",
+ "name": "Toon Sailor",
+ "studio": "paperclip",
+ "released": "2026-09-14",
+ "theme": "sailor on a lighthouse island",
+ "tone": "cartoon fun",
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Listed under \"Easygo Games\" (Easygo runs Stake); ownership share not published (tie of the studio; this game itself was not audited)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  }
+ ],
+ "stats": {
+  "players_30d": 1737,
+  "players_all": 49922,
+  "bets": 169483,
+  "turnover": 218494,
+  "days_per_player_adj": 1.0,
+  "hold": 0.85,
+  "date": "2026-12-23",
+  "best_month": 42769,
+  "players_by_month": [
+   42769,
+   10618,
+   2415,
+   1369
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 5,
+  "win_type": "lines",
+  "lines": 15
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 2000000,
+   "above_price": 0.062
+  },
+  {
+   "name": "Ante bet",
+   "price": 3.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 900000,
+   "above_price": 0.056
+  },
+  {
+   "name": "Superante",
+   "price": 6.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 300000,
+   "above_price": 0.05
+  },
+  {
+   "name": "Special",
+   "price": 250.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 4000,
+   "above_price": 0.261
+  },
+  {
+   "name": "Specialx",
+   "price": 1000.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 1500,
+   "above_price": 0.278
+  },
+  {
+   "name": "Bonus buy",
+   "price": 100.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 10000,
+   "above_price": 0.279
+  },
+  {
+   "name": "Super bonus",
+   "price": 300.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 6000,
+   "above_price": 0.287
+  },
+  {
+   "name": "Mystery",
+   "price": 500.0,
+   "rtp": 0.96,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 2000,
+   "above_price": 0.2
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "bonus",
+   "tier": "special",
+   "picture": null,
+   "frame": null,
+   "idle": 2,
+   "land": 0.67,
+   "win": 1.33
+  },
+  {
+   "name": "h1",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": 2,
+   "land": 0.6,
+   "win": 0.83
+  },
+  {
+   "name": "h2",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.47,
+   "win": 0.83
+  },
+  {
+   "name": "h3",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.47,
+   "win": 0.83
+  },
+  {
+   "name": "h4",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.47,
+   "win": 0.83
+  },
+  {
+   "name": "l1",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "l2",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "l3",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "l4",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  },
+  {
+   "name": "l5",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 0.83
+  }
+ ],
+ "specials": [
+  {
+   "name": "Anchor",
+   "rule": "Turns a whole reel wild."
+  },
+  {
+   "name": "Lifebuoys",
+   "rule": "Raise that reel's multiplier."
+  }
+ ],
+ "act": {
+  "one_sentence": "An anchor turns a reel wild and lifebuoys raise its number.",
+  "trigger": "an anchor",
+  "changes": "the reel turns wild",
+  "number": "reel multiplier",
+  "cap": "25,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Toon Bonus",
+   "trigger": "3 Bonus symbols",
+   "spins": null,
+   "rule": null,
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.805,
+  "below_price": 0.133,
+  "above_price": 0.062,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 29.9
+ },
+ "wins": [
+  {
+   "tier": "small",
+   "from_x": null,
+   "seconds": 1.5,
+   "beats": null
+  },
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 1.5,
+   "beats": null
+  },
+  {
+   "tier": "super",
+   "from_x": null,
+   "seconds": 3.3,
+   "beats": null
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 5.23,
+   "beats": null
+  },
+  {
+   "tier": "epic",
+   "from_x": null,
+   "seconds": 7.57,
+   "beats": null
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 10.37,
+   "beats": null
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": 1.5,
+  "big_win": 1.5,
+  "bonus_intro": 1.27
+ },
+ "mascot": {
+  "body": "whole sailor",
+  "pieces": 47,
+  "bones": 116,
+  "meshes": null,
+  "springs": 13,
+  "animations": [
+   {
+    "name": "idle",
+    "seconds": 10,
+    "trigger": null
+   },
+   {
+    "name": "win",
+    "seconds": 8,
+    "trigger": null
+   }
+  ],
+  "expressions": []
+ },
+ "effects": [
+  {
+   "event": "scene zoom",
+   "type": "camera",
+   "seconds": 1.67,
+   "camera": "zoom"
+  },
+  {
+   "event": "scene shake",
+   "type": "camera",
+   "seconds": 0.33,
+   "camera": "shake"
+  },
+  {
+   "event": "board shake",
+   "type": "camera",
+   "seconds": 0.33,
+   "camera": "shake"
+  },
+  {
+   "event": "change of room",
+   "type": "full-screen transition",
+   "seconds": 2.7,
+   "camera": null
+  }
+ ],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Sound not measured."
+ ],
+ "set": "teardown",
+ "audit": {
+  "fairness": null,
+  "reasons": "studio tie only",
+  "usable_for": "Craft, maths, return play. Not reach, not theme demand",
+  "search_depth": "studio only",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

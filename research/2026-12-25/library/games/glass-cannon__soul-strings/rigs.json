@@ -1,0 +1,295 @@
+{
+ "game": "glass-cannon__soul-strings",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "v6_assets_ANTICIPATION.skel",
+   "bones": 26,
+   "pieces": 28,
+   "springs": 0,
+   "anims": [
+    [
+     "animation",
+     1,
+     23
+    ]
+   ]
+  },
+  {
+   "name": "v6_assets_BACKGROUND.skel",
+   "bones": 47,
+   "pieces": 37,
+   "springs": 6,
+   "anims": [
+    [
+     "base",
+     16,
+     28
+    ],
+    [
+     "bonus",
+     16,
+     28
+    ]
+   ]
+  },
+  {
+   "name": "v6_assets_FSSCREEN.skel",
+   "bones": 33,
+   "pieces": 28,
+   "springs": 2,
+   "anims": [
+    [
+     "epic",
+     0,
+     0
+    ],
+    [
+     "idle",
+     1.33,
+     13
+    ],
+    [
+     "intro",
+     0.87,
+     26
+    ],
+    [
+     "outro",
+     0.97,
+     28
+    ],
+    [
+     "super",
+     0,
+     0
+    ],
+    [
+     "totalwin",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "v6_assets_LOGO.skel",
+   "bones": 14,
+   "pieces": 16,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     16,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "v6_assets_REELHOUSE.skel",
+   "bones": 61,
+   "pieces": 35,
+   "springs": 13,
+   "anims": [
+    [
+     "combine",
+     2,
+     37
+    ],
+    [
+     "idle",
+     10,
+     21
+    ],
+    [
+     "move",
+     2,
+     33
+    ],
+    [
+     "shake",
+     0.27,
+     1
+    ],
+    [
+     "win",
+     2,
+     26
+    ]
+   ]
+  },
+  {
+   "name": "v6_assets_STRING.skel",
+   "bones": 7,
+   "pieces": 1,
+   "springs": 1,
+   "anims": [
+    [
+     "animation",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "v6_assets_SYMBOLS.skel",
+   "bones": 434,
+   "pieces": 342,
+   "springs": 44,
+   "anims": [
+    [
+     "idle",
+     1.33,
+     18
+    ],
+    [
+     "land",
+     0.87,
+     119
+    ],
+    [
+     "win",
+     1.33,
+     174
+    ],
+    [
+     "w_1x1_idle",
+     1.33,
+     17
+    ],
+    [
+     "w_1x1_land",
+     0.87,
+     20
+    ],
+    [
+     "w_1x1_win",
+     1.33,
+     20
+    ],
+    [
+     "w_1x4_combine",
+     1.73,
+     133
+    ],
+    [
+     "w_1x4_idle",
+     1.33,
+     33
+    ],
+    [
+     "w_1x4_land",
+     0.87,
+     35
+    ],
+    [
+     "w_1x4_win",
+     1.33,
+     36
+    ],
+    [
+     "w_2x2_combine",
+     1.73,
+     115
+    ],
+    [
+     "w_2x2_idle",
+     1.33,
+     25
+    ],
+    [
+     "w_2x2_land",
+     0.87,
+     19
+    ],
+    [
+     "w_2x2_win",
+     1.33,
+     19
+    ]
+   ]
+  },
+  {
+   "name": "v6_assets_TRANSITION.skel",
+   "bones": 17,
+   "pieces": 12,
+   "springs": 0,
+   "anims": [
+    [
+     "landscape",
+     2,
+     6
+    ],
+    [
+     "portrait",
+     2,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "v6_assets_WIN.skel",
+   "bones": 192,
+   "pieces": 167,
+   "springs": 6,
+   "anims": [
+    [
+     "1-big-intro",
+     1.33,
+     65
+    ],
+    [
+     "1-big-loop",
+     2,
+     61
+    ],
+    [
+     "2-mega-intro",
+     0.67,
+     88
+    ],
+    [
+     "2-mega-loop",
+     2,
+     83
+    ],
+    [
+     "3-epic-intro",
+     0.67,
+     113
+    ],
+    [
+     "3-epic-loop",
+     2,
+     101
+    ],
+    [
+     "4-insane-intro",
+     0.67,
+     146
+    ],
+    [
+     "4-insane-loop",
+     2,
+     135
+    ],
+    [
+     "5-max-intro",
+     1.33,
+     140
+    ],
+    [
+     "5-max-loop",
+     2,
+     132
+    ],
+    [
+     "outro",
+     0,
+     1
+    ]
+   ]
+  }
+ ]
+}

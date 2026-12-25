@@ -1,0 +1,4 @@
+id,title,author,year,url,type,access_date,quality,sample_size,supports
+MS1,How top games animate,our own study,2026,studio/library/mascot/SPINE-STUDY.md,repo report,2026-12-17,A,about 15 games,"rigs, loops and movement"
+MS2,Lazy mascots against ours,our own study,2026,studio/library/mascot/LAZY-STUDY.md,repo report,2026-12-19,A,4 mascots,"moves, faces, springs"
+MS3,Mascot pose study,our own study,2026,studio/library/mascot/POSE-STUDY.md,repo report,2026-12-18,B,8 mascots,"side, stance and size"

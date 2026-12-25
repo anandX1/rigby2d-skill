@@ -1,0 +1,423 @@
+{
+ "id": "evoslot__haunted_duels",
+ "name": "Haunted Duels",
+ "studio": "evoslot",
+ "released": "2026-09-07",
+ "theme": "run-down haunted house, ghosts",
+ "tone": "spooky fun",
+ "premise": "Ghosts fight duels on the reels and the winner leaves a multiplier.",
+ "style": "flat cartoon",
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Streamer Kazlic says in their X bio they are building it; studio site lists their Kick channel; \"our new Slot Deadly Duels\" 29 Dec 2025",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/KazlicRewards/status/2005617295683690630"
+  },
+  {
+   "type": "push",
+   "status": "LIKELY",
+   "detail": "Stake $30,000 Level Up, Oct 2026 (repost seen in search text only)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://x.com/arkadiyarko"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #18 by turnover the month before release (best ever before: #17); \"Duels\" series",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 25218,
+  "players_all": 114573,
+  "bets": 4446457,
+  "turnover": 8284175,
+  "days_per_player_adj": 1.52,
+  "hold": 0.69,
+  "date": "2026-12-23",
+  "best_month": 68733,
+  "times_studio_middle": 6.4,
+  "left_two_months_after_best": 0.35,
+  "players_by_month": [
+   68733,
+   52881,
+   24098,
+   19932
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": null,
+  "win_type": "wild and symbol wins; the exact rule is not saved",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.96,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 9523810,
+   "no_win": 0.7453,
+   "above_price": 0.0138
+  },
+  {
+   "name": "ante_5",
+   "price": 3,
+   "rtp": 0.96,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 9950249,
+   "no_win": 0.7352,
+   "above_price": 0.0262,
+   "label": "Ante 5"
+  },
+  {
+   "name": "fs_1",
+   "price": 100,
+   "rtp": 0.96,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 700135,
+   "no_win": 0.1679,
+   "above_price": 0.2125,
+   "label": "free spins"
+  },
+  {
+   "name": "fs_2",
+   "price": 500,
+   "rtp": 0.96,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 9319691,
+   "no_win": 0.2712,
+   "above_price": 0.1814,
+   "label": "stronger free spins"
+  },
+  {
+   "name": "bonus_1",
+   "price": 100,
+   "rtp": 0.96,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 9009003,
+   "no_win": 0.0,
+   "above_price": 0.2372
+  },
+  {
+   "name": "bonus_2",
+   "price": 250,
+   "rtp": 0.96,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 900090,
+   "no_win": 0.0,
+   "above_price": 0.2753
+  },
+  {
+   "name": "bonus_3",
+   "price": 500,
+   "rtp": 0.96,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 20000,
+   "no_win": 0.6299,
+   "above_price": 0.1257
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "ghosts",
+   "tier": "high",
+   "picture": "cartoon ghosts",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "candelabra",
+   "tier": "high",
+   "picture": "candles with green light",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "potion bottles",
+   "tier": "high",
+   "picture": "potion bottles",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "Q, K",
+   "tier": "low",
+   "picture": "wooden letters",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "VS",
+   "tier": "special",
+   "picture": "duel symbol",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "scatter",
+   "tier": "special",
+   "picture": "haunted house",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  }
+ ],
+ "specials": [
+  {
+   "name": "VS symbols",
+   "rule": "A duel decides which multiplier the reel gets."
+  },
+  {
+   "name": "Multiplier ghosts",
+   "rule": "Ghosts can hide multipliers; x1,000 was shown in the demo."
+  },
+  {
+   "name": "Free spins ladder",
+   "rule": "Collecting 5 scatters moves one step up. Each step adds spins and promises more VS symbols on the next spin."
+  }
+ ],
+ "act": {
+  "one_sentence": "Two ghosts fight on a reel and the winner leaves its multiplier.",
+  "trigger": "a VS symbol lands",
+  "changes": "the reel becomes the winner's, with a multiplier",
+  "number": "the winning multiplier",
+  "cap": "100,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Bonus",
+   "trigger": "3 scatters",
+   "spins": "10",
+   "rule": "Free spins with the ladder.",
+   "retrigger": "5 collected scatters: next step"
+  },
+  {
+   "name": "Super bonus",
+   "trigger": "4 scatters",
+   "spins": null,
+   "rule": "Stronger start; details not saved.",
+   "retrigger": "as above"
+  },
+  {
+   "name": "Hidden bonus",
+   "trigger": "5 scatters",
+   "spins": null,
+   "rule": "Strongest start; details not saved.",
+   "retrigger": "as above"
+  }
+ ],
+ "maths": {
+  "no_win": 0.7453,
+  "below_price": 0.2409,
+  "above_price": 0.0138,
+  "median_win": null,
+  "odds": {
+   "2": 0.01341,
+   "5": 0.01224,
+   "10": 0.01016,
+   "50": 0.00519,
+   "100": 0.002746,
+   "1000": 1.42e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 96.0,
+  "bonus_median": null,
+  "sd": 38.7,
+  "median_win_band": [
+   0.5,
+   1
+  ],
+  "bonus_median_band": [
+   25,
+   50
+  ],
+  "bonus_measured_on": "bonus_1 at 100x"
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Number of rows not known.",
+  "How symbols pay (lines or ways) not known.",
+  "Pay table not saved.",
+  "What each of the five buy modes promises is not saved exactly.",
+  "No picture-by-picture study, motion, sound or timing measurement yet. Another agent is collecting its files.",
+  "Mascot: the tags say there is none; not confirmed on screen."
+ ],
+ "set": "older ten",
+ "look_tags": {
+  "look": "flat cartoon",
+  "big_face": "no",
+  "cast": "no character",
+  "dominant_colour": "green",
+  "main_mechanic": "duel"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; campaign; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

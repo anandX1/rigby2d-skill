@@ -1,0 +1,231 @@
+game,name,group,mode,price_x,rtp_pct,max_x,max_one_in,beats_price_pct,pays_nothing_pct,median_paying_round_over_price,source,players_30d,released
+vandal/hard-hat-havoc,HARD HAT HAVOC,A clean,Base game,1.0,96.7,50000.0,9100000,17.2,69.5,,demo page,12730.0,2026-11-24
+vandal/hard-hat-havoc,HARD HAT HAVOC,A clean,Ante bet,3.0,96.7,50000.0,3300000,5.6,,,demo page,12730.0,2026-11-24
+vandal/hard-hat-havoc,HARD HAT HAVOC,A clean,Swing,100.0,96.7,50000.0,3300000,26.6,,,demo page,12730.0,2026-11-24
+vandal/hard-hat-havoc,HARD HAT HAVOC,A clean,Tower,250.0,96.7,50000.0,3300000,32.0,,,demo page,12730.0,2026-11-24
+vandal/hard-hat-havoc,HARD HAT HAVOC,A clean,Dirt,500.0,96.7,50000.0,3300000,30.1,,,demo page,12730.0,2026-11-24
+coreffect-interactive/angry-balls,Angry Balls,A clean,35342,1.0,96.51,6500.0,45500000,20.0,64.0,,demo page,6500.0,2026-01-01
+coreffect-interactive/angry-balls,Angry Balls,A clean,36913,1.0,96.51,4500.0,37000000,19.7,64.0,,demo page,6500.0,2026-01-01
+coreffect-interactive/angry-balls,Angry Balls,A clean,38484,1.0,96.5,3625.0,25600000,19.4,64.0,,demo page,6500.0,2026-01-01
+coreffect-interactive/angry-balls,Angry Balls,A clean,40055,1.0,96.49,3725.0,23800000,19.4,64.0,,demo page,6500.0,2026-01-01
+coreffect-interactive/angry-balls,Angry Balls,A clean,41626,1.0,96.48,3650.0,1300000,18.7,64.0,,demo page,6500.0,2026-01-01
+coreffect-interactive/angry-balls,Angry Balls,A clean,43196,1.0,96.49,3225.0,20800000,19.5,64.0,,demo page,6500.0,2026-01-01
+coreffect-interactive/angry-balls,Angry Balls,A clean,35342 Bomb,25.0,95.94,6500.0,768000,33.9,,,demo page,6500.0,2026-01-01
+coreffect-interactive/angry-balls,Angry Balls,A clean,35342 Max Pigs,100.0,95.93,37168.0,547000,27.0,,,demo page,6500.0,2026-01-01
+coreffect-interactive/angry-balls,Angry Balls,A clean,36913 Bomb,25.0,95.95,6200.0,838000,33.8,,,demo page,6500.0,2026-01-01
+coreffect-interactive/angry-balls,Angry Balls,A clean,36913 Max Pigs,100.0,95.93,24000.0,608000,27.0,,,demo page,6500.0,2026-01-01
+mirror-image-gaming/drop-the-boss,Drop The Boss,A clean (real politician: we never do that),base,1,96.35,5147.8,11519834,14.25,70.34,0.91,exact table,10040.0,2025-06-26
+mirror-image-gaming/drop-the-boss,Drop The Boss,A clean (real politician: we never do that),ante,5,96.28,1029.56,48761236,18.63,0.0,0.578,exact table,10040.0,2025-06-26
+mirror-image-gaming/drop-the-boss,Drop The Boss,A clean (real politician: we never do that),chaos,100,96.0,54.191,525160,37.27,0.0,0.614,exact table,10040.0,2025-06-26
+black-coffee-studios/grease-monkey,Grease Monkey,A clean (studio was already top 25),Base game,1.0,96.5,20000.0,4000000,11.4,74.0,,demo page,5173.0,2026-10-31
+black-coffee-studios/grease-monkey,Grease Monkey,A clean (studio was already top 25),Bonus hunt,3.0,96.5,20000.0,1500000,3.6,,,demo page,5173.0,2026-10-31
+black-coffee-studios/grease-monkey,Grease Monkey,A clean (studio was already top 25),Superhunt,6.0,96.5,20000.0,398000,6.7,,,demo page,5173.0,2026-10-31
+black-coffee-studios/grease-monkey,Grease Monkey,A clean (studio was already top 25),Feature,500.0,96.5,20000.0,1000,19.6,,,demo page,5173.0,2026-10-31
+black-coffee-studios/grease-monkey,Grease Monkey,A clean (studio was already top 25),Regular,100.0,96.5,20000.0,20000,54.4,,,demo page,5173.0,2026-10-31
+black-coffee-studios/grease-monkey,Grease Monkey,A clean (studio was already top 25),Super bonus,250.0,96.5,20000.0,8000,25.4,,,demo page,5173.0,2026-10-31
+black-coffee-studios/grease-monkey,Grease Monkey,A clean (studio was already top 25),Mystery,500.0,96.5,20000.0,1900,11.8,,,demo page,5173.0,2026-10-31
+black-coffee-studios/grease-monkey,Grease Monkey,A clean (studio was already top 25),Crackedout,1000.0,96.5,20000.0,33,15.0,,,demo page,5173.0,2026-10-31
+black-coffee-studios/the-kraken,The Deep,A clean (own numbers call it The Deep),Base game,1.0,96.5,10000.0,1000000,14.8,65.6,,demo page,1404.0,2026-03-20
+black-coffee-studios/the-kraken,The Deep,A clean (own numbers call it The Deep),Ante1,1.25,96.5,10000.0,903000,7.3,,,demo page,1404.0,2026-03-20
+black-coffee-studios/the-kraken,The Deep,A clean (own numbers call it The Deep),Ante2,10.0,96.5,10000.0,333000,6.1,,,demo page,1404.0,2026-03-20
+black-coffee-studios/the-kraken,The Deep,A clean (own numbers call it The Deep),Bonus buy,100.0,96.5,10000.0,50000,24.1,,,demo page,1404.0,2026-03-20
+black-coffee-studios/the-kraken,The Deep,A clean (own numbers call it The Deep),Super bonus,300.0,96.5,10000.0,10000,26.9,,,demo page,1404.0,2026-03-20
+terminal-games/motherclucker,Motherclucker,"B held players, reach not explained",Ante bet,3.0,96.01,25000.0,686000,4.3,,,demo page,8075.0,2026-05-15
+terminal-games/motherclucker,Motherclucker,"B held players, reach not explained",Base game,1.0,96.01,25000.0,1900000,4.7,79.3,,demo page,8075.0,2026-05-15
+terminal-games/motherclucker,Motherclucker,"B held players, reach not explained",Bonus buy,100.0,96.01,25000.0,16000,10.8,,,demo page,8075.0,2026-05-15
+terminal-games/motherclucker,Motherclucker,"B held players, reach not explained",Max Or Nothing,1000.0,96.01,25000.0,26,3.8,,,demo page,8075.0,2026-05-15
+terminal-games/motherclucker,Motherclucker,"B held players, reach not explained",Mystery,300.0,96.01,25000.0,84000,19.4,,,demo page,8075.0,2026-05-15
+terminal-games/motherclucker,Motherclucker,"B held players, reach not explained",Super bonus,300.0,96.01,25000.0,5694,19.9,,,demo page,8075.0,2026-05-15
+daedalus/dead-canyon,Dead Canyon,"B held players, reach not explained",Base game,1.0,96.7,50000.0,10000000,7.1,80.7,,demo page,5340.0,2026-07-24
+daedalus/dead-canyon,Dead Canyon,"B held players, reach not explained",Ante bet,2.0,96.7,50000.0,5000000,4.0,,,demo page,5340.0,2026-07-24
+daedalus/dead-canyon,Dead Canyon,"B held players, reach not explained",Bonus buy,100.0,96.7,50000.0,20000,28.8,,,demo page,5340.0,2026-07-24
+daedalus/dead-canyon,Dead Canyon,"B held players, reach not explained",Super bonus,400.0,96.7,50000.0,8333,26.7,,,demo page,5340.0,2026-07-24
+daedalus/dead-canyon,Dead Canyon,"B held players, reach not explained",Epic,800.0,96.7,50000.0,4167,32.7,,,demo page,5340.0,2026-07-24
+daedalus/dead-canyon,Dead Canyon,"B held players, reach not explained",Mystery,400.0,96.7,50000.0,990,18.9,,,demo page,5340.0,2026-07-24
+daedalus/dead-canyon,Dead Canyon,"B held players, reach not explained",Boot Hill,500.0,96.7,50000.0,20000,25.7,,,demo page,5340.0,2026-07-24
+daedalus/dead-canyon,Dead Canyon,"B held players, reach not explained",Dead Mans Hand,1000.0,96.7,50000.0,800,29.8,,,demo page,5340.0,2026-07-24
+terminal-games/immortal,Immortal,"B held players, reach not explained",Ante bet,3.0,96.7,500000.0,8700000,3.3,,,demo page,9595.0,2026-10-15
+terminal-games/immortal,Immortal,"B held players, reach not explained",Base game,1.0,96.7,500000.0,26400000,1.2,83.0,,demo page,9595.0,2026-10-15
+terminal-games/immortal,Immortal,"B held players, reach not explained",Bonus buy,100.0,96.7,500000.0,500000,31.0,,,demo page,9595.0,2026-10-15
+terminal-games/immortal,Immortal,"B held players, reach not explained",Mult 32,100.0,96.7,500000.0,385000,8.5,,,demo page,9595.0,2026-10-15
+terminal-games/immortal,Immortal,"B held players, reach not explained",Mult 4096,5000.0,96.7,500000.0,3000,21.9,,,demo page,9595.0,2026-10-15
+terminal-games/immortal,Immortal,"B held players, reach not explained",Mystery,500.0,96.7,500000.0,13000,16.1,,,demo page,9595.0,2026-10-15
+terminal-games/immortal,Immortal,"B held players, reach not explained",Omega,1000.0,96.7,500000.0,10000,20.0,,,demo page,9595.0,2026-10-15
+terminal-games/immortal,Immortal,"B held players, reach not explained",Super bonus,300.0,96.7,500000.0,185000,19.0,,,demo page,9595.0,2026-10-15
+donut-gaming/ganja-snail,Ganja Snail,C tied to Stake or a streamer: craft example only,base,1,96.7,50000.0,10000055,7.6,89.2,2.0,exact table,177747.0,2026-07-28
+donut-gaming/ganja-snail,Ganja Snail,C tied to Stake or a streamer: craft example only,bonus_chance,3,96.7,16666.666666666668,3333338,4.74,85.99,0.685,exact table,177747.0,2026-07-28
+donut-gaming/ganja-snail,Ganja Snail,C tied to Stake or a streamer: craft example only,bonus,100,96.7,500.0,31250,21.54,0.0,0.385,exact table,177747.0,2026-07-28
+donut-gaming/ganja-snail,Ganja Snail,C tied to Stake or a streamer: craft example only,super,300,96.7,166.66666666666666,10417,27.68,0.0,0.406,exact table,177747.0,2026-07-28
+donut-gaming/ganja-snail,Ganja Snail,C tied to Stake or a streamer: craft example only,random_bonus,500,96.7,100.0,2326,14.74,59.93,0.667,exact table,177747.0,2026-07-28
+donut-gaming/ganja-snail,Ganja Snail,C tied to Stake or a streamer: craft example only,berserk_spin,500,96.7,100.0,1667,18.99,71.69,1.527,exact table,177747.0,2026-07-28
+donut-gaming/ganja-snail,Ganja Snail,C tied to Stake or a streamer: craft example only,copium_spin,2000,96.7,25.0,26,3.87,96.13,25.0,exact table,177747.0,2026-07-28
+valkyrie/odins-vault,Odins Vault,C tied to Stake or a streamer: craft example only,base,1,96.7,500000.0,26366441,1.07,95.2,0.198,exact table,74525.0,2026-08-15
+valkyrie/odins-vault,Odins Vault,C tied to Stake or a streamer: craft example only,ante,3,96.7,166666.66666666666,8704811,2.9,93.98,0.624,exact table,74525.0,2026-08-15
+valkyrie/odins-vault,Odins Vault,C tied to Stake or a streamer: craft example only,degenante,25,96.7,20000.0,1110441,2.48,91.74,0.028,exact table,74525.0,2026-08-15
+valkyrie/odins-vault,Odins Vault,C tied to Stake or a streamer: craft example only,bonus,200,96.7,2500.0,800438,18.8,0.0,0.609,exact table,74525.0,2026-08-15
+valkyrie/odins-vault,Odins Vault,C tied to Stake or a streamer: craft example only,superbonus,1000,96.7,500.0,30925,21.47,0.0,0.479,exact table,74525.0,2026-08-15
+valkyrie/odins-vault,Odins Vault,C tied to Stake or a streamer: craft example only,tricksterspin,75,96.7,6666.666666666667,389501,5.61,82.94,0.017,exact table,74525.0,2026-08-15
+valkyrie/odins-vault,Odins Vault,C tied to Stake or a streamer: craft example only,fuspin,5000,96.7,100.0,4869,21.67,0.0,0.211,exact table,74525.0,2026-08-15
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,base,1,96.7,20000.0,4000001,3.96,83.23,0.608,exact table,41185.0,2026-09-22
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,ante-one,5,96.7,4000.0,40000139,3.17,82.33,0.404,exact table,41185.0,2026-09-22
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,ante-two,10,96.7,2000.0,20000034,6.2,81.67,0.384,exact table,41185.0,2026-09-22
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,ante-three,25,96.7,800.0,8000005,13.92,79.33,1.435,exact table,41185.0,2026-09-22
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,ante-four,100,96.7,200.0,2000,21.49,0.0,0.289,exact table,41185.0,2026-09-22
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,ante-five,200,96.7,100.0,1000,22.22,0.0,0.247,exact table,41185.0,2026-09-22
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,ante-six,300,96.7,66.66666666666667,667,25.43,0.0,0.294,exact table,41185.0,2026-09-22
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,ante-seven,1000,96.7,20.0,21,4.83,95.17,20.0,exact table,41185.0,2026-09-22
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,ante-eight,2000,96.7,10.0,10,9.67,90.33,10.0,exact table,41185.0,2026-09-22
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,ante-nine,3000,96.7,6.666666666666667,7,14.5,85.5,6.667,exact table,41185.0,2026-09-22
+twist/40-tongue-game,Tongue Game,C tied to Stake or a streamer: craft example only,bonus-one,500,96.7,40.0,20000,33.83,0.0,0.235,exact table,41185.0,2026-09-22
+evoslot/haunted_duels,Haunted Duels,C tied to Stake or a streamer: craft example only,base,1,96.0,100000.0,9523810,1.38,74.53,0.609,exact table,25218.0,2026-09-07
+evoslot/haunted_duels,Haunted Duels,C tied to Stake or a streamer: craft example only,ante_5,3,96.0,33333.333333333336,9950249,2.62,73.52,0.1,exact table,25218.0,2026-09-07
+evoslot/haunted_duels,Haunted Duels,C tied to Stake or a streamer: craft example only,fs_1,100,96.0,1000.0,700135,21.25,16.79,0.4,exact table,25218.0,2026-09-07
+evoslot/haunted_duels,Haunted Duels,C tied to Stake or a streamer: craft example only,fs_2,500,96.0,200.0,9319691,18.14,27.12,0.347,exact table,25218.0,2026-09-07
+evoslot/haunted_duels,Haunted Duels,C tied to Stake or a streamer: craft example only,bonus_1,100,96.0,1000.0,9009003,23.72,0.0,0.414,exact table,25218.0,2026-09-07
+evoslot/haunted_duels,Haunted Duels,C tied to Stake or a streamer: craft example only,bonus_2,250,96.0,400.0,900090,27.53,0.0,0.422,exact table,25218.0,2026-09-07
+evoslot/haunted_duels,Haunted Duels,C tied to Stake or a streamer: craft example only,bonus_3,500,96.0,200.0,20000,12.57,62.99,0.375,exact table,25218.0,2026-09-07
+donut-gaming/rack-city-baddies,Rack City Baddies,C tied to Stake or a streamer: craft example only,base,1,96.7,25000.0,20299906,2.39,91.2,0.256,exact table,16351.0,2026-10-03
+donut-gaming/rack-city-baddies,Rack City Baddies,C tied to Stake or a streamer: craft example only,bonus_chance,3,96.7,8333.333333333334,5357138,4.91,93.33,4.522,exact table,16351.0,2026-10-03
+donut-gaming/rack-city-baddies,Rack City Baddies,C tied to Stake or a streamer: craft example only,bonus,100,96.7,250.0,15625,31.57,0.0,0.478,exact table,16351.0,2026-10-03
+donut-gaming/rack-city-baddies,Rack City Baddies,C tied to Stake or a streamer: craft example only,super,300,96.7,83.33333333333333,5208,28.05,0.0,0.542,exact table,16351.0,2026-10-03
+donut-gaming/rack-city-baddies,Rack City Baddies,C tied to Stake or a streamer: craft example only,god_spin,500,96.7,50.0,833,14.98,71.63,1.529,exact table,16351.0,2026-10-03
+donut-gaming/rack-city-baddies,Rack City Baddies,C tied to Stake or a streamer: craft example only,random_bonus,500,96.7,50.0,33775,13.45,58.0,0.362,exact table,16351.0,2026-10-03
+donut-gaming/rack-city-baddies,Rack City Baddies,C tied to Stake or a streamer: craft example only,classic_box,150,96.7,166.66666666666666,27636,27.9,0.0,0.547,exact table,16351.0,2026-10-03
+donut-gaming/rack-city-baddies,Rack City Baddies,C tied to Stake or a streamer: craft example only,super_box,350,96.7,71.42857142857143,1168,25.43,0.0,0.499,exact table,16351.0,2026-10-03
+donut-gaming/rack-city-baddies,Rack City Baddies,C tied to Stake or a streamer: craft example only,cheatcode_box,1000,96.7,25.0,571,16.0,84.0,5.14,exact table,16351.0,2026-10-03
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,BASE,1,96.7,50000.0,4000000,7.63,80.54,0.78,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,ANTE,3,96.7,16666.666666666668,1799856,7.29,80.62,0.559,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SUPERANTE,6,96.7,8333.333333333334,599952,5.09,82.4,0.337,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,EPICANTE,20,96.7,2500.0,166667,4.92,82.09,0.214,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SPECIALX,1000,96.7,50.0,2999,32.9,25.0,0.882,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SUPER,300,96.7,166.66666666666666,11999,28.16,0.0,0.542,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,MYSTERY,500,96.7,100.0,4000,24.67,50.0,0.987,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,BASE_VLOW,1,96.7,50000.0,19500000,17.21,49.75,0.699,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,ANTE_VLOW,3,96.7,16666.666666666668,8774298,14.73,51.88,0.467,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SUPERANTE_VLOW,6,96.7,8333.333333333334,2924766,9.53,56.35,0.251,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,EPICANTE_VLOW,20,96.7,2500.0,812500,7.02,57.93,0.134,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SPECIALX_VLOW,1000,96.7,50.0,29994,38.72,5.0,0.914,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SUPER_VLOW,300,96.7,166.66666666666666,59995,35.68,0.0,0.865,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,MYSTERY_VLOW,500,96.7,100.0,40000,30.36,0.0,0.717,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,BASE_LOW,1,96.7,50000.0,9000000,11.81,67.61,0.699,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,ANTE_LOW,3,96.7,16666.666666666668,4049676,10.57,68.52,0.502,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SUPERANTE_LOW,6,96.7,8333.333333333334,1349892,7.12,71.39,0.28,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,EPICANTE_LOW,20,96.7,2500.0,375000,5.85,71.97,0.161,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SPECIALX_LOW,1000,96.7,50.0,7499,37.74,15.0,0.914,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SUPER_LOW,300,96.7,166.66666666666666,23998,32.96,0.0,0.749,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,MYSTERY_LOW,500,96.7,100.0,10000,28.39,30.0,0.828,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,BASE_HIGH,1,96.7,50000.0,4000000,4.18,90.51,0.9,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,ANTE_HIGH,3,96.7,16666.666666666668,1799856,4.53,90.0,0.802,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SUPERANTE_HIGH,6,96.7,8333.333333333334,599952,3.45,90.84,0.484,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,EPICANTE_HIGH,20,96.7,2500.0,166667,4.13,89.87,0.457,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SPECIALX_HIGH,1000,96.7,50.0,2727,30.44,35.0,0.914,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SUPER_HIGH,300,96.7,166.66666666666666,6000,22.78,0.0,0.339,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,MYSTERY_HIGH,500,96.7,100.0,2857,22.47,60.0,1.145,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,BASE_EXTREME,1,96.7,50000.0,4000000,1.93,96.54,1.303,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,ANTE_EXTREME,3,96.7,16666.666666666668,1799856,2.64,95.77,2.637,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SUPERANTE_EXTREME,6,96.7,8333.333333333334,599952,2.33,95.96,1.823,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,EPICANTE_EXTREME,20,96.7,2500.0,166667,3.61,94.53,7.562,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SPECIALX_EXTREME,1000,96.7,50.0,800,27.95,45.0,1.018,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,SUPER_EXTREME,300,96.7,166.66666666666666,4000,18.49,0.0,0.205,exact table,21276.0,2026-10-18
+paperclip/lazy-vampire,Lazy Vampire,C tied to Stake or a streamer: craft example only,MYSTERY_EXTREME,500,96.7,100.0,990,10.0,90.0,8.287,exact table,21276.0,2026-10-18
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,BASE,1,96.7,25000.0,2000000,6.25,80.55,0.508,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,ANTE,3,96.7,8333.333333333334,900901,6.35,80.65,0.419,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SUPERANTE,6,96.7,4166.666666666667,300300,5.06,81.74,0.26,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,EPICANTE,20,96.7,1250.0,83333,4.08,82.57,0.144,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SPECIALX,1000,96.7,25.0,1500,31.67,0.0,0.594,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SUPER,300,96.7,83.33333333333333,6000,27.96,0.0,0.542,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,MYSTERY,500,96.7,50.0,2500,20.73,49.0,0.717,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,BASE_VLOW,1,96.7,25000.0,19500000,14.05,49.75,0.454,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,ANTE_VLOW,3,96.7,8333.333333333334,8783784,12.54,51.88,0.312,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SUPERANTE_VLOW,6,96.7,4166.666666666667,2927928,7.7,56.63,0.175,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,EPICANTE_VLOW,20,96.7,1250.0,812500,6.07,58.13,0.097,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SPECIALX_VLOW,1000,96.7,25.0,6000,37.82,0.0,0.851,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SUPER_VLOW,300,96.7,83.33333333333333,30000,36.13,0.0,0.865,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,MYSTERY_VLOW,500,96.7,50.0,12000,11.59,20.0,0.644,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,BASE_LOW,1,96.7,25000.0,9000000,9.65,67.61,0.454,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,ANTE_LOW,3,96.7,8333.333333333334,4054054,9.1,68.52,0.363,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SUPERANTE_LOW,6,96.7,4166.666666666667,1351351,6.33,71.12,0.21,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,EPICANTE_LOW,20,96.7,1250.0,375000,5.0,72.27,0.116,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SPECIALX_LOW,1000,96.7,25.0,3000,35.42,0.0,0.764,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SUPER_LOW,300,96.7,83.33333333333333,12000,33.33,0.0,0.749,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,MYSTERY_LOW,500,96.7,50.0,5000,21.06,35.0,0.692,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,BASE_HIGH,1,96.7,25000.0,2500000,3.47,90.51,0.609,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,ANTE_HIGH,3,96.7,8333.333333333334,1126126,4.06,90.0,0.601,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SUPERANTE_HIGH,6,96.7,4166.666666666667,375375,3.94,89.97,0.447,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,EPICANTE_HIGH,20,96.7,1250.0,104167,3.29,90.51,0.257,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SPECIALX_HIGH,1000,96.7,25.0,1000,29.81,10.0,0.514,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SUPER_HIGH,300,96.7,83.33333333333333,3000,23.14,0.0,0.365,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,MYSTERY_HIGH,500,96.7,50.0,1500,18.95,60.0,0.859,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,BASE_EXTREME,1,96.7,25000.0,4000000,1.68,96.53,0.937,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,ANTE_EXTREME,3,96.7,8333.333333333334,1801802,2.49,95.74,1.977,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SUPERANTE_EXTREME,6,96.7,4166.666666666667,600601,3.02,95.11,8.565,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,EPICANTE_EXTREME,20,96.7,1250.0,166667,2.67,95.39,5.279,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SPECIALX_EXTREME,1000,96.7,25.0,600,28.79,25.0,0.573,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,SUPER_EXTREME,300,96.7,83.33333333333333,1500,19.5,0.0,0.283,exact table,21980.0,2026-11-02
+paperclip/midas-squares,Midas Squares,left out as proof (tied or pushed): craft example only,MYSTERY_EXTREME,500,96.7,50.0,800,20.0,80.0,3.753,exact table,21980.0,2026-11-02
+twist/48-bank-basher-2,Bank Basher 2 Vegas,left out as proof (tied or pushed): craft example only,base,1,96.61,20000.0,21474529,10.09,85.49,1.509,exact table,16517.0,2026-10-14
+twist/48-bank-basher-2,Bank Basher 2 Vegas,left out as proof (tied or pushed): craft example only,super-ante,5,96.66,4000.0,4294915,3.08,85.5,0.518,exact table,16517.0,2026-10-14
+twist/48-bank-basher-2,Bank Basher 2 Vegas,left out as proof (tied or pushed): craft example only,ante,50,96.69,400.0,401394,12.2,31.33,0.325,exact table,16517.0,2026-10-14
+twist/48-bank-basher-2,Bank Basher 2 Vegas,left out as proof (tied or pushed): craft example only,mike-ante,20,96.68,1000.0,1022594,7.34,85.21,0.973,exact table,16517.0,2026-10-14
+twist/48-bank-basher-2,Bank Basher 2 Vegas,left out as proof (tied or pushed): craft example only,bonus,200,96.7,100.0,100115,30.18,0.0,0.396,exact table,16517.0,2026-10-14
+twist/48-bank-basher-2,Bank Basher 2 Vegas,left out as proof (tied or pushed): craft example only,super-bonus,500,96.7,40.0,40027,34.17,0.0,0.466,exact table,16517.0,2026-10-14
+coreffect-interactive/candy-swipe,Candy Swipe MatchWin™,"C pushed by a $50,000 Stake draw: craft example only",base,1,96.61,49519.5,7476635514,4.9,7.17,0.352,exact table,59564.0,2026-10-14
+coreffect-interactive/candy-swipe,Candy Swipe MatchWin™,"C pushed by a $50,000 Stake draw: craft example only",ante,2,96.61,24982.9,724506430,5.02,7.17,0.176,exact table,59564.0,2026-10-14
+coreffect-interactive/candy-swipe,Candy Swipe MatchWin™,"C pushed by a $50,000 Stake draw: craft example only",ice_bonus,100,96.6,481.17949999999996,3527026,25.13,0.0,0.533,exact table,59564.0,2026-10-14
+coreffect-interactive/candy-swipe,Candy Swipe MatchWin™,"C pushed by a $50,000 Stake draw: craft example only",multi_bonus,1000,96.4,49.99995,39309013,26.0,0.0,0.445,exact table,59564.0,2026-10-14
+coreffect-interactive/candy-swipe,Candy Swipe MatchWin™,"C pushed by a $50,000 Stake draw: craft example only",feature_move,50,96.6,989.9989999999999,59048434,13.58,0.0,0.262,exact table,59564.0,2026-10-14
+paperclip/zephyrs-blessing,Zephyrs Blessing,sibling (Paperclip),Base game,1.0,96.0,25000.0,2000000,6.3,80.5,,demo page,2473.0,2026-08-31
+paperclip/zephyrs-blessing,Zephyrs Blessing,sibling (Paperclip),Ante bet,3.0,96.0,25000.0,896000,5.3,,,demo page,2473.0,2026-08-31
+paperclip/zephyrs-blessing,Zephyrs Blessing,sibling (Paperclip),Superante,6.0,96.0,25000.0,300000,3.7,,,demo page,2473.0,2026-08-31
+paperclip/zephyrs-blessing,Zephyrs Blessing,sibling (Paperclip),Special,250.0,96.0,25000.0,4000,19.0,,,demo page,2473.0,2026-08-31
+paperclip/zephyrs-blessing,Zephyrs Blessing,sibling (Paperclip),Specialx,1000.0,96.0,25000.0,1500,27.1,,,demo page,2473.0,2026-08-31
+paperclip/zephyrs-blessing,Zephyrs Blessing,sibling (Paperclip),Bonus buy,100.0,96.0,25000.0,10000,28.0,,,demo page,2473.0,2026-08-31
+paperclip/zephyrs-blessing,Zephyrs Blessing,sibling (Paperclip),Super bonus,300.0,96.0,25000.0,6000,30.3,,,demo page,2473.0,2026-08-31
+paperclip/zephyrs-blessing,Zephyrs Blessing,sibling (Paperclip),Mystery,300.0,96.0,25000.0,3333,26.5,,,demo page,2473.0,2026-08-31
+donut-gaming/cattle-clash,Cattle Clash,"sibling of Ganja Snail, Rack City",Base game,1.0,96.7,25000.0,5000000,2.8,89.5,,demo page,7237.0,2026-06-19
+donut-gaming/cattle-clash,Cattle Clash,"sibling of Ganja Snail, Rack City",Bonus Chance,3.0,96.7,25000.0,1700000,2.4,,,demo page,7237.0,2026-06-19
+donut-gaming/cattle-clash,Cattle Clash,"sibling of Ganja Snail, Rack City",Bonus buy,100.0,96.7,25000.0,8333,19.0,,,demo page,7237.0,2026-06-19
+donut-gaming/cattle-clash,Cattle Clash,"sibling of Ganja Snail, Rack City",Super bonus,300.0,96.7,25000.0,4167,25.2,,,demo page,7237.0,2026-06-19
+donut-gaming/cattle-clash,Cattle Clash,"sibling of Ganja Snail, Rack City",Random Bonus,300.0,96.7,25000.0,1074,15.3,,,demo page,7237.0,2026-06-19
+donut-gaming/cattle-clash,Cattle Clash,"sibling of Ganja Snail, Rack City",Cheatcode Chance,10.0,96.7,25000.0,20000,1.2,,,demo page,7237.0,2026-06-19
+twist/46-clock,Clock,sibling of Tongue Game,Base game,1.0,96.7,20000.0,10000000,3.0,85.7,,demo page,4912.0,2026-10-28
+twist/46-clock,Clock,sibling of Tongue Game,Ante bet,5.0,96.7,20000.0,2000000,5.9,,,demo page,4912.0,2026-10-28
+twist/46-clock,Clock,sibling of Tongue Game,Ante Two,25.0,96.7,20000.0,400000,16.5,,,demo page,4912.0,2026-10-28
+twist/46-clock,Clock,sibling of Tongue Game,Bonus buy,200.0,96.7,20000.0,50000,31.9,,,demo page,4912.0,2026-10-28
+twist/58-samurai-dogs-2,Samurai Dogs 2,sibling of Tongue Game,Base game,1.0,96.7,10000.0,1000000,5.1,82.8,,demo page,1236.0,2026-08-10
+twist/58-samurai-dogs-2,Samurai Dogs 2,sibling of Tongue Game,Ante One,5.0,96.7,10000.0,2000000,3.4,,,demo page,1236.0,2026-08-10
+twist/58-samurai-dogs-2,Samurai Dogs 2,sibling of Tongue Game,Ante Two,10.0,96.7,10000.0,1000000,7.7,,,demo page,1236.0,2026-08-10
+twist/58-samurai-dogs-2,Samurai Dogs 2,sibling of Tongue Game,Ante Three,25.0,96.7,10000.0,400000,20.1,,,demo page,1236.0,2026-08-10
+twist/58-samurai-dogs-2,Samurai Dogs 2,sibling of Tongue Game,Ante Four,200.0,96.7,10000.0,500,13.1,,,demo page,1236.0,2026-08-10
+twist/58-samurai-dogs-2,Samurai Dogs 2,sibling of Tongue Game,Ante Five,400.0,96.7,10000.0,250,13.2,,,demo page,1236.0,2026-08-10
+twist/58-samurai-dogs-2,Samurai Dogs 2,sibling of Tongue Game,Ante Six,600.0,96.7,10000.0,167,17.6,,,demo page,1236.0,2026-08-10
+twist/58-samurai-dogs-2,Samurai Dogs 2,sibling of Tongue Game,Ante Seven,800.0,96.7,10000.0,125,22.6,,,demo page,1236.0,2026-08-10
+twist/58-samurai-dogs-2,Samurai Dogs 2,sibling of Tongue Game,Ante Eight,1000.0,96.7,10000.0,100,21.2,,,demo page,1236.0,2026-08-10
+twist/58-samurai-dogs-2,Samurai Dogs 2,sibling of Tongue Game,Bonus One,500.0,96.7,10000.0,20000,25.6,,,demo page,1236.0,2026-08-10
+paperclip/toon-biker,Toon Biker,sibling of Lazy Vampire,Base game,1.0,96.0,20000.0,4000000,8.0,80.4,,demo page,2866.0,2026-06-22
+paperclip/toon-biker,Toon Biker,sibling of Lazy Vampire,Ante bet,3.0,96.0,20000.0,2000000,6.6,,,demo page,2866.0,2026-06-22
+paperclip/toon-biker,Toon Biker,sibling of Lazy Vampire,Superante,6.0,96.01,20000.0,301000,7.3,,,demo page,2866.0,2026-06-22
+paperclip/toon-biker,Toon Biker,sibling of Lazy Vampire,Special,250.0,96.0,20000.0,3002,21.8,,,demo page,2866.0,2026-06-22
+paperclip/toon-biker,Toon Biker,sibling of Lazy Vampire,Specialx,1000.0,96.0,20000.0,221,18.5,,,demo page,2866.0,2026-06-22
+paperclip/toon-biker,Toon Biker,sibling of Lazy Vampire,Bonus buy,100.0,96.0,20000.0,5002,22.9,,,demo page,2866.0,2026-06-22
+paperclip/toon-biker,Toon Biker,sibling of Lazy Vampire,Super bonus,300.0,96.0,20000.0,4002,24.0,,,demo page,2866.0,2026-06-22
+paperclip/toon-biker,Toon Biker,sibling of Lazy Vampire,Mystery,500.0,96.0,20000.0,2001,22.1,,,demo page,2866.0,2026-06-22
+valkyrie/tiki-wiki-wild,Tiki Wiki Wild,sibling of Odin's Vault,Base game,1.0,96.7,2000.0,77000,4.2,91.6,,demo page,3572.0,2026-07-28
+valkyrie/tiki-wiki-wild,Tiki Wiki Wild,sibling of Odin's Vault,Ante bet,1.5,96.7,2000.0,51000,3.5,,,demo page,3572.0,2026-07-28
+evoslot/pumpoween,PumpOween,sibling of Haunted Duels,Base game,1.0,96.35,67666.0,4700000,11.7,74.0,,demo page,1665.0,2026-10-26
+evoslot/pumpoween,PumpOween,sibling of Haunted Duels,Ante bet,3.0,96.35,67666.0,1600000,2.9,,,demo page,1665.0,2026-10-26
+evoslot/pumpoween,PumpOween,sibling of Haunted Duels,Bonus 1,150.0,96.35,67666.0,101000,38.7,,,demo page,1665.0,2026-10-26
+evoslot/pumpoween,PumpOween,sibling of Haunted Duels,Bonus 2,300.0,96.35,67666.0,13000,38.0,,,demo page,1665.0,2026-10-26
+evoslot/pumpoween,PumpOween,sibling of Haunted Duels,Bonus 3,500.0,96.35,67666.0,6225,17.2,,,demo page,1665.0,2026-10-26
+evoslot/pumpoween,PumpOween,sibling of Haunted Duels,Fs 1,300.0,96.35,67666.0,16000,8.6,,,demo page,1665.0,2026-10-26
+evoslot/pumpoween,PumpOween,sibling of Haunted Duels,Fs 2,1100.0,96.35,67666.0,4000,25.5,,,demo page,1665.0,2026-10-26
+coreffect-interactive/bouncy-skelly,Bouncy Skelly,"sibling of Candy Swipe, Angry Balls",Bs10240000,100.0,96.5,12500.0,20000000,49.5,,,demo page,5517.0,2026-10-29
+coreffect-interactive/bouncy-skelly,Bouncy Skelly,"sibling of Candy Swipe, Angry Balls",Bs10240001,100.0,96.5,12500.0,20000000,47.9,,,demo page,5517.0,2026-10-29
+coreffect-interactive/bouncy-skelly,Bouncy Skelly,"sibling of Candy Swipe, Angry Balls",Bs10240002,100.0,96.5,12500.0,20000000,49.5,,,demo page,5517.0,2026-10-29
+coreffect-interactive/bouncy-skelly,Bouncy Skelly,"sibling of Candy Swipe, Angry Balls",Bs10240003,100.0,96.5,12500.0,20000000,49.5,,,demo page,5517.0,2026-10-29
+coreffect-interactive/bouncy-skelly,Bouncy Skelly,"sibling of Candy Swipe, Angry Balls",Bs10240004,100.0,96.5,12500.0,20000000,49.5,,,demo page,5517.0,2026-10-29
+coreffect-interactive/bouncy-skelly,Bouncy Skelly,"sibling of Candy Swipe, Angry Balls",Bs10240005,100.0,96.5,12500.0,20000000,49.5,,,demo page,5517.0,2026-10-29
+coreffect-interactive/bouncy-skelly,Bouncy Skelly,"sibling of Candy Swipe, Angry Balls",Bs10240006,100.0,96.5,12500.0,20000000,47.7,,,demo page,5517.0,2026-10-29
+coreffect-interactive/bouncy-skelly,Bouncy Skelly,"sibling of Candy Swipe, Angry Balls",Bs10240007,100.0,96.5,12500.0,20000000,49.5,,,demo page,5517.0,2026-10-29
+coreffect-interactive/bouncy-skelly,Bouncy Skelly,"sibling of Candy Swipe, Angry Balls",Bs10240100,100.0,96.5,12500.0,20000000,49.5,,,demo page,5517.0,2026-10-29
+coreffect-interactive/bouncy-skelly,Bouncy Skelly,"sibling of Candy Swipe, Angry Balls",Bs10240101,100.0,96.5,12500.0,20000000,47.7,,,demo page,5517.0,2026-10-29

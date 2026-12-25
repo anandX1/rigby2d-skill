@@ -1,0 +1,12 @@
+id,claim,number,source_ids,label,confidence,limits
+MAC1,"In 8 of 10 top slots a win of 100 times the bet or more lands between 1 in 447 and 1 in 1,142 spins; the middle is 1 in 700.",1 in 700,MA1,MEASURED,high,98 full tables from the charts of December 2026.
+MAC2,A top slot beats the bet on about 1 in 13 spins; 8 of 10 sit between 1 in 7 and 1 in 39.,1 in 13,MA1,MEASURED,high,98 full tables.
+MAC3,About three quarters of the money a top slot pays comes from wins of 10 times the bet or more.,76% (58-90%),MA1,MEASURED,high,98 full tables.
+MAC4,The studio alone explains about 37% of the difference in players between games.,37%,MA1,MEASURED,medium,"A link, not a cause; many big studios had help (see topic market)."
+MAC5,"Inside one studio, how often spins win has almost no link with players.",0.0,MA1,MEASURED,medium,Games older than 35 days.
+MAC6,"Inside one studio, more ways to play and a bigger top prize go with slightly more players.",+0.33 and +0.27,MA1,MEASURED,medium,"Weak links: 0 is none, 1 is perfect."
+MAC7,After 2 to 4 weeks the middle new game has about 10% of its first-week players left.,10%,MA1,MEASURED,high,Games released before 17 December 2026.
+MAC8,"The usual menu is 1x (all), 100x (72%), 500x (70%), 3x (65%), 1,000x (46%), 300x (41%).",,MA1,MEASURED,high,79 slots.
+MAC9,A classic ride game pays nothing on 64 to 79% of rounds and beats the bet on 14 to 26%.,64-79% and 14-26%,MA2,MEASURED,high,"Drop the Boss, Angry Balls, Cut N Crash and similar."
+MAC10,A 100x buy in burst games beats its price 23 to 41% of the time.,23-41%,MA2,MEASURED,high,18 burst games.
+MAC11,"Every mode must return 96.0 to 96.7%, and about 90% empty results may be a reason for rejection.",96.0-96.7%,MA3,SOURCE,high,Rules read on 25 December 2026; they change.

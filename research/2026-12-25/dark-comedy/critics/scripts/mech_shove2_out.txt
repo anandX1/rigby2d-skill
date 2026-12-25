@@ -1,0 +1,5 @@
+as published: spins return 0.622 +- 0.008, in 0.10x steps 0.622; nothing 81.3%; act 1 in 9; above the price 10.8%; acts at or below the price 17%; wins made by the act 60%; shoves per act 6.4; 10x+ 1 in 82
+changed: always the last shove: spins return 0.680 +- 0.008, in 0.10x steps 0.679; nothing 76.3%; act 1 in 6; above the price 12.3%; acts at or below the price 34%; wins made by the act 69%; shoves per act 4.6; 10x+ 1 in 82
+changed, pays cut to the old return: spins return 0.616 +- 0.007, in 0.10x steps 0.617; nothing 76.2%; act 1 in 6; above the price 12.3%; acts at or below the price 34%; wins made by the act 69%; shoves per act 4.6; 10x+ 1 in 103
+Topple pays in 0.10x steps, no tray: 3: 0.0x, 4: 0.1x, 5: 0.2x, 6: 0.3x, 7: 0.5x, 8: 0.7x, 9: 0.8x, 10: 1.0x, 12: 1.5x, 15: 2.3x, 20: 3.9x
+time 4s

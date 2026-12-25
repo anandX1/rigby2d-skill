@@ -1,0 +1,599 @@
+{
+ "id": "twist__48-bank-basher-2",
+ "name": "Bank Basher 2 Vegas",
+ "studio": "twist",
+ "released": "2026-10-14",
+ "theme": "boxers wreck a Las Vegas casino",
+ "tone": "slapstick violence, no blood",
+ "premise": "Two boxers walk into a casino and punch everyone and everything on the board.",
+ "style": "flat cartoon with plum outlines and two-tone shading",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Easygo's first in-house studio; part of the Juice spin-off since 9 Sep 2026",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #4 by turnover the month before release (best ever before: #3); sequel to Bank Basher",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 16517,
+  "players_all": 62471,
+  "bets": 8653875,
+  "turnover": 32158030,
+  "days_per_player_adj": 1.56,
+  "hold": 0.69,
+  "date": "2026-12-23",
+  "best_month": 46618,
+  "times_studio_middle": 1.2,
+  "left_two_months_after_best": 0.27,
+  "players_by_month": [
+   46618,
+   20365,
+   12630
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 4,
+  "win_type": "lines, left to right",
+  "lines": 24
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.9661,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 21474529,
+   "no_win": 0.8549,
+   "above_price": 0.1009
+  },
+  {
+   "name": "super-ante",
+   "price": 5,
+   "rtp": 0.9666,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 4294915,
+   "no_win": 0.855,
+   "above_price": 0.0308
+  },
+  {
+   "name": "ante",
+   "price": 50,
+   "rtp": 0.9669,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 401394,
+   "no_win": 0.3133,
+   "above_price": 0.122
+  },
+  {
+   "name": "mike-ante",
+   "price": 20,
+   "rtp": 0.9668,
+   "max": 20000,
+   "guarantees": null,
+   "max_one_in": 1022594,
+   "no_win": 0.8521,
+   "above_price": 0.0734
+  },
+  {
+   "name": "bonus",
+   "price": 200,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "hold and re-spin",
+   "max_one_in": 100115,
+   "no_win": 0.0,
+   "above_price": 0.3018
+  },
+  {
+   "name": "super-bonus",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 20000,
+   "guarantees": "stronger hold and re-spin",
+   "max_one_in": 40027,
+   "no_win": 0.0,
+   "above_price": 0.3417
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "rich lady",
+   "tier": "high",
+   "picture": "old lady with cat-eye glasses and pearls",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 2
+  },
+  {
+   "name": "card player",
+   "tier": "high",
+   "picture": "old man in a visor",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 2
+  },
+  {
+   "name": "guard",
+   "tier": "high",
+   "picture": "security guard with baton",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 2
+  },
+  {
+   "name": "clerk",
+   "tier": "high",
+   "picture": "nervous clerk",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 2
+  },
+  {
+   "name": "roulette wheel, cards, bust, martini",
+   "tier": "low",
+   "picture": "casino objects",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": 2
+  },
+  {
+   "name": "boxer, blue gloves",
+   "tier": "special",
+   "picture": "wild that punches",
+   "frame": null,
+   "idle": 2,
+   "land": 0.5,
+   "win": null
+  },
+  {
+   "name": "boxer, red gloves",
+   "tier": "special",
+   "picture": "wild that punches",
+   "frame": null,
+   "idle": 2,
+   "land": 0.5,
+   "win": null
+  },
+  {
+   "name": "slot machine",
+   "tier": "special",
+   "picture": "purple machine that opens the bonus",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  }
+ ],
+ "specials": [
+  {
+   "name": "Boxer",
+   "rule": "Wild. Punches the symbols in front of him; each hit can leave a prize."
+  },
+  {
+   "name": "Punch sequence",
+   "rule": "While a punch finds a target the sequence goes on."
+  },
+  {
+   "name": "Dynamite",
+   "rule": "Blows up part of the board."
+  },
+  {
+   "name": "Magnet",
+   "rule": "Pulls prizes together."
+  },
+  {
+   "name": "Swap",
+   "rule": "Swaps symbols."
+  },
+  {
+   "name": "Hold and re-spin",
+   "rule": "Six purple machines open it; a boxer there stacks multipliers."
+  }
+ ],
+ "act": {
+  "one_sentence": "A boxer lands and punches the symbols in front of him.",
+  "trigger": "a boxer lands with something to hit",
+  "changes": "the hit symbol gets a bruised picture and a prize",
+  "number": "cash prizes and a punch count",
+  "cap": "20,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Hold and re-spin",
+   "trigger": "6 purple machines, or 200x",
+   "spins": "re-spins, exact number not saved",
+   "rule": "Prizes stay; the boxer stacks multipliers.",
+   "retrigger": null
+  },
+  {
+   "name": "Super bonus",
+   "trigger": "500x",
+   "spins": null,
+   "rule": "A stronger start of the same bonus.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.8549,
+  "below_price": 0.0442,
+  "above_price": 0.1009,
+  "median_win": null,
+  "odds": {
+   "2": 0.04703,
+   "5": 0.00981,
+   "10": 0.00975,
+   "50": 0.00605,
+   "100": 0.00269,
+   "1000": 6e-07
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 193.4,
+  "bonus_median": null,
+  "sd": 10.7,
+  "median_win_band": [
+   1,
+   2
+  ],
+  "bonus_median_band": [
+   50,
+   100
+  ],
+  "bonus_measured_on": "bonus at 200x"
+ },
+ "wins": [
+  {
+   "tier": "Big Basher",
+   "from_x": null,
+   "seconds": 1,
+   "beats": "boxer flexes; about 1 s to come in"
+  },
+  {
+   "tier": "Super Smasher",
+   "from_x": null,
+   "seconds": 1,
+   "beats": "he punches up"
+  },
+  {
+   "tier": "Mega Mayhem",
+   "from_x": null,
+   "seconds": 1,
+   "beats": "he is hugely buffed"
+  },
+  {
+   "tier": "Epic Beatdown",
+   "from_x": null,
+   "seconds": 1,
+   "beats": "extra arms"
+  },
+  {
+   "tier": "Max Knockout",
+   "from_x": null,
+   "seconds": 1,
+   "beats": "knock-out picture"
+  }
+ ],
+ "timing": {
+  "load": "5.0 MB in all, 1.2 MB before the title",
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "boxer as a symbol, head and torso with stretching arms",
+  "pieces": 15,
+  "bones": 17,
+  "meshes": null,
+  "springs": 7,
+  "animations": [
+   {
+    "name": "idle",
+    "seconds": 2,
+    "trigger": "waiting"
+   },
+   {
+    "name": "land",
+    "seconds": 0.5,
+    "trigger": "lands on the board"
+   },
+   {
+    "name": "punch",
+    "seconds": 0.33,
+    "trigger": "hits"
+   },
+   {
+    "name": "punch2",
+    "seconds": 0.33,
+    "trigger": "hits again"
+   },
+   {
+    "name": "punch_miss",
+    "seconds": 0.5,
+    "trigger": "nothing to hit"
+   }
+  ],
+  "expressions": [
+   "ready",
+   "punching",
+   "missed"
+  ]
+ },
+ "effects": [
+  {
+   "event": "punch",
+   "type": "board shakes and debris flies off the frame",
+   "seconds": 0.47,
+   "camera": "shake"
+  },
+  {
+   "event": "punch",
+   "type": "room shakes",
+   "seconds": 0.33,
+   "camera": "shake"
+  },
+  {
+   "event": "bonus",
+   "type": "camera moves to the board",
+   "seconds": 2,
+   "camera": "zoom"
+  },
+  {
+   "event": "punch",
+   "type": "comic starburst on the target",
+   "seconds": null,
+   "camera": null
+  }
+ ],
+ "sound": {
+  "files": 93,
+  "total_mb": 3.4,
+  "music": [
+   {
+    "role": "base loop",
+    "seconds": 60,
+    "bpm": null,
+    "lufs": null
+   },
+   {
+    "role": "bonus loop",
+    "seconds": 28.3,
+    "bpm": null,
+    "lufs": null
+   },
+   {
+    "role": "big-win music",
+    "seconds": 15.48,
+    "bpm": null,
+    "lufs": null
+   }
+  ],
+  "effects": [
+   {
+    "role": "prize collect, 15 rising notes",
+    "seconds": null,
+    "lufs": null
+   },
+   {
+    "role": "win level reached",
+    "seconds": 2.49,
+    "lufs": null
+   },
+   {
+    "role": "win ends",
+    "seconds": 2.98,
+    "lufs": null
+   }
+  ],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": "about 45-50% of the width, 65-70% of the height (estimate from the rig)",
+  "mascot_side": "none beside the board",
+  "colours": [
+   "dusty mauve-brown room #6f5a51",
+   "maroon cells #330a05",
+   "wood frame #8d6338",
+   "red glove #d9494e",
+   "blue glove #748fbf"
+  ]
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "theme-card",
+   "what": "Our theme study card",
+   "path": "studio/library/slots/theme-study/cards/bank-basher-2.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "board",
+    "symbols",
+    "screen",
+    "mascot",
+    "wins",
+    "effects",
+    "sound",
+    "timing",
+    "specials",
+    "bonuses",
+    "paytable"
+   ]
+  },
+  {
+   "id": "slot2",
+   "what": "Our market and presentation notes",
+   "path": "docs/research/slot-2/02-teardowns.md",
+   "date": "2026-12-07",
+   "label": "MEASURED",
+   "fields": [
+    "specials",
+    "bonuses",
+    "board",
+    "sound",
+    "timing"
+   ]
+  },
+  {
+   "id": "acts",
+   "what": "Our study of 21 acts",
+   "path": "docs/research/dark-comedy/4-ACTS.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "act"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Live play was not captured (the demo would not load), so spin speed, on-screen size and win lengths are from the files.",
+  "Pay table not saved.",
+  "Number of re-spins in the bonus not saved.",
+  "From how many times the bet each win scene starts is not known. The seconds listed are only how long the title takes to come in.",
+  "Bonus frequency without buying is not measured.",
+  "Loudness not measured; total audio size not separated.",
+  "Look for the exact file name of the slot-2 study before quoting it.",
+  "Loudness not measured."
+ ],
+ "set": "older ten",
+ "aliases": [
+  "bank basher 2 vegas"
+ ],
+ "look_tags": {
+  "look": "flat cartoon",
+  "big_face": "yes",
+  "cast": "versus",
+  "dominant_colour": "orange",
+  "main_mechanic": "collect"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ },
+ "notes": "It did only what its studio normally does, so it is not proof of anything."
+}

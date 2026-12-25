@@ -1,0 +1,459 @@
+{
+ "game": "tinex-games__jack-in-the-box",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "spine_bg_base_background.json",
+   "bones": 43,
+   "pieces": 46,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     12,
+     33
+    ],
+    [
+     "puppets_only",
+     12,
+     33
+    ]
+   ]
+  },
+  {
+   "name": "spine_intro_cards_multiplier_mayhem.json",
+   "bones": 33,
+   "pieces": 31,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     3.2,
+     32
+    ],
+    [
+     "idle",
+     4,
+     32
+    ],
+    [
+     "exit",
+     0.6,
+     32
+    ],
+    [
+     "show",
+     7.8,
+     32
+    ]
+   ]
+  },
+  {
+   "name": "spine_intro_cards_wilds_rise.json",
+   "bones": 42,
+   "pieces": 38,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     3.2,
+     41
+    ],
+    [
+     "idle",
+     4,
+     41
+    ],
+    [
+     "exit",
+     0.6,
+     41
+    ],
+    [
+     "show",
+     7.8,
+     41
+    ]
+   ]
+  },
+  {
+   "name": "spine_intro_cards_wind_it_up.json",
+   "bones": 33,
+   "pieces": 31,
+   "springs": 0,
+   "anims": [
+    [
+     "enter",
+     3.2,
+     32
+    ],
+    [
+     "idle",
+     4,
+     32
+    ],
+    [
+     "exit",
+     0.6,
+     32
+    ],
+    [
+     "show",
+     7.8,
+     32
+    ]
+   ]
+  },
+  {
+   "name": "spine_jack_jack.json",
+   "bones": 10,
+   "pieces": 10,
+   "springs": 0,
+   "anims": [
+    [
+     "reveal_1",
+     5.2,
+     7
+    ],
+    [
+     "idle_1",
+     2.4,
+     4
+    ],
+    [
+     "reveal_2",
+     5.2,
+     7
+    ],
+    [
+     "idle_2",
+     2.4,
+     4
+    ],
+    [
+     "reveal_3",
+     5.2,
+     7
+    ],
+    [
+     "idle_3",
+     2.4,
+     4
+    ],
+    [
+     "reveal_4",
+     5.2,
+     7
+    ],
+    [
+     "idle_4",
+     2.4,
+     4
+    ],
+    [
+     "land",
+     0.6,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "spine_title_title.json",
+   "bones": 17,
+   "pieces": 16,
+   "springs": 0,
+   "anims": [
+    [
+     "intro",
+     2.4,
+     11
+    ],
+    [
+     "idle",
+     6,
+     11
+    ],
+    [
+     "outro",
+     0.8,
+     11
+    ]
+   ]
+  },
+  {
+   "name": "spine_transition_transition_landscape.json",
+   "bones": 19,
+   "pieces": 18,
+   "springs": 0,
+   "anims": [
+    [
+     "transition",
+     1.2,
+     16
+    ],
+    [
+     "close",
+     0.38,
+     16
+    ],
+    [
+     "hold",
+     1,
+     16
+    ],
+    [
+     "open",
+     0.82,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "spine_transition_transition_portrait.json",
+   "bones": 19,
+   "pieces": 18,
+   "springs": 0,
+   "anims": [
+    [
+     "transition",
+     1.2,
+     16
+    ],
+    [
+     "close",
+     0.38,
+     16
+    ],
+    [
+     "hold",
+     1,
+     16
+    ],
+    [
+     "open",
+     0.82,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "symbols_A_A.json",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.8,
+     1
+    ],
+    [
+     "idle",
+     2.4,
+     1
+    ],
+    [
+     "win",
+     1.4,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbols_FS_FS.json",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.8,
+     1
+    ],
+    [
+     "idle",
+     2.4,
+     1
+    ],
+    [
+     "win",
+     1.4,
+     1
+    ],
+    [
+     "tease",
+     1.2,
+     1
+    ],
+    [
+     "trigger",
+     2,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbols_J_J.json",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.8,
+     1
+    ],
+    [
+     "idle",
+     2.4,
+     1
+    ],
+    [
+     "win",
+     1.4,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbols_K_K.json",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.8,
+     1
+    ],
+    [
+     "idle",
+     2.4,
+     1
+    ],
+    [
+     "win",
+     1.4,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbols_Q_Q.json",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.8,
+     1
+    ],
+    [
+     "idle",
+     2.4,
+     1
+    ],
+    [
+     "win",
+     1.4,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbols_candy_candy.json",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.8,
+     1
+    ],
+    [
+     "idle",
+     2.4,
+     1
+    ],
+    [
+     "win",
+     1.4,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbols_drum_drum.json",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.8,
+     1
+    ],
+    [
+     "idle",
+     2.4,
+     1
+    ],
+    [
+     "win",
+     1.4,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbols_horn_horn.json",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.8,
+     1
+    ],
+    [
+     "idle",
+     2.4,
+     1
+    ],
+    [
+     "win",
+     1.4,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbols_jester_hat_jester_hat.json",
+   "bones": 2,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "land",
+     0.8,
+     1
+    ],
+    [
+     "idle",
+     2.4,
+     1
+    ],
+    [
+     "win",
+     1.4,
+     1
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,824 @@
+{
+ "id": "paperclip__xmas-xpand",
+ "name": "Xmas Xpand",
+ "studio": "paperclip",
+ "released": "2026-12-10",
+ "theme": "Santa and his presents",
+ "tone": "warm, funny",
+ "premise": null,
+ "style": "flat cartoon",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Listed under \"Easygo Games\" (Easygo runs Stake); ownership share not published",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Weekly raffles (own Engine profile)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/publishers/paperclip?range=30d"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #3 by turnover the month before release (best ever before: #1)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "timing",
+   "status": "OPINION",
+   "detail": "Christmas",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 131070,
+  "players_all": 131070,
+  "bets": 15570338,
+  "turnover": 38518783,
+  "days_per_player_adj": null,
+  "hold": null,
+  "date": "2026-12-23",
+  "best_month": 131070,
+  "players_by_month": [
+   131070
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 5,
+  "win_type": "lines",
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "BASE",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 2000000,
+   "no_win": 0.7254,
+   "above_price": 0.0704
+  },
+  {
+   "name": "ANTE",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 900901,
+   "no_win": 0.7162,
+   "above_price": 0.0713
+  },
+  {
+   "name": "SUPERANTE",
+   "price": 6,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 300300,
+   "no_win": 0.7114,
+   "above_price": 0.0485
+  },
+  {
+   "name": "EPICANTE",
+   "price": 20,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 83333,
+   "no_win": 0.7442,
+   "above_price": 0.0257
+  },
+  {
+   "name": "SPECIAL",
+   "price": 250,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 4000,
+   "no_win": 0.0,
+   "above_price": 0.2979
+  },
+  {
+   "name": "SPECIALX",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 1500,
+   "no_win": 0.0,
+   "above_price": 0.3282
+  },
+  {
+   "name": "SPECIALMAX",
+   "price": 2000,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 250,
+   "no_win": 0.356,
+   "above_price": 0.644
+  },
+  {
+   "name": "BONUS",
+   "price": 100,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 10000,
+   "no_win": 0.0,
+   "above_price": 0.2768
+  },
+  {
+   "name": "SUPER",
+   "price": 300,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 6000,
+   "no_win": 0.0,
+   "above_price": 0.2838
+  },
+  {
+   "name": "MYSTERY",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 25000,
+   "guarantees": null,
+   "max_one_in": 2000,
+   "no_win": 0.5,
+   "above_price": 0.1576
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "h1",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.67,
+   "win": 0.67
+  },
+  {
+   "name": "h2",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.67,
+   "win": 0.67
+  },
+  {
+   "name": "h3",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.67,
+   "win": 0.67
+  },
+  {
+   "name": "h4",
+   "tier": "high",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.67,
+   "win": 0.67
+  },
+  {
+   "name": "l1",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.4,
+   "win": 0.83
+  },
+  {
+   "name": "l2",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.4,
+   "win": 0.83
+  },
+  {
+   "name": "l3",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.4,
+   "win": 0.83
+  },
+  {
+   "name": "l4",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.4,
+   "win": 0.83
+  },
+  {
+   "name": "l5",
+   "tier": "low",
+   "picture": null,
+   "frame": null,
+   "idle": null,
+   "land": 0.4,
+   "win": 0.83
+  }
+ ],
+ "specials": [
+  {
+   "name": "Gift tower",
+   "rule": "A wild that grows up or down the reel and multiplies by the gifts it covers."
+  },
+  {
+   "name": "Santa wild",
+   "rule": "Carries x2, x3, x5 or x10."
+  }
+ ],
+ "act": {
+  "one_sentence": "A tower of presents grows over a reel and eats what it covers.",
+  "trigger": "the gift wild lands",
+  "changes": "the reel becomes wild step by step",
+  "number": "grows with every present",
+  "cap": "25,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Xmas, Super and Epic",
+   "trigger": "Bonus symbols",
+   "spins": null,
+   "rule": "Three sizes of one bonus.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.7254,
+  "below_price": 0.2042,
+  "above_price": 0.0704,
+  "median_win": null,
+  "odds": {
+   "2": 0.03987,
+   "5": 0.01585,
+   "10": 0.00809,
+   "50": 0.00285,
+   "100": 0.001622,
+   "1000": 6.98e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 96.7,
+  "bonus_median": null,
+  "sd": 33.0,
+  "median_win_band": [
+   0.25,
+   0.5
+  ],
+  "bonus_median_band": [
+   50,
+   100
+  ],
+  "bonus_measured_on": "BONUS at 100x"
+ },
+ "wins": [
+  {
+   "tier": "small",
+   "from_x": null,
+   "seconds": 1.7,
+   "beats": null
+  },
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 1.7,
+   "beats": null
+  },
+  {
+   "tier": "super",
+   "from_x": null,
+   "seconds": 3.47,
+   "beats": null
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 5.5,
+   "beats": null
+  },
+  {
+   "tier": "epic",
+   "from_x": null,
+   "seconds": 7.83,
+   "beats": null
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 10.37,
+   "beats": null
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": 1.7,
+  "big_win": 1.7,
+  "bonus_intro": 1.03
+ },
+ "mascot": {
+  "body": "whole Santa with sack and list",
+  "pieces": 54,
+  "bones": 153,
+  "meshes": null,
+  "springs": 35,
+  "animations": [
+   {
+    "name": "idle",
+    "seconds": 12,
+    "trigger": null
+   },
+   {
+    "name": "win",
+    "seconds": 5.6,
+    "trigger": null
+   }
+  ],
+  "expressions": [
+   "reading",
+   "laughing"
+  ],
+  "visible_pieces": 35
+ },
+ "effects": [
+  {
+   "event": "scene zoom",
+   "type": "camera",
+   "seconds": 1.67,
+   "camera": "zoom"
+  },
+  {
+   "event": "scene shake",
+   "type": "camera",
+   "seconds": 0.33,
+   "camera": "shake"
+  },
+  {
+   "event": "board shake",
+   "type": "camera",
+   "seconds": 0.33,
+   "camera": "shake"
+  },
+  {
+   "event": "change of room",
+   "type": "full-screen transition",
+   "seconds": 3,
+   "camera": null
+  }
+ ],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": "45% of the width, 81% of the height",
+  "mascot_side": "right, 22% wide and 45% high",
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "theme-card",
+   "what": "Our theme study card",
+   "path": "studio/library/slots/theme-study/cards/xmas-xpand.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "board",
+    "symbols",
+    "screen",
+    "mascot",
+    "wins",
+    "effects",
+    "sound",
+    "timing",
+    "specials",
+    "bonuses",
+    "paytable"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Sound not measured."
+ ],
+ "set": "teardown",
+ "modes_by_volatility": [
+  {
+   "name": "BASE_VLOW",
+   "price": 1,
+   "no_win": 0.5961,
+   "above_price": 0.1049,
+   "max_one_in": 15999999
+  },
+  {
+   "name": "ANTE_VLOW",
+   "price": 3,
+   "no_win": 0.5884,
+   "above_price": 0.1001,
+   "max_one_in": 7207207
+  },
+  {
+   "name": "SUPERANTE_VLOW",
+   "price": 6,
+   "no_win": 0.5814,
+   "above_price": 0.0653,
+   "max_one_in": 2402402
+  },
+  {
+   "name": "EPICANTE_VLOW",
+   "price": 20,
+   "no_win": 0.7164,
+   "above_price": 0.0278,
+   "max_one_in": 666667
+  },
+  {
+   "name": "SPECIAL_VLOW",
+   "price": 250,
+   "no_win": 0.0,
+   "above_price": 0.3676,
+   "max_one_in": 24000
+  },
+  {
+   "name": "SPECIALX_VLOW",
+   "price": 1000,
+   "no_win": 0.0,
+   "above_price": 0.3841,
+   "max_one_in": 9000
+  },
+  {
+   "name": "SPECIALMAX_VLOW",
+   "price": 2000,
+   "no_win": 0.2975,
+   "above_price": 0.7025,
+   "max_one_in": 400
+  },
+  {
+   "name": "BONUS_VLOW",
+   "price": 100,
+   "no_win": 0.0,
+   "above_price": 0.3514,
+   "max_one_in": 60000
+  },
+  {
+   "name": "SUPER_VLOW",
+   "price": 300,
+   "no_win": 0.0,
+   "above_price": 0.3813,
+   "max_one_in": 36000
+  },
+  {
+   "name": "MYSTERY_VLOW",
+   "price": 500,
+   "no_win": 0.44,
+   "above_price": 0.1619,
+   "max_one_in": 12000
+  },
+  {
+   "name": "BASE_LOW",
+   "price": 1,
+   "no_win": 0.6658,
+   "above_price": 0.0892,
+   "max_one_in": 5000000
+  },
+  {
+   "name": "ANTE_LOW",
+   "price": 3,
+   "no_win": 0.6575,
+   "above_price": 0.0871,
+   "max_one_in": 2252252
+  },
+  {
+   "name": "SUPERANTE_LOW",
+   "price": 6,
+   "no_win": 0.6514,
+   "above_price": 0.0582,
+   "max_one_in": 750751
+  },
+  {
+   "name": "EPICANTE_LOW",
+   "price": 20,
+   "no_win": 0.7303,
+   "above_price": 0.0268,
+   "max_one_in": 208333
+  },
+  {
+   "name": "SPECIAL_LOW",
+   "price": 250,
+   "no_win": 0.0,
+   "above_price": 0.3394,
+   "max_one_in": 10000
+  },
+  {
+   "name": "SPECIALX_LOW",
+   "price": 1000,
+   "no_win": 0.0,
+   "above_price": 0.3685,
+   "max_one_in": 3600
+  },
+  {
+   "name": "SPECIALMAX_LOW",
+   "price": 2000,
+   "no_win": 0.3269,
+   "above_price": 0.6731,
+   "max_one_in": 320
+  },
+  {
+   "name": "BONUS_LOW",
+   "price": 100,
+   "no_win": 0.0,
+   "above_price": 0.3188,
+   "max_one_in": 25000
+  },
+  {
+   "name": "SUPER_LOW",
+   "price": 300,
+   "no_win": 0.0,
+   "above_price": 0.3311,
+   "max_one_in": 15000
+  },
+  {
+   "name": "MYSTERY_LOW",
+   "price": 500,
+   "no_win": 0.47,
+   "above_price": 0.1603,
+   "max_one_in": 5000
+  },
+  {
+   "name": "BASE_HIGH",
+   "price": 1,
+   "no_win": 0.7852,
+   "above_price": 0.0507,
+   "max_one_in": 1330000
+  },
+  {
+   "name": "ANTE_HIGH",
+   "price": 3,
+   "no_win": 0.7755,
+   "above_price": 0.0545,
+   "max_one_in": 599099
+  },
+  {
+   "name": "SUPERANTE_HIGH",
+   "price": 6,
+   "no_win": 0.7714,
+   "above_price": 0.0384,
+   "max_one_in": 199700
+  },
+  {
+   "name": "EPICANTE_HIGH",
+   "price": 20,
+   "no_win": 0.7649,
+   "above_price": 0.0241,
+   "max_one_in": 55417
+  },
+  {
+   "name": "SPECIAL_HIGH",
+   "price": 250,
+   "no_win": 0.0,
+   "above_price": 0.2632,
+   "max_one_in": 2000
+  },
+  {
+   "name": "SPECIALX_HIGH",
+   "price": 1000,
+   "no_win": 0.0,
+   "above_price": 0.3126,
+   "max_one_in": 750
+  },
+  {
+   "name": "SPECIALMAX_HIGH",
+   "price": 2000,
+   "no_win": 0.3757,
+   "above_price": 0.6243,
+   "max_one_in": 235
+  },
+  {
+   "name": "BONUS_HIGH",
+   "price": 100,
+   "no_win": 0.0,
+   "above_price": 0.2376,
+   "max_one_in": 5000
+  },
+  {
+   "name": "SUPER_HIGH",
+   "price": 300,
+   "no_win": 0.0,
+   "above_price": 0.245,
+   "max_one_in": 3000
+  },
+  {
+   "name": "MYSTERY_HIGH",
+   "price": 500,
+   "no_win": 0.53,
+   "above_price": 0.1533,
+   "max_one_in": 1200
+  },
+  {
+   "name": "BASE_EXTREME",
+   "price": 1,
+   "no_win": 0.8353,
+   "above_price": 0.0335,
+   "max_one_in": 1000000
+  },
+  {
+   "name": "ANTE_EXTREME",
+   "price": 3,
+   "no_win": 0.8258,
+   "above_price": 0.0394,
+   "max_one_in": 450450
+  },
+  {
+   "name": "SUPERANTE_EXTREME",
+   "price": 6,
+   "no_win": 0.8219,
+   "above_price": 0.0294,
+   "max_one_in": 150150
+  },
+  {
+   "name": "EPICANTE_EXTREME",
+   "price": 20,
+   "no_win": 0.7857,
+   "above_price": 0.0225,
+   "max_one_in": 41667
+  },
+  {
+   "name": "SPECIAL_EXTREME",
+   "price": 250,
+   "no_win": 0.0,
+   "above_price": 0.2276,
+   "max_one_in": 1000
+  },
+  {
+   "name": "SPECIALX_EXTREME",
+   "price": 1000,
+   "no_win": 0.0,
+   "above_price": 0.3045,
+   "max_one_in": 600
+  },
+  {
+   "name": "SPECIALMAX_EXTREME",
+   "price": 2000,
+   "no_win": 0.3955,
+   "above_price": 0.6045,
+   "max_one_in": 220
+  },
+  {
+   "name": "BONUS_EXTREME",
+   "price": 100,
+   "no_win": 0.0,
+   "above_price": 0.1998,
+   "max_one_in": 2500
+  },
+  {
+   "name": "SUPER_EXTREME",
+   "price": 300,
+   "no_win": 0.0,
+   "above_price": 0.2166,
+   "max_one_in": 1500
+  },
+  {
+   "name": "MYSTERY_EXTREME",
+   "price": 500,
+   "no_win": 0.56,
+   "above_price": 0.149,
+   "max_one_in": 800
+  }
+ ],
+ "look_tags": {
+  "look": "flat cartoon",
+  "big_face": "no",
+  "cast": "one character",
+  "dominant_colour": "red",
+  "main_mechanic": "bigwild"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in; event timing",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

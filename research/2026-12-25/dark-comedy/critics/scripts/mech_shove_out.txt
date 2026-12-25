@@ -1,0 +1,34 @@
+A. OWN CODE, THEIR STRIPS AND SETTINGS (200,000 spins, 12,000 bonuses). Published = results.txt seed 11
+   return                          | mine 1.0026 +- 0.0219          | published 0.9860
+   spins alone                     | mine 0.622                     | published 0.626
+   pays nothing                    | mine 80.8%                     | published 81.0%
+   above the price                 | mine 12.1%                     | published 12.1%
+   act shows                       | mine 1 in 9                    | published 1 in 9
+   10x+                            | mine 1 in 63                   | published 1 in 62
+   100x+                           | mine 1 in 843                  | published 1 in 856
+   bonus average                   | mine 83.6x +- 4.5              | published 79.1x
+   bonus median                    | mine 42.2x                     | published 41.2x
+   under 1/4 price                 | mine 32.7%                     | published 31.0%
+   above price                     | mine 27.1%                     | published 28.2%
+   machine tips over               | mine 1 in 1,714 (7 seen)       | published 1 in 2,632
+   shoving spins a bonus           | mine 4.5                       | published 4.5
+   number at the end               | mine 30.0                      | published 29.9
+   losing boards he could make pay | mine 56.5%                     | published about 56%
+   exact, all 216,000 positions of reels 1-3: loses 92.6%; of those he could make pay 56.2%; ONE shove would do it 7.1%
+
+B. WHAT THE TABLE DOES NOT SAY
+   acts that end at or below the price: 12.5% (pay under half the bet: 2.6%); median act pays 2.73x; 10x+ 10.7%
+   shoves per act in the main game: average 6.4, median 6, 10 or more 25%; in the bonus average 6.5, 10+ 26%
+   by number of shoves -> average pay: 1: 1.2x, 2: 1.9x, 4: 3.2x, 6: 4.6x, 8: 6.1x, 10: 7.2x, 12: 9.1x, 14: 10.7x
+   losing spins on which he does nothing although ONE shove on reel 1-3 would have paid: 6.3% of silent losses, 5.1% of all spins
+   bonus: 11 spins and 29 shoves on average; 1 in 100 has 20+ spins, 87+ shoves. At 1.5 s a spin and 0.25 s a shove: average 24 s
+   biggest bonus that is not the top win: 2,288x; between 3,000x and 19,999x: 0 of 12,000; share of the bonus money in the top win 14%
+   100 spins in a row: he acts 11 times (1 set in 20 has 6 or fewer); typical longest run with no pay at all: 16 spins
+
+C. HOW MUCH HANGS ON THE STRIPS, WHICH THE TEXT DOES NOT GIVE: same symbols, same counts, same pays, other shuffles (60,000 spins, 3,000 bonuses each)
+   shuffle 1: return of the spins 0.607, nothing 81.4%, act 1 in 9, losing boards he can fix 56%, bonus average 87x
+   shuffle 2: return of the spins 0.640, nothing 82.4%, act 1 in 9, losing boards he can fix 53%, bonus average 65x
+   shuffle 4: return of the spins 0.614, nothing 81.6%, act 1 in 9, losing boards he can fix 55%, bonus average 84x
+   shuffle 5: return of the spins 0.563, nothing 81.8%, act 1 in 9, losing boards he can fix 54%, bonus average 68x
+
+time 15s

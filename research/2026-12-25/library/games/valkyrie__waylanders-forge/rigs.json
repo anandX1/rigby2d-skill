@@ -1,0 +1,967 @@
+{
+ "game": "valkyrie__waylanders-forge",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "spines_character_character.json",
+   "bones": 125,
+   "pieces": 287,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2.02,
+     74
+    ],
+    [
+     "win",
+     2.02,
+     78
+    ]
+   ]
+  },
+  {
+   "name": "spines_crate_retrigger_crate.json",
+   "bones": 6,
+   "pieces": 14,
+   "springs": 0,
+   "anims": [
+    [
+     "bottle1",
+     0.33,
+     1
+    ],
+    [
+     "bottle2",
+     0.33,
+     1
+    ],
+    [
+     "bottle3",
+     0.33,
+     1
+    ],
+    [
+     "bottle4",
+     0.33,
+     1
+    ],
+    [
+     "bottle5",
+     0.33,
+     1
+    ],
+    [
+     "clear_1",
+     0.27,
+     1
+    ],
+    [
+     "clear_2",
+     0.33,
+     2
+    ],
+    [
+     "clear_3",
+     0.37,
+     3
+    ],
+    [
+     "clear_4",
+     0.37,
+     4
+    ],
+    [
+     "clear_5",
+     0.47,
+     5
+    ],
+    [
+     "in",
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "spines_frames_frame_mines1.json",
+   "bones": 47,
+   "pieces": 124,
+   "springs": 0,
+   "anims": [
+    [
+     "1/1_1",
+     1,
+     28
+    ],
+    [
+     "1/1_2",
+     1,
+     26
+    ],
+    [
+     "1/1_3",
+     1,
+     26
+    ],
+    [
+     "1/1_4",
+     1,
+     26
+    ]
+   ]
+  },
+  {
+   "name": "spines_frames_frame_mines2.json",
+   "bones": 48,
+   "pieces": 131,
+   "springs": 0,
+   "anims": [
+    [
+     "2/2_1",
+     1,
+     27
+    ],
+    [
+     "2/2_2",
+     1,
+     27
+    ],
+    [
+     "2/2_3",
+     1,
+     27
+    ],
+    [
+     "2/2_4",
+     1,
+     27
+    ]
+   ]
+  },
+  {
+   "name": "spines_frames_frame_mines3.json",
+   "bones": 48,
+   "pieces": 131,
+   "springs": 0,
+   "anims": [
+    [
+     "3/3_1",
+     1,
+     28
+    ],
+    [
+     "3/3_2",
+     1,
+     28
+    ],
+    [
+     "3/3_3",
+     1,
+     28
+    ],
+    [
+     "3/3_4",
+     1,
+     28
+    ]
+   ]
+  },
+  {
+   "name": "spines_frames_frame_mines4.json",
+   "bones": 48,
+   "pieces": 131,
+   "springs": 0,
+   "anims": [
+    [
+     "4/4_1",
+     1,
+     28
+    ],
+    [
+     "4/4_2",
+     1,
+     28
+    ],
+    [
+     "4/4_3",
+     1,
+     28
+    ],
+    [
+     "4/4_4",
+     1,
+     28
+    ]
+   ]
+  },
+  {
+   "name": "spines_frames_frame_mines5.json",
+   "bones": 48,
+   "pieces": 131,
+   "springs": 0,
+   "anims": [
+    [
+     "5/5_1",
+     1,
+     28
+    ],
+    [
+     "5/5_2",
+     1,
+     29
+    ],
+    [
+     "5/5_3",
+     1,
+     29
+    ],
+    [
+     "5/5_4",
+     1,
+     29
+    ]
+   ]
+  },
+  {
+   "name": "spines_frames_frame_mines6.json",
+   "bones": 48,
+   "pieces": 131,
+   "springs": 0,
+   "anims": [
+    [
+     "6/6_1",
+     1,
+     27
+    ],
+    [
+     "6/6_2",
+     1,
+     27
+    ],
+    [
+     "6/6_3",
+     1,
+     27
+    ],
+    [
+     "6/6_4",
+     1,
+     27
+    ]
+   ]
+  },
+  {
+   "name": "spines_fs_intro_intro.json",
+   "bones": 79,
+   "pieces": 86,
+   "springs": 0,
+   "anims": [
+    [
+     "forge_spins/idle",
+     1,
+     46
+    ],
+    [
+     "forge_spins/in",
+     0.5,
+     54
+    ],
+    [
+     "forge_spins/out",
+     0.5,
+     54
+    ],
+    [
+     "mine_shaft_tumble/idle",
+     1,
+     43
+    ],
+    [
+     "mine_shaft_tumble/in",
+     0.5,
+     52
+    ],
+    [
+     "mine_shaft_tumble/out",
+     0.5,
+     51
+    ],
+    [
+     "soul_forge/idle",
+     1,
+     35
+    ],
+    [
+     "soul_forge/in",
+     0.5,
+     43
+    ],
+    [
+     "soul_forge/out",
+     0.5,
+     43
+    ],
+    [
+     "wayfinders_blessing/idle",
+     1,
+     39
+    ],
+    [
+     "wayfinders_blessing/in",
+     0.5,
+     47
+    ],
+    [
+     "wayfinders_blessing/out",
+     0.5,
+     47
+    ]
+   ]
+  },
+  {
+   "name": "spines_fs_outro_outro.json",
+   "bones": 10,
+   "pieces": 17,
+   "springs": 0,
+   "anims": [
+    [
+     "in",
+     0.5,
+     7
+    ],
+    [
+     "loop",
+     1,
+     7
+    ],
+    [
+     "out",
+     0.5,
+     7
+    ]
+   ]
+  },
+  {
+   "name": "spines_retrigger_retrigger.json",
+   "bones": 3,
+   "pieces": 4,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2.67,
+     2
+    ],
+    [
+     "in",
+     0.33,
+     1
+    ],
+    [
+     "out",
+     0.33,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "spines_win_popup_big_win_popup.json",
+   "bones": 80,
+   "pieces": 91,
+   "springs": 0,
+   "anims": [
+    [
+     "in",
+     0.67,
+     70
+    ],
+    [
+     "loop",
+     2,
+     68
+    ],
+    [
+     "out",
+     0.67,
+     34
+    ]
+   ]
+  },
+  {
+   "name": "spines_win_popup_max_win_popup.json",
+   "bones": 158,
+   "pieces": 167,
+   "springs": 0,
+   "anims": [
+    [
+     "in",
+     0.67,
+     91
+    ],
+    [
+     "loop",
+     2,
+     104
+    ],
+    [
+     "out",
+     0.67,
+     38
+    ]
+   ]
+  },
+  {
+   "name": "spines_win_popup_mega_win_popup.json",
+   "bones": 115,
+   "pieces": 128,
+   "springs": 0,
+   "anims": [
+    [
+     "in",
+     0.67,
+     89
+    ],
+    [
+     "loop",
+     2,
+     100
+    ],
+    [
+     "out",
+     0.67,
+     36
+    ]
+   ]
+  },
+  {
+   "name": "spines_win_popup_nice_win_popup.json",
+   "bones": 49,
+   "pieces": 63,
+   "springs": 0,
+   "anims": [
+    [
+     "in",
+     0.67,
+     38
+    ],
+    [
+     "loop",
+     2,
+     36
+    ],
+    [
+     "out",
+     0.67,
+     32
+    ]
+   ]
+  },
+  {
+   "name": "symbol_b_b.json",
+   "bones": 31,
+   "pieces": 36,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     0.5,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "symbol_ew_ew.json",
+   "bones": 123,
+   "pieces": 93,
+   "springs": 0,
+   "anims": [
+    [
+     "expandind_x2",
+     1,
+     108
+    ],
+    [
+     "expandind_x3",
+     1,
+     116
+    ],
+    [
+     "expandind_x4",
+     1,
+     116
+    ],
+    [
+     "expandind_x5",
+     1,
+     111
+    ],
+    [
+     "expandind_x6",
+     1,
+     112
+    ],
+    [
+     "expandind_x7",
+     1,
+     113
+    ],
+    [
+     "expandind_x8",
+     1,
+     114
+    ],
+    [
+     "expandind_x9",
+     1,
+     115
+    ],
+    [
+     "expandind_x10",
+     1,
+     116
+    ],
+    [
+     "hit_x1",
+     1,
+     104
+    ],
+    [
+     "hit_x2",
+     1,
+     108
+    ],
+    [
+     "hit_x3",
+     1,
+     109
+    ],
+    [
+     "hit_x4",
+     1,
+     110
+    ],
+    [
+     "hit_x5",
+     1,
+     111
+    ],
+    [
+     "hit_x6",
+     1,
+     112
+    ],
+    [
+     "hit_x7",
+     1,
+     113
+    ],
+    [
+     "hit_x8",
+     1,
+     114
+    ],
+    [
+     "hit_x9",
+     1,
+     115
+    ],
+    [
+     "hit_x10",
+     1,
+     116
+    ],
+    [
+     "rain",
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbol_explosion_explode.json",
+   "bones": 1,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "explode",
+     0.67,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbol_gb_gb.json",
+   "bones": 31,
+   "pieces": 36,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     0.5,
+     24
+    ]
+   ]
+  },
+  {
+   "name": "symbol_h1_h1.json",
+   "bones": 21,
+   "pieces": 26,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     0.5,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "symbol_h2_h2.json",
+   "bones": 35,
+   "pieces": 40,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     0.5,
+     29
+    ]
+   ]
+  },
+  {
+   "name": "symbol_h3_h3.json",
+   "bones": 27,
+   "pieces": 54,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     0.5,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "symbol_h4_h4.json",
+   "bones": 26,
+   "pieces": 38,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     0.5,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "symbol_h5_h5.json",
+   "bones": 33,
+   "pieces": 63,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     0.5,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "symbol_h6_h6.json",
+   "bones": 80,
+   "pieces": 65,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     0.5,
+     70
+    ]
+   ]
+  },
+  {
+   "name": "symbol_ice_ice.json",
+   "bones": 2,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "freeze",
+     0.5,
+     0
+    ],
+    [
+     "unfreeze",
+     0.5,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol_l1_l1.json",
+   "bones": 3,
+   "pieces": 11,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol_l2_l2.json",
+   "bones": 3,
+   "pieces": 11,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     1.04,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol_l3_l3.json",
+   "bones": 3,
+   "pieces": 11,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol_l4_l4.json",
+   "bones": 3,
+   "pieces": 11,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "symbol_ms_ms.json",
+   "bones": 18,
+   "pieces": 18,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     0.83,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "symbol_mw_mw.json",
+   "bones": 25,
+   "pieces": 58,
+   "springs": 0,
+   "anims": [
+    [
+     "rain_5",
+     0.5,
+     7
+    ],
+    [
+     "rain_7",
+     0.5,
+     7
+    ],
+    [
+     "rain_10",
+     0.5,
+     7
+    ],
+    [
+     "rain_20",
+     0.5,
+     7
+    ],
+    [
+     "rain_50",
+     0.5,
+     7
+    ],
+    [
+     "rain_75",
+     0.5,
+     7
+    ],
+    [
+     "rain_100",
+     0.5,
+     7
+    ],
+    [
+     "rain_200",
+     0.5,
+     7
+    ],
+    [
+     "rain_500",
+     0.5,
+     7
+    ],
+    [
+     "rain_1000",
+     0.5,
+     7
+    ],
+    [
+     "win_5_blue",
+     0.5,
+     16
+    ],
+    [
+     "win_7_blue",
+     0.5,
+     16
+    ],
+    [
+     "win_10_blue",
+     0.5,
+     16
+    ],
+    [
+     "win_10_green",
+     0.5,
+     16
+    ],
+    [
+     "win_20_green",
+     0.5,
+     16
+    ],
+    [
+     "win_50_green",
+     0.5,
+     16
+    ],
+    [
+     "win_75_yellow",
+     0.5,
+     16
+    ],
+    [
+     "win_100_yellow",
+     0.5,
+     16
+    ],
+    [
+     "win_200_red",
+     0.5,
+     16
+    ],
+    [
+     "win_500_red",
+     0.5,
+     16
+    ],
+    [
+     "win_1000_red",
+     0.5,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "symbol_rm_rm.json",
+   "bones": 106,
+   "pieces": 74,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     1,
+     91
+    ]
+   ]
+  },
+  {
+   "name": "symbol_s_scatter.json",
+   "bones": 23,
+   "pieces": 21,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "symbol_sp_sp.json",
+   "bones": 813,
+   "pieces": 436,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     1,
+     804
+    ]
+   ]
+  },
+  {
+   "name": "symbol_st_st.json",
+   "bones": 4,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     1.42,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "symbol_wild_w.json",
+   "bones": 15,
+   "pieces": 23,
+   "springs": 0,
+   "anims": [
+    [
+     "rain",
+     0.5,
+     1
+    ],
+    [
+     "win",
+     0.5,
+     10
+    ]
+   ]
+  },
+  {
+   "name": "symbol_wx_max_win_wild_symbol.json",
+   "bones": 21,
+   "pieces": 51,
+   "springs": 0,
+   "anims": [
+    [
+     "win",
+     4,
+     12
+    ]
+   ]
+  }
+ ]
+}

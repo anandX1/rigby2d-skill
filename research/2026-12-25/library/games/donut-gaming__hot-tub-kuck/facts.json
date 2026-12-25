@@ -1,0 +1,496 @@
+{
+ "id": "donut-gaming__hot-tub-kuck",
+ "name": "Hot Tub Kuck",
+ "studio": "donut-gaming",
+ "released": "2026-12-03",
+ "theme": "hot-tub live stream",
+ "tone": "adult parody",
+ "premise": "You watch a streamer in a hot tub; the board is the tablet, and gifts change it.",
+ "style": "semi-real painted woman, glossy symbols",
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv named co-owner by the studio, 10 May 2026; Yassuo joined in an unspecified role",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://win.gg/donut-gaming-trainwreckstv-co-owner/"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Studio runs weekly community challenges (own Engine profile)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/publishers/donut-gaming?range=30d"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #4 by turnover the month before release (best ever before: #3)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 70408,
+  "players_all": 70408,
+  "bets": 13385839,
+  "turnover": 16762335,
+  "days_per_player_adj": null,
+  "hold": null,
+  "date": "2026-12-23",
+  "best_month": 70408,
+  "players_by_month": [
+   70408
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 4,
+  "win_type": "clusters of 5 or more, winners fall away",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 51659863,
+   "no_win": 0.828,
+   "above_price": 0.0847
+  },
+  {
+   "name": "bonus_chance",
+   "price": 3,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": "more chance of a bonus",
+   "max_one_in": 29760369,
+   "no_win": 0.8563,
+   "above_price": 0.073
+  },
+  {
+   "name": "improved_bonus_chance",
+   "price": 25,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 250000,
+   "no_win": 0.917,
+   "above_price": 0.0306
+  },
+  {
+   "name": "bonus",
+   "price": 100,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": "Bonus",
+   "max_one_in": 5000022,
+   "no_win": 0.0,
+   "above_price": 0.3066
+  },
+  {
+   "name": "super",
+   "price": 300,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": "Super Bonus",
+   "max_one_in": 3683860,
+   "no_win": 0.0,
+   "above_price": 0.2924
+  },
+  {
+   "name": "god_spin",
+   "price": 500,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 1000,
+   "no_win": 0.7399,
+   "above_price": 0.1539
+  },
+  {
+   "name": "cheatcode_box",
+   "price": 1000,
+   "rtp": 0.967,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 2500,
+   "no_win": 0.84,
+   "above_price": 0.16
+  }
+ ],
+ "paytable": [],
+ "symbols": [
+  {
+   "name": "volleyball, towel, sunscreen, aubergine, bikini top",
+   "tier": "low",
+   "picture": "beach things, no outline",
+   "frame": "tile that lights up",
+   "idle": null,
+   "land": 0.42,
+   "win": 0.9
+  },
+  {
+   "name": "cherry cocktail",
+   "tier": "high",
+   "picture": "red cocktail",
+   "frame": "tile that lights up",
+   "idle": null,
+   "land": 0.42,
+   "win": 0.9
+  },
+  {
+   "name": "flamingo float",
+   "tier": "high",
+   "picture": "pink float",
+   "frame": "tile that lights up",
+   "idle": null,
+   "land": 0.42,
+   "win": 0.9
+  },
+  {
+   "name": "rubber duck",
+   "tier": "high",
+   "picture": "yellow duck with rolling eyes",
+   "frame": "tile that lights up",
+   "idle": null,
+   "land": 0.42,
+   "win": 0.9
+  },
+  {
+   "name": "wild",
+   "tier": "special",
+   "picture": "gold foil balloon W over a donut",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "FS",
+   "tier": "special",
+   "picture": "green comic burst sticker",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  }
+ ],
+ "specials": [
+  {
+   "name": "Square multipliers",
+   "rule": "First win x2, each later win +2, up to x4,096. They add up under a win."
+  },
+  {
+   "name": "Gift charge",
+   "rule": "Every 10 winning squares queue one of five random features."
+  },
+  {
+   "name": "Fire",
+   "rule": "Burns one or two symbol types and doubles their squares."
+  },
+  {
+   "name": "Water",
+   "rule": "Turns 3 or more symbols into wilds."
+  },
+  {
+   "name": "Photo",
+   "rule": "Deals all normal symbols again."
+  },
+  {
+   "name": "Feet",
+   "rule": "Doubles every square multiplier."
+  },
+  {
+   "name": "Gift",
+   "rule": "Turns an area into one symbol."
+  }
+ ],
+ "act": {
+  "one_sentence": "Winning squares fill a gift bar, and each gift changes the board.",
+  "trigger": "10 winning squares",
+  "changes": "burn, wilds, new deal, doubling or one big block",
+  "number": "square multipliers",
+  "cap": "x4,096 a square; 50,000x a round"
+ },
+ "bonuses": [
+  {
+   "name": "Bonus",
+   "trigger": "scatters, or 100x",
+   "spins": "10",
+   "rule": "Squares and the charge stay between spins.",
+   "retrigger": null
+  },
+  {
+   "name": "Super Bonus",
+   "trigger": "scatters, or 300x",
+   "spins": "10",
+   "rule": "Squares start at x2.",
+   "retrigger": null
+  },
+  {
+   "name": "Cheatcode Bonus",
+   "trigger": "not sold directly; inside a 1,000x box",
+   "spins": "10",
+   "rule": "Starts with all five features waiting.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.828,
+  "below_price": 0.0873,
+  "above_price": 0.0847,
+  "median_win": null,
+  "odds": {
+   "2": 0.05766,
+   "5": 0.03287,
+   "10": 0.0123,
+   "50": 0.00367,
+   "100": 0.001254,
+   "1000": 1.61e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 96.7,
+  "bonus_median": null,
+  "sd": 17.1,
+  "median_win_band": [
+   1,
+   2
+  ],
+  "bonus_median_band": [
+   50,
+   100
+  ],
+  "bonus_measured_on": "bonus at 100x"
+ },
+ "wins": [
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 1.5,
+   "beats": "in 1 s, out 0.5 s"
+  },
+  {
+   "tier": "super",
+   "from_x": null,
+   "seconds": 1.5,
+   "beats": "in 1 s, out 0.5 s"
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 1.5,
+   "beats": "in 1 s, out 0.5 s"
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 1.5,
+   "beats": "in 1 s, out 0.5 s"
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "woman in a tub, half body, about 24% of the width",
+  "pieces": 180,
+  "bones": 130,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": [
+   "smug",
+   "laughing",
+   "sipping",
+   "tongue out"
+  ]
+ },
+ "effects": [],
+ "sound": {
+  "files": 9,
+  "total_mb": 1.2,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": "50% of the width, 83% of the height",
+  "mascot_side": "right, 24% wide and 59% high",
+  "colours": [
+   "neon green",
+   "flamingo pink #e45274",
+   "duck yellow #f9cf70"
+  ]
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "theme-card",
+   "what": "Our theme study card",
+   "path": "studio/library/slots/theme-study/cards/hot-tub.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "board",
+    "symbols",
+    "screen",
+    "mascot",
+    "wins",
+    "effects",
+    "sound",
+    "timing",
+    "specials",
+    "bonuses",
+    "paytable"
+   ]
+  },
+  {
+   "id": "hot-tub-teardown",
+   "what": "Our teardown from the live demo",
+   "path": "docs/research/new-slot/06-hot-tub-teardown.md",
+   "date": "2026-12-09",
+   "label": "MEASURED",
+   "fields": [
+    "modes",
+    "specials",
+    "bonuses",
+    "board",
+    "act",
+    "premise"
+   ]
+  },
+  {
+   "id": "sound",
+   "what": "Our loudness and file measurements",
+   "path": "studio/library/sound/SLOT-SOUND-RESEARCH.md",
+   "date": "2026-12-24",
+   "label": "MEASURED",
+   "fields": [
+    "sound"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured."
+ ],
+ "set": "teardown",
+ "aliases": [
+  "hot tub"
+ ],
+ "look_tags": {
+  "look": "anime",
+  "big_face": "yes",
+  "cast": "sexualised",
+  "dominant_colour": "green",
+  "main_mechanic": "squares"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

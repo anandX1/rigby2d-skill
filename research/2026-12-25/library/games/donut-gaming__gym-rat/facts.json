@@ -1,0 +1,301 @@
+{
+ "id": "donut-gaming__gym-rat",
+ "name": "Gym Rat",
+ "studio": "donut-gaming",
+ "released": "2026-05-28",
+ "theme": "rat in a gym",
+ "tone": null,
+ "premise": "A glowing zone grows on the board like a pumped-up muscle.",
+ "style": null,
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv named co-owner by the studio, 10 May 2026; Yassuo joined in an unspecified role",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://win.gg/donut-gaming-trainwreckstv-co-owner/"
+  },
+  {
+   "type": "special terms",
+   "status": "CONFIRMED",
+   "detail": "RTP 97.70% (above the normal band)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/games/donut-gaming/gym-rat"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Studio runs weekly community challenges (own Engine profile)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/publishers/donut-gaming?range=30d"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #20 by turnover the month before release (best ever before: #16)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 3651,
+  "players_all": 42845,
+  "bets": 369250,
+  "turnover": 1616284,
+  "days_per_player_adj": 1.07,
+  "hold": 1.04,
+  "date": "2026-12-23",
+  "best_month": 20801,
+  "players_by_month": [
+   11844,
+   20801,
+   5942,
+   6115,
+   5014,
+   5015,
+   3826,
+   3014
+  ]
+ },
+ "board": {
+  "cols": 6,
+  "rows": 5,
+  "win_type": "8 or more of the same symbol anywhere, winners fall away",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "Base",
+   "price": 1,
+   "rtp": 0.977,
+   "max": 25000,
+   "guarantees": null
+  },
+  {
+   "name": "Feature",
+   "price": 3,
+   "rtp": 0.977,
+   "max": 25000,
+   "guarantees": null
+  },
+  {
+   "name": "Bonus",
+   "price": 100,
+   "rtp": 0.977,
+   "max": 25000,
+   "guarantees": "Bonus"
+  },
+  {
+   "name": "Super",
+   "price": 200,
+   "rtp": 0.977,
+   "max": 25000,
+   "guarantees": "Super Bonus"
+  },
+  {
+   "name": "Cheatcode Spin",
+   "price": 500,
+   "rtp": 0.977,
+   "max": 25000,
+   "guarantees": null
+  },
+  {
+   "name": "Cheatcode",
+   "price": 1000,
+   "rtp": 0.977,
+   "max": 25000,
+   "guarantees": null
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Glowing zone",
+   "rule": "Starts as one cell, grows to 3 by 3. Wins that touch it get its multiplier."
+  },
+  {
+   "name": "Green goop",
+   "rule": "Levels up the zone; in the bonus it can add up to 3 spins."
+  },
+  {
+   "name": "Lightning",
+   "rule": "Adds a whole column to the zone."
+  }
+ ],
+ "act": {
+  "one_sentence": "A glowing zone grows and lifts the wins that touch it.",
+  "trigger": "goop or lightning",
+  "changes": "the zone gets bigger",
+  "number": "multiplier of the zone",
+  "cap": "x4,096"
+ },
+ "bonuses": [
+  {
+   "name": "Bonus",
+   "trigger": "3 scatters, or 100x",
+   "spins": "6",
+   "rule": "The zone multiplier stays and grows after each win.",
+   "retrigger": "goop can add spins"
+  },
+  {
+   "name": "Super Bonus",
+   "trigger": "4 or more scatters, or 200x",
+   "spins": null,
+   "rule": "The multiplier doubles with every winning combination.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": null,
+  "below_price": null,
+  "above_price": null,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 45.9
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Low and high symbols not saved.",
+  "Look, motion and sound not measured yet."
+ ],
+ "set": "sibling",
+ "notes": "Weaker game from the same studio as donut-gaming__ganja-snail; kept for comparison.",
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; high RTP; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. RTP may explain return play",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

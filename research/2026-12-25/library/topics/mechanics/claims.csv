@@ -1,0 +1,7 @@
+id,claim,number,source_ids,label,confidence,limits
+MEC1,No act is proven to bring players by itself.,,ME1,MEASURED,medium,Hand-sorted descriptions.
+MEC2,"Reaching in and collecting is the fullest lane, with the best staying among acts with several games.","13 games, staying 1.39",ME1,MEASURED,low,9 games had enough players; several come from tied studios.
+MEC3,Shoving or nudging symbols is nearly empty on Engine but large outside it.,"2 main games, best 715 players",ME1,MEASURED,medium,Real counts are higher.
+MEC4,All five rough models reach a normal return with fewer than 90% empty spins.,below 90%,ME1,MEASURED,medium,"Our own simulation, not a finished game."
+MEC5,"Two of the five models, Ban and Walls, do not yet pass the limit for the top prize.",,ME1,MEASURED,medium,At the tested settings.
+MEC6,"Topple, Shove until it pays and Kick out the wall are the best three templates for us.",,ME1,OPINION,medium,One study's judgement.

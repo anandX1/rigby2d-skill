@@ -1,0 +1,340 @@
+{
+ "id": "twist__58-samurai-dogs-2",
+ "name": "Samurai Dogs 2",
+ "studio": "twist",
+ "released": "2026-08-10",
+ "theme": "samurai dogs by a lake under cherry trees",
+ "tone": null,
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Easygo's first in-house studio; part of the Juice spin-off since 9 Sep 2026",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  },
+  {
+   "type": "unusual pattern",
+   "status": "MEASURED",
+   "detail": "one day = 38% of 30-day turnover",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #5 by turnover the month before release (best ever before: #3); sequel to Samurai Dogs",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 1236,
+  "players_all": 40215,
+  "bets": 492043,
+  "turnover": 652127,
+  "days_per_player_adj": 0.95,
+  "hold": 0.79,
+  "date": "2026-12-23",
+  "best_month": 37043,
+  "players_by_month": [
+   37043,
+   2378,
+   1814,
+   1332,
+   964
+  ]
+ },
+ "board": {
+  "cols": 5,
+  "rows": 3,
+  "win_type": "lines, left to right, winners fall away",
+  "lines": 25
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 10000.0,
+   "guarantees": null,
+   "max_one_in": 1000000,
+   "above_price": 0.051
+  },
+  {
+   "name": "Ante One",
+   "price": 5.0,
+   "rtp": 0.967,
+   "max": 10000.0,
+   "guarantees": null,
+   "max_one_in": 2000000,
+   "above_price": 0.034
+  },
+  {
+   "name": "Ante Two",
+   "price": 10.0,
+   "rtp": 0.967,
+   "max": 10000.0,
+   "guarantees": null,
+   "max_one_in": 1000000,
+   "above_price": 0.077
+  },
+  {
+   "name": "Ante Three",
+   "price": 25.0,
+   "rtp": 0.967,
+   "max": 10000.0,
+   "guarantees": null,
+   "max_one_in": 400000,
+   "above_price": 0.201
+  },
+  {
+   "name": "Ante Four",
+   "price": 200.0,
+   "rtp": 0.967,
+   "max": 10000.0,
+   "guarantees": null,
+   "max_one_in": 500,
+   "above_price": 0.131
+  },
+  {
+   "name": "Ante Five",
+   "price": 400.0,
+   "rtp": 0.967,
+   "max": 10000.0,
+   "guarantees": null,
+   "max_one_in": 250,
+   "above_price": 0.132
+  },
+  {
+   "name": "Ante Six",
+   "price": 600.0,
+   "rtp": 0.967,
+   "max": 10000.0,
+   "guarantees": null,
+   "max_one_in": 167,
+   "above_price": 0.176
+  },
+  {
+   "name": "Ante Seven",
+   "price": 800.0,
+   "rtp": 0.967,
+   "max": 10000.0,
+   "guarantees": null,
+   "max_one_in": 125,
+   "above_price": 0.226
+  },
+  {
+   "name": "Ante Eight",
+   "price": 1000.0,
+   "rtp": 0.967,
+   "max": 10000.0,
+   "guarantees": null,
+   "max_one_in": 100,
+   "above_price": 0.212
+  },
+  {
+   "name": "Bonus One",
+   "price": 500.0,
+   "rtp": 0.967,
+   "max": 10000.0,
+   "guarantees": null,
+   "max_one_in": 20000,
+   "above_price": 0.256
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Global multiplier",
+   "rule": "Starts at x1 and doubles with every fall: up to x128 in the base game and x512 in free spins."
+  },
+  {
+   "name": "Wild",
+   "rule": "When it helps a win it spins and shows a prize of 0.2x to 1,000x, another wild, or MAX."
+  },
+  {
+   "name": "MAX",
+   "rule": "Pays 10,000x and ignores the multiplier."
+  }
+ ],
+ "act": {
+  "one_sentence": "A number doubles every time the board falls again.",
+  "trigger": "a win",
+  "changes": "the multiplier beside the board",
+  "number": "x1, x2, x4 ...",
+  "cap": "x128 base, x512 free spins"
+ },
+ "bonuses": [
+  {
+   "name": "Free spins",
+   "trigger": "3, 4 or 5 Bonus symbols, or 500x",
+   "spins": "6, 8 or 10",
+   "rule": "The multiplier never goes back to x1.",
+   "retrigger": "more Bonus symbols add spins"
+  }
+ ],
+ "maths": {
+  "no_win": 0.828,
+  "below_price": 0.121,
+  "above_price": 0.051,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 13.5
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Symbols, look, motion and sound not studied yet."
+ ],
+ "set": "sibling",
+ "notes": "Weaker game from the same studio as twist__48-bank-basher-2; kept for comparison.",
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

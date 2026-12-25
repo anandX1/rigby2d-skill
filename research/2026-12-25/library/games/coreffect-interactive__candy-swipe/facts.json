@@ -1,0 +1,448 @@
+{
+ "id": "coreffect-interactive__candy-swipe",
+ "name": "Candy Swipe MatchWin™",
+ "studio": "coreffect-interactive",
+ "released": "2026-10-14",
+ "theme": "sweet shop at a funfair",
+ "tone": "cheerful",
+ "premise": "Swap two candies on the board; every swap is a bet.",
+ "style": "glossy cartoon",
+ "advantages": [
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Stake $50,000 Candy Swipe Mania, 26 Oct-27 Nov 2026 (500 x $100); Stake X posts; advert",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://www.hugestakes.com/en/promotions/casino/50000-usd-stake-candy-swipe-mania-20261104-0047/"
+  }
+ ],
+ "stats": {
+  "players_30d": 59564,
+  "players_all": 319855,
+  "bets": 39483486,
+  "turnover": 31920847,
+  "days_per_player_adj": 1.47,
+  "hold": 0.44,
+  "date": "2026-12-23",
+  "best_month": 188309,
+  "left_one_month_after_best": 0.21,
+  "players_by_month": [
+   171688,
+   188309,
+   40407
+  ]
+ },
+ "board": {
+  "cols": 7,
+  "rows": 7,
+  "win_type": "swap neighbours to make 3 or more in a line; breaks and refills",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1,
+   "rtp": 0.966,
+   "max": 49519.5,
+   "guarantees": null,
+   "above_price": null
+  },
+  {
+   "name": "Extra Luck",
+   "price": 2,
+   "rtp": 0.966,
+   "max": 49965.8,
+   "guarantees": "2.5 times the chance of the Ice Bonus"
+  },
+  {
+   "name": "Enhanced Moves",
+   "price": 50,
+   "rtp": 0.966,
+   "max": 49499.95,
+   "guarantees": "a multiplier candy breaks on every move, more bombs and rockets"
+  },
+  {
+   "name": "Ice Bonus",
+   "price": 100,
+   "rtp": 0.966,
+   "max": 48117.95,
+   "guarantees": "the Ice Bonus"
+  },
+  {
+   "name": "Multi Mayhem",
+   "price": 1000,
+   "rtp": 0.964,
+   "max": 49999.95,
+   "guarantees": "half the board is multiplier candies"
+  }
+ ],
+ "paytable": [
+  {
+   "symbol": "any candy",
+   "tier": "all six pay the same",
+   "pays": {
+    "each chain of 3 broken candies after the first": 0.05
+   }
+  }
+ ],
+ "symbols": [
+  {
+   "name": "lemon wedge",
+   "tier": "normal",
+   "picture": "yellow lemon slice",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "jelly star",
+   "tier": "normal",
+   "picture": "purple star",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "gummy cube",
+   "tier": "normal",
+   "picture": "green cube",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "boiled sweet",
+   "tier": "normal",
+   "picture": "blue wrapped sweet",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "jelly bean",
+   "tier": "normal",
+   "picture": "red bean",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "hard candy",
+   "tier": "normal",
+   "picture": "orange candy",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "wrapped multiplier",
+   "tier": "special",
+   "picture": "wrapped sweet with x2 to x10",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "magic candy",
+   "tier": "special",
+   "picture": "glowing red or blue candy",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "rocket",
+   "tier": "special",
+   "picture": "clears a row or column",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "bomb",
+   "tier": "special",
+   "picture": "clears 3 by 3",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  },
+  {
+   "name": "ice block",
+   "tier": "special",
+   "picture": "pale blue block holding a multiplier, bonus only",
+   "frame": null,
+   "idle": null,
+   "land": null,
+   "win": null
+  }
+ ],
+ "specials": [
+  {
+   "name": "Shapes",
+   "rule": "3 in a line breaks three, 4 clears a row or column, 5 or more clears a colour, L, T and + clear the rectangle."
+  },
+  {
+   "name": "Multiplier candies",
+   "rule": "x2 to x10 add up and apply to every chain of the play, also to chains made earlier."
+  },
+  {
+   "name": "Pay rule",
+   "rule": "0.05 x (chains x multiplier - 1)."
+  },
+  {
+   "name": "Shuffle",
+   "rule": "Rare; ends the play and deals a new board."
+  },
+  {
+   "name": "Magic meter",
+   "rule": "Three places that carry over between plays. The rules call it only a picture. We do not copy this."
+  }
+ ],
+ "act": {
+  "one_sentence": "You swap two candies and the board falls to pieces.",
+  "trigger": "your own swipe",
+  "changes": "candies break and refill in steps",
+  "number": "chains times the multiplier",
+  "cap": "about 50,000x"
+ },
+ "bonuses": [
+  {
+   "name": "Ice Bonus",
+   "trigger": "3 magic candies, or 100x",
+   "spins": "5 moves",
+   "rule": "Two rows of ice blocks. Broken blocks add up their multipliers, which multiply all chains.",
+   "retrigger": "each magic candy adds 1 move"
+  }
+ ],
+ "maths": {
+  "no_win": 0,
+  "below_price": 0.944,
+  "above_price": 0.056,
+  "median_win": null,
+  "odds": {
+   "2": 0.0368,
+   "5": 0.01949,
+   "10": 0.008,
+   "50": 0.00225,
+   "100": 0.000937,
+   "1000": 1.3e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 15.3,
+  "median_win_band": [
+   0.25,
+   0.5
+  ],
+  "note": "The base game is split into 48 hidden copies. These numbers are the copy most often quoted (top prize 45,742.8x). Across the copies 2.4% to 6.2% of plays pay more than the bet, and one family of copies pays nothing on 86% of plays."
+ },
+ "wins": [],
+ "timing": {
+  "load": "30.2 MB in all",
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "ringmaster, half body, beside the board",
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [
+  {
+   "event": "payout in the bonus",
+   "type": "cell turns amber with sparkles while the amount floats up",
+   "seconds": null,
+   "camera": null
+  }
+ ],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": "42% of the width, 86% of the height",
+  "mascot_side": "bottom left",
+  "colours": [
+   "sky blue #7fd3fe",
+   "near-black board #0c1226",
+   "candy-cane blue #336fe9",
+   "red #ea4f46",
+   "purple #a6178d",
+   "green #77e062",
+   "yellow #f8e966"
+  ]
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "theme-card",
+   "what": "Our theme study card",
+   "path": "studio/library/slots/theme-study/cards/candy-swipe.md",
+   "date": "2026-12-22",
+   "label": "MEASURED",
+   "fields": [
+    "board",
+    "symbols",
+    "screen",
+    "mascot",
+    "wins",
+    "effects",
+    "sound",
+    "timing",
+    "specials",
+    "bonuses",
+    "paytable"
+   ]
+  },
+  {
+   "id": "swipe-study",
+   "what": "Our study of the swipe, with the in-game rules",
+   "path": "games/zero-rizz/docs/CANDY-SWIPE-STUDY.md",
+   "date": "2026-12-09",
+   "label": "MEASURED",
+   "fields": [
+    "modes",
+    "specials",
+    "bonuses",
+    "board",
+    "act",
+    "paytable"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "The base return is a range, 96.60% to 96.70%, over 48 copies; which copy is used when is not known.",
+  "Spread is given as 13.4, 15.3 and 17.8 on different days.",
+  "Motion, win screens and seconds not measured.",
+  "Sound not measured.",
+  "Mascot rig not measured.",
+  "Average and middle bonus result not measured."
+ ],
+ "set": "older ten",
+ "aliases": [
+  "candy swipe matchwin"
+ ],
+ "look_tags": {
+  "look": "glossy cartoon",
+  "big_face": "no",
+  "cast": "one character",
+  "dominant_colour": "red",
+  "main_mechanic": "swipe"
+ },
+ "audit": {
+  "fairness": 1,
+  "reasons": "campaign",
+  "usable_for": "Craft, maths, first-bet feel. Not reach; holding only after the campaign ended",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

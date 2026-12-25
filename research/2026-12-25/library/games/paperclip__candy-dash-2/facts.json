@@ -1,0 +1,355 @@
+{
+ "id": "paperclip__candy-dash-2",
+ "name": "Candy Dash 2",
+ "studio": "paperclip",
+ "released": "2026-08-27",
+ "theme": "candy",
+ "tone": "cheerful",
+ "premise": null,
+ "style": "glossy cartoon",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Listed under \"Easygo Games\" (Easygo runs Stake); ownership share not published",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://easygo.io/pages/twist/"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Weekly raffles (own Engine profile)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/publishers/paperclip?range=30d"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #2 by turnover the month before release (best ever before: #1); sequel to Candy Dash",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 25225,
+  "players_all": 135915,
+  "bets": 6853124,
+  "turnover": 26976541,
+  "days_per_player_adj": 1.6,
+  "hold": 0.8,
+  "date": "2026-12-23",
+  "best_month": 74813,
+  "players_by_month": [
+   47108,
+   74813,
+   34942,
+   28248,
+   20267
+  ]
+ },
+ "board": {
+  "cols": 7,
+  "rows": 7,
+  "win_type": "clusters of 5 or more, winners fall away",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "BASE",
+   "price": 1,
+   "rtp": 0.96,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 2500000,
+   "no_win": 0.8054,
+   "above_price": 0.0745
+  },
+  {
+   "name": "ANTE",
+   "price": 3,
+   "rtp": 0.96,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 555556,
+   "no_win": 0.8062,
+   "above_price": 0.0538
+  },
+  {
+   "name": "SUPERANTE",
+   "price": 6,
+   "rtp": 0.96,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 277778,
+   "no_win": 0.8169,
+   "above_price": 0.051
+  },
+  {
+   "name": "SPECIAL",
+   "price": 100,
+   "rtp": 0.96,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 12500,
+   "no_win": 0.0,
+   "above_price": 0.2368
+  },
+  {
+   "name": "SPECIALX",
+   "price": 1000,
+   "rtp": 0.96,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 1250,
+   "no_win": 0.0,
+   "above_price": 0.2873
+  },
+  {
+   "name": "BONUS",
+   "price": 100,
+   "rtp": 0.96,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 12500,
+   "no_win": 0.0,
+   "above_price": 0.2407
+  },
+  {
+   "name": "SUPER",
+   "price": 250,
+   "rtp": 0.96,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 5000,
+   "no_win": 0.0,
+   "above_price": 0.2311
+  },
+  {
+   "name": "EPIC",
+   "price": 500,
+   "rtp": 0.96,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 2500,
+   "no_win": 0.0,
+   "above_price": 0.247
+  },
+  {
+   "name": "MYSTERY",
+   "price": 500,
+   "rtp": 0.96,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 4000,
+   "no_win": 0.3998,
+   "above_price": 0.2531
+  },
+  {
+   "name": "MYSTERYROYALE",
+   "price": 1000,
+   "rtp": 0.96,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 521,
+   "no_win": 0.8,
+   "above_price": 0.2
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Square multipliers",
+   "rule": "A winning square starts at x2 and doubles with each win, up to x4,096. They add up under a win."
+  },
+  {
+   "name": "Power-up",
+   "rule": "Explodes the 3 by 3 around it."
+  }
+ ],
+ "act": {
+  "one_sentence": "Every winning square doubles its number.",
+  "trigger": "a win",
+  "changes": "the squares keep and double their numbers",
+  "number": "x2 to x4,096",
+  "cap": "x4,096 a square; 50,000x a round"
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.8054,
+  "below_price": 0.1201,
+  "above_price": 0.0745,
+  "median_win": null,
+  "odds": {
+   "2": 0.03709,
+   "5": 0.01113,
+   "10": 0.00549,
+   "50": 0.00238,
+   "100": 0.001434,
+   "1000": 9.31e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": 96.0,
+  "bonus_median": null,
+  "sd": 49.3,
+  "median_win_band": [
+   0.5,
+   1
+  ],
+  "bonus_median_band": [
+   25,
+   50
+  ],
+  "bonus_measured_on": "BONUS at 100x"
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "profile",
+   "what": "Official game text on Engine Insights (saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "premise",
+    "modes",
+    "paytable",
+    "act"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Motion, screen and sound not measured."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "glossy cartoon",
+  "big_face": "no",
+  "cast": "no character",
+  "dominant_colour": "yellow",
+  "main_mechanic": "squares"
+ },
+ "sequel_of": "Candy Dash",
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

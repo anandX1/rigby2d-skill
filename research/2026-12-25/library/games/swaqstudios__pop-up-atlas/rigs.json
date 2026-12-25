@@ -1,0 +1,71 @@
+{
+ "game": "swaqstudios__pop-up-atlas",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "assets_spine_owl.skel",
+   "bones": 19,
+   "pieces": 18,
+   "springs": 0,
+   "anims": [
+    [
+     "anticipate",
+     1.2,
+     16
+    ],
+    [
+     "blink",
+     6,
+     0
+    ],
+    [
+     "feature_enter",
+     2.4,
+     16
+    ],
+    [
+     "flinch",
+     1,
+     13
+    ],
+    [
+     "idle",
+     12,
+     16
+    ],
+    [
+     "peck",
+     1.5,
+     11
+    ],
+    [
+     "sigh",
+     1.7,
+     13
+    ],
+    [
+     "watch",
+     4,
+     14
+    ],
+    [
+     "wince",
+     2,
+     11
+    ],
+    [
+     "win_big",
+     3.6,
+     17
+    ],
+    [
+     "win_small",
+     1.8,
+     14
+    ]
+   ]
+  }
+ ]
+}

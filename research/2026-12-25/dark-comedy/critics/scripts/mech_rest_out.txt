@@ -1,0 +1,16 @@
+[Walls and Between: copied from the screen of the run at 04:01, 25 Dec 2026; that run was stopped by its time limit before it could save. Ban: second run.]
+== walls: return 0.951, nothing 79.1%, act 20.4% of spins
+   spins with the act: pay nothing 0.0% | something, but at or below the price 28.3% | above the price 71.7% | median 1.62x
+   winning spins without the act: 0% | most acts in one spin 15; acts per acting spin: 1 = 81%, 2 = 13%, 3+ = 7%
+   bonus: average 77x, median 14x, under half the price 69%; biggest that is not the top win 9,045x; 3,000x to 19,999x: 13 of 20,000; top win seen 0; bonuses with no act at all 6.7%
+   bonus ends with the room at full size (7x6): 69%; median by end size: 3: 0x (7%), 4: 1x (6%), 5: 2x (10%), 6: 4x (7%), 7: 32x (69%)
+== between: return 0.971, nothing 85.4%, act 10.9% of spins
+   spins with the act: pay nothing 0.0% | something, but at or below the price 9.9% | above the price 90.1% | median 2.91x
+   winning spins without the act: 23% | most acts in one spin 1; acts per acting spin: 1 = 100%, 2 = 0%, 3+ = 0%
+   bonus: average 81x, median 47x, under half the price 46%; biggest that is not the top win 977x; 3,000x to 19,999x: 0 of 20,000; top win seen 10; bonuses with no act at all 0.3%
+== ban: return 0.961, nothing 77.9%, act 14.0% of spins
+   spins with the act: pay nothing 68.6% | something, but at or below the price 9.4% | above the price 22.0% | median 0.00x
+   winning spins without the act: 80% | most acts in one spin 1; acts per acting spin: 1 = 100%, 2 = 0%, 3+ = 0%
+   bonus: average 75x, median 23x, under half the price 65%; biggest that is not the top win 15,761x; 3,000x to 19,999x: 35 of 20,000; top win seen 0; bonuses with no act at all 0.3%
+memory 132 MB
+time 20s

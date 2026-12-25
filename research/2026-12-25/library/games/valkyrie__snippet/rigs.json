@@ -1,0 +1,957 @@
+{
+ "game": "valkyrie__snippet",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "spines_background_background_basegame.skel",
+   "bones": 97,
+   "pieces": 119,
+   "springs": 1,
+   "anims": [
+    [
+     "idle",
+     12.6,
+     76
+    ]
+   ]
+  },
+  {
+   "name": "spines_background_background_legendary.skel",
+   "bones": 78,
+   "pieces": 76,
+   "springs": 16,
+   "anims": [
+    [
+     "idle",
+     14.2,
+     39
+    ]
+   ]
+  },
+  {
+   "name": "spines_background_background_mythic.skel",
+   "bones": 86,
+   "pieces": 92,
+   "springs": 8,
+   "anims": [
+    [
+     "idle",
+     25.2,
+     64
+    ]
+   ]
+  },
+  {
+   "name": "spines_character_back.skel",
+   "bones": 186,
+   "pieces": 25,
+   "springs": 93,
+   "anims": [
+    [
+     "cutting_c",
+     4.6,
+     59
+    ],
+    [
+     "cutting_l",
+     4.9,
+     62
+    ],
+    [
+     "cutting_miss_1",
+     5.7,
+     58
+    ],
+    [
+     "cutting_miss_2",
+     5.7,
+     58
+    ],
+    [
+     "cutting_miss_3",
+     4.7,
+     58
+    ],
+    [
+     "cutting_miss_4",
+     5.3,
+     60
+    ],
+    [
+     "cutting_miss_5",
+     5.3,
+     60
+    ],
+    [
+     "cutting_r",
+     4.27,
+     62
+    ],
+    [
+     "idle",
+     8,
+     33
+    ],
+    [
+     "movement_1",
+     2.43,
+     43
+    ],
+    [
+     "movement_2",
+     6.27,
+     43
+    ],
+    [
+     "movement_3",
+     5.43,
+     48
+    ],
+    [
+     "movement_4",
+     10.67,
+     36
+    ],
+    [
+     "movement_5",
+     5.13,
+     50
+    ],
+    [
+     "movement_6",
+     7.3,
+     58
+    ]
+   ]
+  },
+  {
+   "name": "spines_character_front.skel",
+   "bones": 186,
+   "pieces": 91,
+   "springs": 93,
+   "anims": [
+    [
+     "cutting_c",
+     4.6,
+     59
+    ],
+    [
+     "cutting_l",
+     4.9,
+     62
+    ],
+    [
+     "cutting_miss_1",
+     5.7,
+     58
+    ],
+    [
+     "cutting_miss_2",
+     5.7,
+     58
+    ],
+    [
+     "cutting_miss_3",
+     4.7,
+     58
+    ],
+    [
+     "cutting_miss_4",
+     5.3,
+     60
+    ],
+    [
+     "cutting_miss_5",
+     5.3,
+     60
+    ],
+    [
+     "cutting_r",
+     4.27,
+     62
+    ],
+    [
+     "idle",
+     8,
+     33
+    ],
+    [
+     "movement_1",
+     2.43,
+     43
+    ],
+    [
+     "movement_2",
+     6.27,
+     43
+    ],
+    [
+     "movement_3",
+     5.43,
+     48
+    ],
+    [
+     "movement_4",
+     10.67,
+     36
+    ],
+    [
+     "movement_5",
+     5.13,
+     50
+    ],
+    [
+     "movement_6",
+     7.3,
+     58
+    ]
+   ]
+  },
+  {
+   "name": "spines_intro_outro_intro.skel",
+   "bones": 78,
+   "pieces": 48,
+   "springs": 27,
+   "anims": [
+    [
+     "idle",
+     2,
+     45
+    ],
+    [
+     "in",
+     1,
+     48
+    ],
+    [
+     "out",
+     0.5,
+     39
+    ]
+   ]
+  },
+  {
+   "name": "spines_intro_outro_intro_mythic.skel",
+   "bones": 123,
+   "pieces": 88,
+   "springs": 21,
+   "anims": [
+    [
+     "idle",
+     2,
+     89
+    ],
+    [
+     "in",
+     1,
+     95
+    ],
+    [
+     "out",
+     0.5,
+     71
+    ]
+   ]
+  },
+  {
+   "name": "spines_intro_outro_intro_super.skel",
+   "bones": 114,
+   "pieces": 70,
+   "springs": 44,
+   "anims": [
+    [
+     "idle",
+     2,
+     72
+    ],
+    [
+     "in",
+     1,
+     75
+    ],
+    [
+     "out",
+     0.5,
+     58
+    ]
+   ]
+  },
+  {
+   "name": "spines_intro_outro_outro.skel",
+   "bones": 103,
+   "pieces": 84,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2.5,
+     76
+    ],
+    [
+     "in",
+     1,
+     97
+    ],
+    [
+     "out",
+     0.5,
+     76
+    ]
+   ]
+  },
+  {
+   "name": "spines_logo_logo.skel",
+   "bones": 30,
+   "pieces": 24,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     6,
+     22
+    ]
+   ]
+  },
+  {
+   "name": "spines_popups_popup_big_win.skel",
+   "bones": 120,
+   "pieces": 35,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2,
+     105
+    ],
+    [
+     "in",
+     1,
+     107
+    ],
+    [
+     "out",
+     0.5,
+     102
+    ]
+   ]
+  },
+  {
+   "name": "spines_popups_popup_insane_win.skel",
+   "bones": 107,
+   "pieces": 48,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2.4,
+     99
+    ],
+    [
+     "in",
+     1.23,
+     97
+    ],
+    [
+     "out",
+     0.5,
+     98
+    ]
+   ]
+  },
+  {
+   "name": "spines_popups_popup_max_win.skel",
+   "bones": 160,
+   "pieces": 80,
+   "springs": 92,
+   "anims": [
+    [
+     "idle",
+     2,
+     57
+    ],
+    [
+     "in",
+     1,
+     61
+    ],
+    [
+     "out",
+     0.5,
+     59
+    ]
+   ]
+  },
+  {
+   "name": "spines_popups_popup_mega_win.skel",
+   "bones": 58,
+   "pieces": 52,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2,
+     54
+    ],
+    [
+     "in",
+     1,
+     55
+    ],
+    [
+     "out",
+     0.53,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "spines_popups_popup_nice_win.skel",
+   "bones": 82,
+   "pieces": 35,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2,
+     75
+    ],
+    [
+     "in",
+     1,
+     75
+    ],
+    [
+     "out",
+     0.5,
+     76
+    ]
+   ]
+  },
+  {
+   "name": "spines_selection_selection.skel",
+   "bones": 12,
+   "pieces": 18,
+   "springs": 0,
+   "anims": [
+    [
+     "action",
+     0.5,
+     5
+    ],
+    [
+     "action_pick",
+     0.5,
+     4
+    ],
+    [
+     "activated_idle",
+     2,
+     5
+    ],
+    [
+     "activated_idle_mobile",
+     2,
+     5
+    ],
+    [
+     "hover",
+     1.33,
+     2
+    ],
+    [
+     "idle",
+     2,
+     3
+    ],
+    [
+     "idle_inactive",
+     0,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "spines_transition_transition.skel",
+   "bones": 110,
+   "pieces": 47,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     0,
+     12
+    ],
+    [
+     "in",
+     1.67,
+     42
+    ],
+    [
+     "out",
+     1.57,
+     66
+    ]
+   ]
+  },
+  {
+   "name": "symbols_highs_bottle.skel",
+   "bones": 75,
+   "pieces": 107,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2,
+     17
+    ],
+    [
+     "landing",
+     0.67,
+     18
+    ],
+    [
+     "lvl_up",
+     1,
+     21
+    ],
+    [
+     "unwrap",
+     1,
+     58
+    ],
+    [
+     "wild_idle",
+     2,
+     48
+    ],
+    [
+     "wild_landing",
+     0.67,
+     51
+    ],
+    [
+     "wild_lvl_up",
+     1,
+     51
+    ],
+    [
+     "wild_win",
+     1,
+     50
+    ],
+    [
+     "wild_wrap",
+     0.87,
+     58
+    ],
+    [
+     "win",
+     1,
+     20
+    ],
+    [
+     "win_no_multi",
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "symbols_highs_guitar.skel",
+   "bones": 72,
+   "pieces": 117,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2,
+     17
+    ],
+    [
+     "landing",
+     0.67,
+     18
+    ],
+    [
+     "lvl_up",
+     1,
+     21
+    ],
+    [
+     "unwrap",
+     1,
+     53
+    ],
+    [
+     "wild_idle",
+     2,
+     43
+    ],
+    [
+     "wild_landing",
+     0.67,
+     45
+    ],
+    [
+     "wild_lvl_up",
+     1,
+     46
+    ],
+    [
+     "wild_win",
+     1,
+     46
+    ],
+    [
+     "wild_wrap",
+     0.87,
+     51
+    ],
+    [
+     "win",
+     1,
+     20
+    ],
+    [
+     "win_no_multi",
+     1,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "symbols_highs_horse.skel",
+   "bones": 78,
+   "pieces": 103,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2,
+     19
+    ],
+    [
+     "landing",
+     0.67,
+     20
+    ],
+    [
+     "lvl_up",
+     1,
+     23
+    ],
+    [
+     "unwrap",
+     1,
+     54
+    ],
+    [
+     "wild_idle",
+     2,
+     52
+    ],
+    [
+     "wild_landing",
+     0.67,
+     51
+    ],
+    [
+     "wild_lvl_up",
+     1,
+     55
+    ],
+    [
+     "wild_win",
+     1,
+     54
+    ],
+    [
+     "wild_wrap",
+     0.87,
+     53
+    ],
+    [
+     "win",
+     1,
+     23
+    ],
+    [
+     "win_no_multi",
+     1,
+     23
+    ]
+   ]
+  },
+  {
+   "name": "symbols_highs_scissors.skel",
+   "bones": 76,
+   "pieces": 106,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2,
+     18
+    ],
+    [
+     "landing",
+     0.67,
+     19
+    ],
+    [
+     "lvl_up",
+     1,
+     22
+    ],
+    [
+     "unwrap",
+     1,
+     58
+    ],
+    [
+     "wild_idle",
+     2,
+     49
+    ],
+    [
+     "wild_landing",
+     0.67,
+     49
+    ],
+    [
+     "wild_lvl_up",
+     1,
+     51
+    ],
+    [
+     "wild_win",
+     1,
+     50
+    ],
+    [
+     "wild_wrap",
+     0.87,
+     57
+    ],
+    [
+     "win",
+     1,
+     21
+    ],
+    [
+     "win_no_multi",
+     1,
+     21
+    ]
+   ]
+  },
+  {
+   "name": "symbols_highs_shoe.skel",
+   "bones": 73,
+   "pieces": 111,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2,
+     15
+    ],
+    [
+     "landing",
+     0.67,
+     16
+    ],
+    [
+     "lvl_up",
+     1,
+     19
+    ],
+    [
+     "unwrap",
+     1,
+     56
+    ],
+    [
+     "wild_idle",
+     2,
+     46
+    ],
+    [
+     "wild_landing",
+     0.67,
+     47
+    ],
+    [
+     "wild_lvl_up",
+     1,
+     49
+    ],
+    [
+     "wild_win",
+     1,
+     48
+    ],
+    [
+     "wild_wrap",
+     0.87,
+     55
+    ],
+    [
+     "win",
+     1,
+     18
+    ],
+    [
+     "win_no_multi",
+     1,
+     18
+    ]
+   ]
+  },
+  {
+   "name": "symbols_lows_clover.skel",
+   "bones": 6,
+   "pieces": 17,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     1.33,
+     4
+    ],
+    [
+     "landing",
+     0.67,
+     4
+    ],
+    [
+     "win",
+     1.33,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "symbols_lows_diamond.skel",
+   "bones": 6,
+   "pieces": 14,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     1.33,
+     4
+    ],
+    [
+     "landing",
+     0.67,
+     4
+    ],
+    [
+     "win",
+     1.33,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "symbols_lows_heart.skel",
+   "bones": 6,
+   "pieces": 14,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     1.33,
+     4
+    ],
+    [
+     "landing",
+     0.67,
+     4
+    ],
+    [
+     "win",
+     1.33,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "symbols_lows_spade.skel",
+   "bones": 6,
+   "pieces": 14,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     1.33,
+     4
+    ],
+    [
+     "landing",
+     0.67,
+     4
+    ],
+    [
+     "win",
+     1.33,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "symbols_specials_scatter.skel",
+   "bones": 19,
+   "pieces": 59,
+   "springs": 0,
+   "anims": [
+    [
+     "appear",
+     0.67,
+     6
+    ],
+    [
+     "idle",
+     2,
+     14
+    ],
+    [
+     "landing",
+     0.67,
+     8
+    ],
+    [
+     "win",
+     1.33,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "symbols_specials_wrapper.skel",
+   "bones": 46,
+   "pieces": 63,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     2,
+     38
+    ],
+    [
+     "landing",
+     0.67,
+     37
+    ],
+    [
+     "win",
+     1,
+     40
+    ]
+   ]
+  }
+ ]
+}

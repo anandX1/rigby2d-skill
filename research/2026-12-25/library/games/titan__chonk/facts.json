@@ -1,0 +1,524 @@
+{
+ "id": "titan__chonk",
+ "name": "Chonk",
+ "studio": "titan",
+ "released": "2026-11-17",
+ "theme": "very fat animal",
+ "tone": "silly",
+ "premise": null,
+ "style": "glossy cartoon",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Stake's own page: founded 2024 out of a partnership with Twist Gaming; ownership not published",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake.com/casino/group/titan-gaming"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #5 by turnover the month before release (best ever before: #1)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 24939,
+  "players_all": 44258,
+  "bets": 3690825,
+  "turnover": 4967949,
+  "days_per_player_adj": 1.16,
+  "hold": 0.08,
+  "date": "2026-12-23",
+  "best_month": 39211,
+  "players_by_month": [
+   39211,
+   8941
+  ]
+ },
+ "board": {
+  "cols": 7,
+  "rows": 7,
+  "win_type": "connected symbols on a grid with tile multipliers, winners fall away",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 4688656,
+   "no_win": 0.8022,
+   "above_price": 0.0797
+  },
+  {
+   "name": "ante",
+   "price": 2,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 1907798,
+   "no_win": 0.7969,
+   "above_price": 0.0547
+  },
+  {
+   "name": "ante2",
+   "price": 4,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 867021,
+   "no_win": 0.7959,
+   "above_price": 0.0375
+  },
+  {
+   "name": "ante3",
+   "price": 8,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 289521,
+   "no_win": 0.7962,
+   "above_price": 0.0237
+  },
+  {
+   "name": "scatter_spin",
+   "price": 50,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 54991,
+   "no_win": 0.7395,
+   "above_price": 0.1512
+  },
+  {
+   "name": "max_win_spin",
+   "price": 1000,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 168,
+   "no_win": 0.9194,
+   "above_price": 0.0776
+  },
+  {
+   "name": "bonus1",
+   "price": 100,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 44027,
+   "no_win": 0.0,
+   "above_price": 0.1948
+  },
+  {
+   "name": "bonus2",
+   "price": 300,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 11666,
+   "no_win": 0.0,
+   "above_price": 0.1877
+  },
+  {
+   "name": "bonus3",
+   "price": 700,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 3192,
+   "no_win": 0.0,
+   "above_price": 0.1941
+  },
+  {
+   "name": "bonus4",
+   "price": 1500,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 930,
+   "no_win": 0.0,
+   "above_price": 0.2093
+  },
+  {
+   "name": "bonus_mystery",
+   "price": 690,
+   "rtp": 0.9601,
+   "max": 50000,
+   "guarantees": null,
+   "max_one_in": 2129,
+   "no_win": 0.5,
+   "above_price": 0.1424
+  },
+  {
+   "name": "bonus1Battle",
+   "price": 100,
+   "rtp": 0.9601,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 666667,
+   "no_win": 0.5,
+   "above_price": 0.2914
+  },
+  {
+   "name": "bonus2Battle",
+   "price": 300,
+   "rtp": 0.9601,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 222222,
+   "no_win": 0.5,
+   "above_price": 0.2571
+  },
+  {
+   "name": "bonus3Battle",
+   "price": 700,
+   "rtp": 0.9601,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 95238,
+   "no_win": 0.5,
+   "above_price": 0.2541
+  },
+  {
+   "name": "bonus4Battle",
+   "price": 1500,
+   "rtp": 0.9601,
+   "max": 100000,
+   "guarantees": null,
+   "max_one_in": 44444,
+   "no_win": 0.5,
+   "above_price": 0.2748
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Super size",
+   "rule": "One symbol grows cell by cell into a block of 3 by 3 up to 7 by 7."
+  },
+  {
+   "name": "Sweet swap",
+   "rule": "Low symbols become high ones."
+  },
+  {
+   "name": "Sugar spit",
+   "rule": "He spits sweets that turn symbols wild."
+  },
+  {
+   "name": "Belly flop",
+   "rule": "He drops onto the board."
+  },
+  {
+   "name": "Donut meter",
+   "rule": "Fills with winning symbols."
+  },
+  {
+   "name": "Tile multipliers",
+   "rule": "Grow up to x512."
+  }
+ ],
+ "act": {
+  "one_sentence": "He spits, swaps or drops his belly on the board.",
+  "trigger": "the donut meter is full",
+  "changes": "symbols turn wild, get better or join into one block",
+  "number": "tile multipliers",
+  "cap": "x512 a tile"
+ },
+ "bonuses": [
+  {
+   "name": "Just a Bite",
+   "trigger": "2 more Bonus symbols than none; exact count not saved",
+   "spins": "10",
+   "rule": "Tiles light up and grow.",
+   "retrigger": null
+  },
+  {
+   "name": "Sugar Daddy, Belly Business, Mass Destruction, CHONK Empire",
+   "trigger": "more Bonus symbols",
+   "spins": "10",
+   "rule": "All tiles lit, or start at x2 or x4.",
+   "retrigger": null
+  }
+ ],
+ "maths": {
+  "no_win": 0.8022,
+  "below_price": 0.1182,
+  "above_price": 0.0797,
+  "median_win": null,
+  "odds": {
+   "2": 0.05109,
+   "5": 0.02539,
+   "10": 0.01145,
+   "50": 0.00236,
+   "100": 0.001091,
+   "1000": 6.04e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 42.6,
+  "median_win_band": [
+   0.5,
+   1
+  ]
+ },
+ "wins": [
+  {
+   "tier": "big",
+   "from_x": null,
+   "seconds": 1.33,
+   "beats": "hold 1.33 s"
+  },
+  {
+   "tier": "mega",
+   "from_x": null,
+   "seconds": 1.33,
+   "beats": "hold 1.33 s"
+  },
+  {
+   "tier": "epic",
+   "from_x": null,
+   "seconds": 1.67,
+   "beats": "hold 1.67 s"
+  },
+  {
+   "tier": "max",
+   "from_x": null,
+   "seconds": 1.33,
+   "beats": "hold 1.33 s"
+  }
+ ],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": "whole animal beside the board",
+  "pieces": 165,
+  "bones": 197,
+  "meshes": null,
+  "springs": 0,
+  "animations": [
+   {
+    "name": "1_activate1",
+    "seconds": 1,
+    "trigger": null
+   },
+   {
+    "name": "1_activate2",
+    "seconds": 1.17,
+    "trigger": null
+   },
+   {
+    "name": "1_activate3",
+    "seconds": 2,
+    "trigger": null
+   },
+   {
+    "name": "1_activate4",
+    "seconds": 1.5,
+    "trigger": null
+   },
+   {
+    "name": "1_idle_land",
+    "seconds": 2,
+    "trigger": null
+   },
+   {
+    "name": "1_idle_port",
+    "seconds": 2,
+    "trigger": null
+   },
+   {
+    "name": "2_emp_activate",
+    "seconds": 1,
+    "trigger": null
+   },
+   {
+    "name": "2_emp_idle",
+    "seconds": 2,
+    "trigger": null
+   },
+   {
+    "name": "3_fly_in",
+    "seconds": 0.4,
+    "trigger": null
+   },
+   {
+    "name": "3_fly_loop",
+    "seconds": 1,
+    "trigger": null
+   },
+   {
+    "name": "3_fly_out",
+    "seconds": 0.33,
+    "trigger": null
+   }
+  ],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rig-measure",
+   "what": "Bones, pieces, springs and seconds measured from the game rigs",
+   "path": "docs/research/dark-comedy/cache/acts/facts.json",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "mascot",
+    "symbols",
+    "wins",
+    "timing",
+    "effects"
+   ]
+  },
+  {
+   "id": "rules",
+   "what": "The game's own rules text (saved)",
+   "path": "studio/library/ideas/data/rules/chonk.txt",
+   "date": "2026-12-17",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "act",
+    "modes"
+   ]
+  },
+  {
+   "id": "spine-study",
+   "what": "Our Spine, lazy-mascot and pose studies",
+   "path": "studio/library/mascot/SPINE-STUDY.md",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "mascot"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Board size is read from the 7x7 block; not confirmed.",
+  "Exact number of Bonus symbols per bonus not saved.",
+  "Sound not measured, but the rules file lists what each sound is for."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "glossy cartoon",
+  "big_face": "yes",
+  "cast": "one character",
+  "dominant_colour": "purple",
+  "main_mechanic": "squares"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

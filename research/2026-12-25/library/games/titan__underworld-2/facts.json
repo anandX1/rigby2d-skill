@@ -1,0 +1,413 @@
+{
+ "id": "titan__underworld-2",
+ "name": "Underworld 2",
+ "studio": "titan",
+ "released": "2026-12-02",
+ "theme": "Hades and the underworld",
+ "tone": "epic",
+ "premise": null,
+ "style": "semi-real painted",
+ "advantages": [
+  {
+   "type": "Stake tie",
+   "status": "CONFIRMED",
+   "detail": "Stake's own page: founded 2024 out of a partnership with Twist Gaming; ownership not published",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake.com/casino/group/titan-gaming"
+  },
+  {
+   "type": "push",
+   "status": "LIKELY",
+   "detail": "Weekly Stake forum challenge 7-14 Dec 2026 (search text only)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stakecommunity.com/board/138-casino/"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #6 by turnover the month before release (best ever before: #1); sequel to Underworld",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 42614,
+  "players_all": 42614,
+  "bets": 6678509,
+  "turnover": 9883238,
+  "days_per_player_adj": 1.22,
+  "hold": 0.15,
+  "date": "2026-12-23",
+  "best_month": 42614,
+  "players_by_month": [
+   42614
+  ]
+ },
+ "board": {
+  "cols": 6,
+  "rows": null,
+  "win_type": "winners fall away; exact win rule not saved",
+  "lines": 0
+ },
+ "modes": [
+  {
+   "name": "base",
+   "price": 1,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 7305457,
+   "no_win": 0.8035,
+   "above_price": 0.0754
+  },
+  {
+   "name": "ante",
+   "price": 2,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 2288485,
+   "no_win": 0.8,
+   "above_price": 0.0503
+  },
+  {
+   "name": "ante2",
+   "price": 4,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 723670,
+   "no_win": 0.8001,
+   "above_price": 0.036
+  },
+  {
+   "name": "ante3",
+   "price": 12,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 148166,
+   "no_win": 0.8001,
+   "above_price": 0.0134
+  },
+  {
+   "name": "scatter_spin",
+   "price": 50,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 57765,
+   "no_win": 0.6529,
+   "above_price": 0.133
+  },
+  {
+   "name": "special_spin_1",
+   "price": 500,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 5824,
+   "no_win": 0.1853,
+   "above_price": 0.1563
+  },
+  {
+   "name": "special_spin_2",
+   "price": 1000,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 69,
+   "no_win": 0.9856,
+   "above_price": 0.0144
+  },
+  {
+   "name": "bonus1",
+   "price": 150,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 32970,
+   "no_win": 0.0016,
+   "above_price": 0.212
+  },
+  {
+   "name": "bonus2",
+   "price": 400,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 9068,
+   "no_win": 0.0,
+   "above_price": 0.2214
+  },
+  {
+   "name": "bonus3",
+   "price": 1000,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 1603,
+   "no_win": 0.0,
+   "above_price": 0.2289
+  },
+  {
+   "name": "bonus1Battle",
+   "price": 150,
+   "rtp": 0.9601,
+   "max": 133332,
+   "guarantees": null,
+   "max_one_in": 592587,
+   "no_win": 0.5,
+   "above_price": 0.2932
+  },
+  {
+   "name": "bonus2Battle",
+   "price": 400,
+   "rtp": 0.9601,
+   "max": 133332,
+   "guarantees": null,
+   "max_one_in": 222220,
+   "no_win": 0.5,
+   "above_price": 0.2689
+  },
+  {
+   "name": "bonus3Battle",
+   "price": 1000,
+   "rtp": 0.9601,
+   "max": 133332,
+   "guarantees": null,
+   "max_one_in": 88888,
+   "no_win": 0.5,
+   "above_price": 0.3115
+  },
+  {
+   "name": "bonus_mystery",
+   "price": 520,
+   "rtp": 0.9601,
+   "max": 66666,
+   "guarantees": null,
+   "max_one_in": 3742,
+   "no_win": 0.5,
+   "above_price": 0.17
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [
+  {
+   "name": "Multiplier portals",
+   "rule": "Their total multiplies the whole chain of wins."
+  },
+  {
+   "name": "MAX WIN portal",
+   "rule": "Pays the top prize."
+  },
+  {
+   "name": "Level up",
+   "rule": "In the bonus each level adds 2 spins."
+  }
+ ],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [
+  {
+   "name": "Soul Harvest",
+   "trigger": "4 Bonus symbols",
+   "spins": "10",
+   "rule": "Each level adds 2 spins.",
+   "retrigger": "level up"
+  },
+  {
+   "name": "Demon's Wrath",
+   "trigger": "5 Bonus symbols",
+   "spins": "10",
+   "rule": "Portals start at 10x.",
+   "retrigger": "level up"
+  }
+ ],
+ "maths": {
+  "no_win": 0.8035,
+  "below_price": 0.1212,
+  "above_price": 0.0754,
+  "median_win": null,
+  "odds": {
+   "2": 0.05136,
+   "5": 0.02891,
+   "10": 0.01272,
+   "50": 0.00204,
+   "100": 0.000994,
+   "1000": 6.61e-05
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 44.0,
+  "median_win_band": [
+   1,
+   2
+  ]
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-exact",
+   "what": "Our exact payout tables read from the public game maths",
+   "path": "studio/library/maths/atlas/data/exact.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "look-tags",
+   "what": "Look and mechanic tags given from the cover and official text",
+   "path": "docs/research/category-dec25/D-look-and-mechanics-tags.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "style",
+    "look_tags"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "rules",
+   "what": "The game's own rules text (saved)",
+   "path": "studio/library/ideas/data/rules/underworld-2.txt",
+   "date": "2026-12-17",
+   "label": "SOURCE",
+   "fields": [
+    "board",
+    "specials",
+    "bonuses",
+    "act",
+    "modes"
+   ]
+  },
+  {
+   "id": "sound",
+   "what": "Our loudness and file measurements",
+   "path": "studio/library/sound/SLOT-SOUND-RESEARCH.md",
+   "date": "2026-12-24",
+   "label": "MEASURED",
+   "fields": [
+    "sound"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "Rows not saved.",
+  "Motion and screen not measured. Loudness is in the sound study, not joined here yet."
+ ],
+ "set": "teardown",
+ "look_tags": {
+  "look": "semi-real painted",
+  "big_face": "no",
+  "cast": "one character",
+  "dominant_colour": "red",
+  "main_mechanic": "chain"
+ },
+ "audit": {
+  "fairness": 0,
+  "reasons": "Stake/Easygo tie CONFIRMED; campaign; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand. Under 45 days old: says nothing yet about holding",
+  "search_depth": "one or two searches and the official Engine profile",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

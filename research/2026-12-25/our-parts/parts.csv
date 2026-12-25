@@ -1,0 +1,30 @@
+part,path,used_by,state,before_a_new_game
+Game shell (controls + bonus page + menu + settings),studio/ui/studio-ui.js; studio-ui.css,gullet; mr-chuckles,ready,Set the --su-* colours; give words and pictures to studioUI(); write a menu.js; one person edits the kit at a time
+Stake server link (bets + currencies + social words + replay calls),studio/ui/rgs.js,gullet; mr-chuckles (Missprint keeps its own older copy: greybox/rgs.js),ready,Give mode names and a function that reads the book's total
+Session flow (low balance + reconnect + resume open round),studio/ui/session.js,gullet; mr-chuckles,ready,Write the small game adapter (levels; bet; mode; resume)
+Message cards,studio/ui/note.js,gullet; mr-chuckles (Missprint: greybox/messages.js),ready,Theme colours only
+Brand intro + fonts,studio/ui/hat.js; studio/ui/assets,gullet; mr-chuckles,ready,Nothing
+Replay,studio/ui/rgs.js + session.js + studio-ui.js (ui.replay),gullet; mr-chuckles; Missprint own,ready in kit; playback is per game,Game must play a recorded round without wallet calls
+Loading screen and load list,games/gullet/frontend/js/load.js + load.json; games/mr-chuckles/game/src/loader.mjs,one each,tied to one game,Pull one loader into studio/ui
+Win screens and count-up,games/gullet/frontend/js/winfx.js levels.js impact.js; games/mr-chuckles/game/src/wins.mjs impact.mjs,one each,tied to one game,Rewrite or copy and re-art; not in the kit
+Low-end mode,games/misprint/greybox/perf.js; games/gullet/frontend/js/load.js (few) and sound.js (lite),missprint; gullet; none found in mr-chuckles,tied to one game,Move the device test into the kit; each game still chooses what gets lighter
+Sound player,games/mr-chuckles/game/src/sound.mjs; games/gullet/frontend/js/sound.js; games/misprint/greybox/sound.js,one each,tied to one game; late-sound fault in Missprint (seen live); risk in gullet (code reading),Make one shared player that loads one effects file on the loading screen
+Effects packer (all effects in one file),games/mr-chuckles/game/tools/sound_pack.py,mr-chuckles,tied to one game; not yet checked on Engine,Move to studio/tools/sound
+Sound making tools,studio/tools/sound/ (kit; song; joins; takes; listen; devices),mr-chuckles; others unknown,ready (not run today),New prompts and recordings per game
+Rig runtime,*/vendor/rigby2d-pixi-0.5.1.mjs (3 copies),missprint; gullet; mr-chuckles,works but 3 different copies (2 to 6 lines differ),Choose one copy with all fixes and put it in studio/
+Rig editor and templates,tools/Rigby2D-Studio; studio/tools/rigby-templates/templates.py; skills mascot-rig and studio-animation,gullet; mr-chuckles; missprint,ready as tools; moves are never reusable,Pieces drawn per character
+Symbol animation and effects,games/gullet/frontend/js (cuts.js; forged.js; flex.js); games/mr-chuckles/game/src/symacts.mjs; games/misprint/greybox/symbol-rigs.mjs,one each,tied to one game,New per game
+Bonus scenes and board,games/*/(board.js; scenes.mjs; room_*.mjs),one each,tied to one game,New per game
+VFX library,studio/vfx,unknown (owner cut some bursts 11 Dec),unknown,Open and test before counting on it
+Maths lab,studio/library/maths/lab (lab.py; audit; fit; tune; wallet; proof),gullet; mr-chuckles; missprint,ready (not run today),Feed it the new game's table
+Maths atlas (98 real tables),studio/library/maths/atlas,all new planning,ready,Nothing
+Feel judges,.claude/skills/feel-panel; studio/library/maths/panel,sink-or-roll; gullet; mr-chuckles,ready (not run today),Candidate maths in the expected format
+Math engine and book builder,games/gullet/math (engine.py; build.py; pack.py); games/mr-chuckles/math (sim.py; build.py; pack.py); sdk/math-sdk,one each,tied to one game,New rules engine per game; copy the build and pack shape
+Stake stand-in server,studio/tools/mock_rgs.py,gullet; mr-chuckles; missprint,ready,Point it at the new publish folder
+Game tests (live / load / smooth / rules),games/gullet/frontend/tools; games/misprint/tools,one each,tied to one game,Copy and edit the selectors and modes
+Stake rule checklist,studio/library/STAKE-FRONTEND-CHECKLIST.md,all,ready (manual); its 'one game in approval' line is out of date if Dung Roller counts as live,Walk every line on the upload folder
+Front-end upload builder,games/gullet/frontend/tools/build.py; games/mr-chuckles/game/tools/build.py; games/misprint/tools/build_stake.py; dung-roller and sink-or-roll tools/build_stake.py,one each,tied to one game,Make one shared builder; chuckles one is the best start (bundles; packs sound; checks)
+Image generator,studio/tools/codex_img.py,all,ready; one run at a time,Write briefs and attach references
+Cut-out tools,studio/tools/cutout/cutout.py; studio/tools/sam/guided_cut.py,several,ready with hand work,Per-picture checks
+Top-game study,studio/tools/spine-study/study.py,all planning,ready,Study only; never ship their art
+Name and cover checks,studio/library/ideas/names.py; look.py; sheet.py,all,ready (not run today),Nothing

@@ -1,0 +1,270 @@
+{
+ "id": "donut-gaming__cattle-clash",
+ "name": "Cattle Clash",
+ "studio": "donut-gaming",
+ "released": "2026-06-19",
+ "theme": "sport",
+ "tone": null,
+ "premise": null,
+ "style": null,
+ "advantages": [
+  {
+   "type": "creator tie",
+   "status": "CONFIRMED",
+   "detail": "Trainwreckstv named co-owner by the studio, 10 May 2026; Yassuo joined in an unspecified role",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://win.gg/donut-gaming-trainwreckstv-co-owner/"
+  },
+  {
+   "type": "push",
+   "status": "CONFIRMED",
+   "detail": "Studio runs weekly community challenges (own Engine profile)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "link": "https://stake-engine.com/api/insights/publishers/donut-gaming?range=30d"
+  },
+  {
+   "type": "known studio",
+   "status": "MEASURED",
+   "detail": "studio was #10 by turnover the month before release (best ever before: #10)",
+   "source": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25"
+  }
+ ],
+ "stats": {
+  "players_30d": 7237,
+  "players_all": 37101,
+  "bets": 1567924,
+  "turnover": 3035745,
+  "days_per_player_adj": 1.17,
+  "hold": 1.06,
+  "date": "2026-12-23",
+  "best_month": 13503,
+  "players_by_month": [
+   13503,
+   8554,
+   5077,
+   4060,
+   3225,
+   8735,
+   5935
+  ]
+ },
+ "board": {
+  "cols": null,
+  "rows": null,
+  "win_type": null,
+  "lines": null
+ },
+ "modes": [
+  {
+   "name": "Base game",
+   "price": 1.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 5000000,
+   "above_price": 0.028
+  },
+  {
+   "name": "Bonus Chance",
+   "price": 3.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 1700000,
+   "above_price": 0.024
+  },
+  {
+   "name": "Bonus buy",
+   "price": 100.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 8333,
+   "above_price": 0.19
+  },
+  {
+   "name": "Super bonus",
+   "price": 300.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": "Super Bonus",
+   "max_one_in": 4167,
+   "above_price": 0.252
+  },
+  {
+   "name": "Random Bonus",
+   "price": 300.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 1074,
+   "above_price": 0.153
+  },
+  {
+   "name": "Cheatcode Chance",
+   "price": 10.0,
+   "rtp": 0.967,
+   "max": 25000.0,
+   "guarantees": null,
+   "max_one_in": 20000,
+   "above_price": 0.012
+  }
+ ],
+ "paytable": [],
+ "symbols": [],
+ "specials": [],
+ "act": {
+  "one_sentence": null,
+  "trigger": null,
+  "changes": null,
+  "number": null,
+  "cap": null
+ },
+ "bonuses": [],
+ "maths": {
+  "no_win": 0.895,
+  "below_price": 0.077,
+  "above_price": 0.028,
+  "median_win": null,
+  "odds": {
+   "2": null,
+   "5": null,
+   "10": null,
+   "50": null,
+   "100": null,
+   "1000": null
+  },
+  "bonus_one_in": null,
+  "bonus_avg": null,
+  "bonus_median": null,
+  "sd": 28.7
+ },
+ "wins": [],
+ "timing": {
+  "load": null,
+  "spin": null,
+  "small_win": null,
+  "big_win": null,
+  "bonus_intro": null
+ },
+ "mascot": {
+  "body": null,
+  "pieces": null,
+  "bones": null,
+  "meshes": null,
+  "springs": null,
+  "animations": [],
+  "expressions": []
+ },
+ "effects": [],
+ "sound": {
+  "files": null,
+  "total_mb": null,
+  "music": [],
+  "effects": [],
+  "ducking": null
+ },
+ "screen": {
+  "board_share": null,
+  "mascot_side": null,
+  "colours": []
+ },
+ "sources": [
+  {
+   "id": "insights-30d",
+   "what": "Engine Insights, 30 days to 23 Dec 2026 (our saved copy)",
+   "path": "docs/research/category-dec25/cache-look/details.json",
+   "date": "2026-12-23",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released"
+   ]
+  },
+  {
+   "id": "insights-all",
+   "what": "Studio release list: all-time players, max win, RTP, spread",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats.players_all",
+    "maths.sd",
+    "modes"
+   ]
+  },
+  {
+   "id": "atlas-modes",
+   "what": "Mode list with prices, top prize and win share",
+   "path": "studio/library/maths/atlas/data/modes.json",
+   "date": "2026-12-17",
+   "label": "MEASURED",
+   "fields": [
+    "maths",
+    "modes"
+   ]
+  },
+  {
+   "id": "theme-tags",
+   "what": "Theme group given from the name and official text",
+   "path": "docs/research/category-dec25/C-studio-releases.csv",
+   "date": "2026-12-25",
+   "label": "OPINION",
+   "fields": [
+    "theme"
+   ]
+  },
+  {
+   "id": "why",
+   "what": "Our study of why the ten worked",
+   "path": "docs/research/dark-comedy/12-WHY-THEY-WORKED.md",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "advantages"
+   ]
+  },
+  {
+   "id": "games-master",
+   "what": "Our table of 6,754 Engine games: players by month, turnover, prices",
+   "path": "docs/research/dark-comedy/games-master.csv",
+   "date": "2026-12-25",
+   "label": "MEASURED",
+   "fields": [
+    "stats",
+    "released",
+    "maths.sd"
+   ]
+  },
+  {
+   "id": "audit-table",
+   "what": "Audit of unfair help, one row per game",
+   "path": "docs/research/dark-comedy/advantages.csv",
+   "date": "2026-12-25",
+   "label": "SOURCE",
+   "fields": [
+    "advantages",
+    "audit"
+   ]
+  }
+ ],
+ "gaps": [
+  "Pay table not saved.",
+  "How often the bonus comes by itself is not measured.",
+  "No official text or study saved: board, symbols, act and bonuses are unknown."
+ ],
+ "set": "sibling",
+ "notes": "Weaker game from the same studio as donut-gaming__ganja-snail; kept for comparison.",
+ "audit": {
+  "fairness": 0,
+  "reasons": "creator tie CONFIRMED; fame carried in",
+  "usable_for": "Craft, maths, return play against a sibling from the same studio. Not reach, not theme demand",
+  "search_depth": "several searches, official pages, press",
+  "source": "docs/research/dark-comedy/advantages.csv",
+  "date": "2026-12-25"
+ }
+}

@@ -1,0 +1,932 @@
+{
+ "game": "donut-gaming__retail-rampage",
+ "note": "Our own measurements: skeleton name, bones, pieces (slots), springs, and every animation as [name, seconds, moving bones]. No art.",
+ "source": "docs/research/dark-comedy/cache/acts/facts.json",
+ "date": "2026-12-25",
+ "skeletons": [
+  {
+   "name": "cam_bait_bait.skel",
+   "bones": 1,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "appear",
+     0.33,
+     0
+    ],
+    [
+     "disappear",
+     0.4,
+     0
+    ],
+    [
+     "idle",
+     2,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "cam_character_character.skel",
+   "bones": 103,
+   "pieces": 91,
+   "springs": 0,
+   "anims": [
+    [
+     "idle",
+     8,
+     16
+    ],
+    [
+     "scan",
+     1,
+     16
+    ],
+    [
+     "scanner_frenzy",
+     2,
+     55
+    ]
+   ]
+  },
+  {
+   "name": "cam_coupons_coupons.skel",
+   "bones": 485,
+   "pieces": 339,
+   "springs": 0,
+   "anims": [
+    [
+     "1_idle",
+     12,
+     26
+    ],
+    [
+     "1_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "1_reset",
+     1.2,
+     26
+    ],
+    [
+     "2_idle",
+     12,
+     26
+    ],
+    [
+     "2_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "2_reset",
+     1.2,
+     26
+    ],
+    [
+     "3_idle",
+     12,
+     26
+    ],
+    [
+     "3_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "3_reset",
+     1.2,
+     26
+    ],
+    [
+     "4_idle",
+     12,
+     26
+    ],
+    [
+     "4_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "4_reset",
+     1.2,
+     26
+    ],
+    [
+     "5_idle",
+     12,
+     26
+    ],
+    [
+     "5_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "5_reset",
+     1.2,
+     26
+    ],
+    [
+     "6_idle",
+     12,
+     26
+    ],
+    [
+     "6_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "6_reset",
+     1.2,
+     26
+    ],
+    [
+     "7_idle",
+     12,
+     26
+    ],
+    [
+     "7_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "7_reset",
+     1.2,
+     26
+    ],
+    [
+     "8_idle",
+     12,
+     26
+    ],
+    [
+     "8_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "8_reset",
+     1.2,
+     26
+    ],
+    [
+     "9_idle",
+     12,
+     26
+    ],
+    [
+     "9_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "9_reset",
+     1.2,
+     26
+    ],
+    [
+     "10_idle",
+     12,
+     26
+    ],
+    [
+     "10_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "10_reset",
+     1.2,
+     26
+    ],
+    [
+     "11_idle",
+     12,
+     26
+    ],
+    [
+     "11_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "11_reset",
+     1.2,
+     26
+    ],
+    [
+     "12_idle",
+     12,
+     26
+    ],
+    [
+     "12_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "12_reset",
+     1.2,
+     26
+    ],
+    [
+     "13_idle",
+     12,
+     26
+    ],
+    [
+     "13_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "13_reset",
+     1.2,
+     26
+    ],
+    [
+     "14_idle",
+     12,
+     26
+    ],
+    [
+     "14_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "14_reset",
+     1.2,
+     26
+    ],
+    [
+     "15_idle",
+     12,
+     26
+    ],
+    [
+     "15_upgrade",
+     1.8,
+     26
+    ],
+    [
+     "15_reset",
+     1.2,
+     26
+    ],
+    [
+     "conveyor_roll",
+     12,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "cam_high_high.skel",
+   "bones": 93,
+   "pieces": 69,
+   "springs": 0,
+   "anims": [
+    [
+     "H1_explode",
+     0.48,
+     2
+    ],
+    [
+     "H1_fall",
+     0.72,
+     2
+    ],
+    [
+     "H1_gr_compress",
+     1.08,
+     3
+    ],
+    [
+     "H1_idle",
+     4.2,
+     2
+    ],
+    [
+     "H1_on",
+     1.48,
+     3
+    ],
+    [
+     "H2_explode",
+     0.48,
+     2
+    ],
+    [
+     "H2_fall",
+     0.72,
+     2
+    ],
+    [
+     "H2_gr_compress",
+     1.08,
+     3
+    ],
+    [
+     "H2_idle",
+     4.2,
+     2
+    ],
+    [
+     "H2_on",
+     1.53,
+     3
+    ],
+    [
+     "H3_explode",
+     0.48,
+     2
+    ],
+    [
+     "H3_fall",
+     0.72,
+     2
+    ],
+    [
+     "H3_gr_compress",
+     1.08,
+     3
+    ],
+    [
+     "H3_idle",
+     4.2,
+     2
+    ],
+    [
+     "H3_on",
+     1.58,
+     3
+    ]
+   ]
+  },
+  {
+   "name": "cam_logo_logo.skel",
+   "bones": 14,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     1.6,
+     14
+    ],
+    [
+     "idle",
+     4.8,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "cam_low_low.skel",
+   "bones": 123,
+   "pieces": 83,
+   "springs": 0,
+   "anims": [
+    [
+     "L1_explode",
+     0.48,
+     2
+    ],
+    [
+     "L1_fall",
+     0.72,
+     1
+    ],
+    [
+     "L1_gr_compress",
+     1.08,
+     2
+    ],
+    [
+     "L1_idle",
+     4.2,
+     1
+    ],
+    [
+     "L1_on",
+     1.23,
+     2
+    ],
+    [
+     "L2_explode",
+     0.48,
+     2
+    ],
+    [
+     "L2_fall",
+     0.72,
+     1
+    ],
+    [
+     "L2_gr_compress",
+     1.08,
+     2
+    ],
+    [
+     "L2_idle",
+     4.2,
+     1
+    ],
+    [
+     "L2_on",
+     1.53,
+     2
+    ],
+    [
+     "L3_explode",
+     0.48,
+     2
+    ],
+    [
+     "L3_fall",
+     0.72,
+     1
+    ],
+    [
+     "L3_gr_compress",
+     1.08,
+     2
+    ],
+    [
+     "L3_idle",
+     4.2,
+     1
+    ],
+    [
+     "L3_on",
+     1.48,
+     3
+    ],
+    [
+     "L4_explode",
+     0.48,
+     2
+    ],
+    [
+     "L4_fall",
+     0.72,
+     1
+    ],
+    [
+     "L4_gr_compress",
+     1.08,
+     2
+    ],
+    [
+     "L4_idle",
+     4.2,
+     1
+    ],
+    [
+     "L4_on",
+     1.33,
+     2
+    ]
+   ]
+  },
+  {
+   "name": "cam_scene_scene.skel",
+   "bones": 69,
+   "pieces": 69,
+   "springs": 0,
+   "anims": [
+    [
+     "base_idle",
+     16,
+     4
+    ],
+    [
+     "bonus_idle",
+     16,
+     4
+    ],
+    [
+     "hidden_idle",
+     16,
+     4
+    ],
+    [
+     "super_idle",
+     16,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "cam_slot_border_slot_border.skel",
+   "bones": 4,
+   "pieces": 2,
+   "springs": 0,
+   "anims": [
+    [
+     "board_frame_idle",
+     1,
+     1
+    ],
+    [
+     "board_frame_cheatcode_in",
+     0.9,
+     1
+    ],
+    [
+     "board_frame_cheatcode_idle",
+     2.4,
+     1
+    ],
+    [
+     "board_frame_cheatcode_out",
+     0.6,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "cam_slot_container_slot_container.skel",
+   "bones": 4,
+   "pieces": 1,
+   "springs": 0,
+   "anims": [
+    [
+     "board_back_idle",
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "cam_symbol_gr_symbol_gr.skel",
+   "bones": 8,
+   "pieces": 6,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     2.2,
+     4
+    ],
+    [
+     "fall",
+     0.5,
+     4
+    ],
+    [
+     "idle",
+     3.2,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "cam_symbol_sa_symbol_sa.skel",
+   "bones": 8,
+   "pieces": 8,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.9,
+     5
+    ],
+    [
+     "fall",
+     0.65,
+     5
+    ],
+    [
+     "idle",
+     3,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "cam_symbol_ss_symbol_ss.skel",
+   "bones": 8,
+   "pieces": 8,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     0.9,
+     6
+    ],
+    [
+     "fall",
+     0.65,
+     5
+    ],
+    [
+     "idle",
+     3,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "cam_symbol_wild_symbol_wild.skel",
+   "bones": 7,
+   "pieces": 13,
+   "springs": 0,
+   "anims": [
+    [
+     "W_appear",
+     0.95,
+     4
+    ],
+    [
+     "W_explode",
+     0.48,
+     2
+    ],
+    [
+     "W_fall",
+     0.65,
+     3
+    ],
+    [
+     "W_idle",
+     6,
+     0
+    ],
+    [
+     "W_on",
+     1.48,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "cam_symbol_wp_symbol_wp.skel",
+   "bones": 10,
+   "pieces": 15,
+   "springs": 0,
+   "anims": [
+    [
+     "activate",
+     1.15,
+     9
+    ],
+    [
+     "fall",
+     0.74,
+     8
+    ],
+    [
+     "idle",
+     3.2,
+     1
+    ]
+   ]
+  },
+  {
+   "name": "cam_total_total.skel",
+   "bones": 51,
+   "pieces": 15,
+   "springs": 0,
+   "anims": [
+    [
+     "bonus_appear",
+     0.85,
+     3
+    ],
+    [
+     "bonus_idle",
+     2.4,
+     3
+    ],
+    [
+     "bonus_disappear",
+     1,
+     4
+    ],
+    [
+     "cheatcode_appear",
+     0.85,
+     3
+    ],
+    [
+     "cheatcode_idle",
+     2.4,
+     3
+    ],
+    [
+     "cheatcode_disappear",
+     1,
+     4
+    ],
+    [
+     "hidden_appear",
+     0.85,
+     3
+    ],
+    [
+     "hidden_idle",
+     2.4,
+     3
+    ],
+    [
+     "hidden_disappear",
+     1,
+     4
+    ],
+    [
+     "supercheatcode_appear",
+     0.85,
+     3
+    ],
+    [
+     "supercheatcode_idle",
+     2.4,
+     3
+    ],
+    [
+     "supercheatcode_disappear",
+     1,
+     4
+    ],
+    [
+     "super_appear",
+     0.85,
+     3
+    ],
+    [
+     "super_idle",
+     2.4,
+     3
+    ],
+    [
+     "super_disappear",
+     1,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "cam_transition_scan_transition.skel",
+   "bones": 60,
+   "pieces": 171,
+   "springs": 0,
+   "anims": [
+    [
+     "framing_desktop",
+     3,
+     2
+    ],
+    [
+     "framing_mobile",
+     3,
+     2
+    ],
+    [
+     "rig_test",
+     1.5,
+     7
+    ],
+    [
+     "setup_review",
+     0,
+     0
+    ],
+    [
+     "transition",
+     3,
+     58
+    ]
+   ]
+  },
+  {
+   "name": "cam_transition_transition.skel",
+   "bones": 104,
+   "pieces": 91,
+   "springs": 0,
+   "anims": [
+    [
+     "bonus_appear",
+     2.23,
+     25
+    ],
+    [
+     "bonus_disappear",
+     1.05,
+     25
+    ],
+    [
+     "bonus_idle",
+     0,
+     0
+    ],
+    [
+     "cheatcode_appear",
+     2.23,
+     35
+    ],
+    [
+     "cheatcode_disappear",
+     1.05,
+     31
+    ],
+    [
+     "cheatcode_idle",
+     0,
+     0
+    ],
+    [
+     "super_appear",
+     2.23,
+     28
+    ],
+    [
+     "super_disappear",
+     1.05,
+     28
+    ],
+    [
+     "super_idle",
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "name": "cam_win_win.skel",
+   "bones": 136,
+   "pieces": 111,
+   "springs": 0,
+   "anims": [
+    [
+     "big_appear",
+     2,
+     55
+    ],
+    [
+     "big_idle",
+     3,
+     7
+    ],
+    [
+     "big_disappear",
+     1.18,
+     12
+    ],
+    [
+     "super_appear",
+     2,
+     52
+    ],
+    [
+     "super_idle",
+     3,
+     14
+    ],
+    [
+     "super_disappear",
+     1.18,
+     21
+    ],
+    [
+     "mega_appear",
+     2,
+     53
+    ],
+    [
+     "mega_idle",
+     3,
+     24
+    ],
+    [
+     "mega_disappear",
+     1.18,
+     30
+    ],
+    [
+     "max_appear",
+     2,
+     47
+    ],
+    [
+     "max_idle",
+     3,
+     34
+    ],
+    [
+     "max_disappear",
+     1.18,
+     40
+    ]
+   ]
+  }
+ ]
+}
